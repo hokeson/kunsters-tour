@@ -7,7 +7,7 @@ window.KUNSTERS_HEADCOVERS_OVERRIDES = {
     "2025-5": "Opatrný Tomáš"
   },
   pig: {
-    "2023-4": "Kracík Marek",
-    "2023-8": "Polák Tomáš"
+    "2023-4": "Bareš Roman",
+    "2023-8": "Kliment Tomáš"
   }
 };

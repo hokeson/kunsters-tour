@@ -82,6 +82,20 @@ jobs:
                   warnings: (.warnings // [])
                 }' "$OUT"
 
+                echo "--- KUNSTERS member details ---"
+                jq '[.players[] | select(.isKunstersMember == true) | {
+                  golferId,
+                  name,
+                  hcpBefore,
+                  hcpAfter,
+                  playingHcp,
+                  tournamentHcp,
+                  officialScore,
+                  stbTotal,
+                  scorecardHoles: ((.holes // []) | length),
+                  source
+                }]' "$OUT"
+
                 NON_MEMBER_SCORECARDS=$(jq '[.players[] | select(.isKunstersMember != true and ((.holes // []) | length > 0))] | length' "$OUT")
                 if [ "$NON_MEMBER_SCORECARDS" -ne 0 ]; then
                   echo "ERROR: non-KUNSTERS scorecards were downloaded"

@@ -1,0 +1,18 @@
+.season-page-nav,.season-tournament-nav{margin:10px 0 18px}
+.season-page-nav .season-nav,.season-tournament-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center}
+.season-page-nav .season-nav>a:first-child,.season-tournament-nav>a:first-child{justify-self:start}
+.season-page-nav .season-nav>a:last-child,.season-tournament-nav>a:last-child{justify-self:end}
+.season-nav-home{justify-self:center;font-weight:700}
+.season-nav-spacer{min-width:1px}
+.season-layout-unified>h2{scroll-margin-top:108px}
+.season-layout-unified>h2:first-of-type{margin-top:20px}
+.season-headcovers{margin-top:28px}
+.season-tournament-layout-unified>.season-tournament-nav+.muted{margin-top:4px}
+@media(max-width:700px){
+ .season-page-nav .season-nav,.season-tournament-nav{grid-template-columns:1fr 1fr;gap:8px}
+ .season-page-nav .season-nav>a,.season-tournament-nav>a{white-space:normal;text-align:center}
+ .season-page-nav .season-nav>a:nth-child(2),.season-nav-home{grid-column:1/-1;grid-row:1;justify-self:stretch}
+ .season-page-nav .season-nav>a:first-child,.season-tournament-nav>a:first-child{grid-column:1;grid-row:2;justify-self:stretch}
+ .season-page-nav .season-nav>a:last-child,.season-tournament-nav>a:last-child{grid-column:2;grid-row:2;justify-self:stretch}
+ .season-nav-spacer{display:none}
+}

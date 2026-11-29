@@ -32,6 +32,15 @@ function countTypes(holes) {
   return counts;
 }
 
+async function readImport(tournamentId) {
+  try {
+    return await readJson(`../data/imports/${tournamentId}.json`);
+  } catch (error) {
+    if (error?.code === 'ENOENT') return null;
+    throw error;
+  }
+}
+
 async function auditSeason(year) {
   const season = await readJson(`../data/seasons/${year}.json`);
   const seasonByReg = new Map(season.players.map(player => [String(player.reg), player]));
@@ -56,12 +65,17 @@ async function auditSeason(year) {
     };
 
     if (!tournament.cgfId) {
-      row.issues.push('No import available; historical values left unverified');
+      row.issues.push('No CGF tournament ID; historical values left unverified');
       report.push(row);
       continue;
     }
 
-    const imported = await readJson(`../data/imports/${tournament.cgfId}.json`);
+    const imported = await readImport(tournament.cgfId);
+    if (!imported) {
+      row.issues.push('CGF tournament ID known but import unavailable; historical values left unverified');
+      report.push(row);
+      continue;
+    }
     row.importAvailable = true;
     assert.equal(Number(imported.tournamentId), Number(tournament.cgfId), `${year} #${tournament.no}: import tournamentId mismatch`);
     const categories = new Set([tournament.cgfCategory, ...(tournament.cgfCategories ?? [])].filter(value => value != null).map(Number));

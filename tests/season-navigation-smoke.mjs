@@ -4,9 +4,10 @@ import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, resolve, relative } from 'node:path';
 
-const HOST=['127','0','0','1'].join('.'),PORT=4173,ROOT=resolve(process.cwd(),'docs');
+const HOST=['127','0','0','1'].join('.'),PORT=4173,REPO=resolve(process.cwd()),DOCS=resolve(REPO,'docs');
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.ico':'image/x-icon'};
-const server=http.createServer(async(req,res)=>{try{let p=decodeURIComponent((req.url||'/').split('?')[0]);p=p==='/'?'index.html':p.replace(/^\/+/, '');const file=resolve(ROOT,p),rel=relative(ROOT,file);if(rel.startsWith('..')||rel==='')throw Error('bad path');const s=await stat(file);if(!s.isFile())throw Error('not file');res.writeHead(200,{'Content-Type':types[extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(await readFile(file));}catch{res.writeHead(404);res.end('Not found');}});
+const safeFile=(root,relPath)=>{const file=resolve(root,relPath),rel=relative(root,file);if(rel.startsWith('..')||rel==='')throw Error('bad path');return file;};
+const server=http.createServer(async(req,res)=>{try{let p=decodeURIComponent((req.url||'/').split('?')[0]);p=p==='/'?'index.html':p.replace(/^\/+/, '');const file=p.startsWith('data/')?safeFile(REPO,p):safeFile(DOCS,p);const s=await stat(file);if(!s.isFile())throw Error('not file');res.writeHead(200,{'Content-Type':types[extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(await readFile(file));}catch{res.writeHead(404);res.end('Not found');}});
 await new Promise((ok,bad)=>{server.once('error',bad);server.listen(PORT,HOST,ok);});
 const origin='http://'+HOST+':'+PORT;
 const seasons={2017:[1,2,3,4,5,6],2018:[1,2,3,4,5,6],2019:[1,2,3,4,5,6,7],2020:[1,2,3,4,5,6,7],2021:[1,2,3,4,5,6,7],2022:[1,2,3,4,5,6,7,8],2023:[1,2,3,4,5,6,7,8],2024:[1,2,3,4,5,7,8],2025:[1,2,3,4,5,6,7,8,9],2026:[1,2,3,4,5,6,7,8,9]};

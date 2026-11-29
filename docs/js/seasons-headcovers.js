@@ -10,8 +10,8 @@ function holder(x,pLink){if(!x)return '–';if(x.unresolved)return (x.players||x
 function summary(events,year,deps){
   if(+year<2023)return '';
   const es=yearEvents(events,year),t=counts(es,'tiger'),p=counts(es,'pig');
-  const list=(rows,emoji)=>rows.length?rows.map(x=>emoji+' '+deps.pLink(x.player)+' '+x.count+'×').join(' · '):'–';
-  return '<section class="season-headcovers"><h2>Headcovery '+year+'</h2><div class="meta"><span class="pill">🐯 '+list(t,'')+'</span><span class="pill">🐷 '+list(p,'')+'</span><a class="pill" href="#/headcovery">Kompletní historie →</a></div></section>';
+  const list=rows=>rows.length?rows.map(x=>deps.pLink(x.player)+' '+x.count+'×').join(' · '):'–';
+  return '<section class="season-headcovers"><h2>Headcovery '+year+'</h2><div class="meta"><span class="pill">🐯 '+list(t)+'</span><span class="pill">🐷 '+list(p)+'</span><a class="pill" href="#/headcovery">Kompletní historie →</a></div></section>';
 }
 function tournamentAwards(events,year,no,deps){
   if(+year<2023)return '';
@@ -19,7 +19,7 @@ function tournamentAwards(events,year,no,deps){
   return '<span class="pill season-hc-award">🐯 Tygřík: '+holder(e.tiger,deps.pLink)+'</span><span class="pill season-hc-award">🐷 Prasátko: '+holder(e.pig,deps.pLink)+'</span>';
 }
 function injectSeason(app,events,year,deps){if(+year<2023||app.querySelector('.season-headcovers'))return;const h=app.querySelector('h2');if(h)h.insertAdjacentHTML('beforebegin',summary(events,year,deps));}
-function injectTournament(app,events,year,no,deps){if(+year<2023||app.querySelector('.season-hc-award'))return;const meta=app.querySelector('.meta');if(meta)meta.insertAdjacentHTML('beforeend',tournamentAwards(events,year,no,deps));}
+function injectTournament(app,events,year,no,deps){if(+year<2023||app.querySelector('.season-hc-award'))return;const target=app.querySelector('.meta')||app.querySelector('.kpis');if(target)target.insertAdjacentHTML('beforeend',tournamentAwards(events,year,no,deps));}
 const originalInstall=base.install.bind(base);
 base.install=function(deps){const api=originalInstall(deps);return Object.freeze({...api,
   async season(year){const data=await awards();await api.season(year);injectSeason(deps.app,data.events,year,deps);},

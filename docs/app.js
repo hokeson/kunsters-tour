@@ -6,7 +6,7 @@ function showStartupError(error){
   console.error(error);
 }
 try{
-  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments'];
+  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersHeadcovers'];
   const missing=required.filter(name=>!window[name]);
   if(missing.length)throw new Error('Chybí moduly: '+missing.join(', '));
 
@@ -22,14 +22,13 @@ try{
   const T=window.KunstersTournaments.install(deps);
   const {app,esc,IDX}=C;
 
-  const NAV=[['','Almanach'],['sezony','Sezóny'],['turnaje','Turnaje'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika']];
+  const NAV=[['','Almanach'],['sezony','Sezóny'],['turnaje','Turnaje'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
   const YC={2017:'#e3d5b9',2018:'#738e1e',2019:'#9fb185',2020:'#8f9f86',2021:'#87998c',2022:'#9cb1bc',2023:'#64968d',2024:'#98975c',2025:'#efd6c2',2026:'#d8dbc5'};
-  const SC={'':2021,sezony:2019,turnaje:2022,hraci:2023,rekordy:2024,pravidla:2018,metodika:2026,t:2025};
+  const SC={'':2021,sezony:2019,turnaje:2022,hraci:2023,rekordy:2024,pravidla:2018,metodika:2026,t:2025,headcovery:2025};
   function paint(sec,h){const y=(h[0]==='sezona'||h[0]==='turnaj')&&YC[h[1]]?+h[1]:SC[sec]??2021;if(document.body)document.body.style.setProperty('--bg',YC[y]);}
   function nav(cur){const n=document.getElementById('nav');if(n)n.innerHTML=NAV.map(([k,l])=>'<a href="#/'+k+'"'+(cur===k?' class="on"':'')+'>'+l+'</a>').join('');}
   async function route(){
     const h=location.hash.replace(/^#\/?/,'').split('/');
-    if(h[0]==='headcovery')return;
     const sec={t:'',sezona:'sezony',turnaj:'turnaje',hrac:'hraci',rekord:'rekordy'}[h[0]]??h[0];
     nav(sec);paint(sec,h);if(document.body)document.body.classList.toggle('wide',h[0]==='pravidla'||h[0]==='sezona');
     try{
@@ -47,6 +46,7 @@ try{
       else if(h[0]==='rekord')await E.recordDetail(h[1]);
       else if(h[0]==='metodika')await R.methodology();
       else if(h[0]==='pravidla')await R.rulesPage();
+      else if(h[0]==='headcovery')app.innerHTML=await window.KunstersHeadcovers.page();
       else await H.home();
       window.scrollTo(0,0);
       if(h[0]==='rekordy'&&h[1]){const e=document.getElementById(h[1]);if(e&&e.scrollIntoView)e.scrollIntoView();}

@@ -17,6 +17,7 @@ function moveBlockBefore(h,target){if(!h||!target||h===target)return;const end=b
 function reorderSeason(app){const finalH=heading(app,'Konečné pořadí'),pointsH=[...app.querySelectorAll('h2')].find(h=>h.textContent.includes('body Kunsters')),tournamentsH=heading(app,'Turnaje sezóny');if(pointsH)moveBlockBefore(finalH,pointsH);else if(tournamentsH)moveBlockBefore(finalH,tournamentsH);}
 async function cgfSeasonHcp(year,deps,api){
   const period=new Map();let c;try{c=await api.seasonCtx(year);}catch(e){return period;}
+  A(c?.s?.players).forEach(p=>{const reg=deps.regKey(p.reg);if(!reg)return;const x={};if(p.hcpBefore!=null)x.before=p.hcpBefore;if(p.hcpAfter!=null)x.after=p.hcpAfter;if(x.before!=null||x.after!=null)period.set(reg,x);});
   const tournaments=A(c?.s?.tournaments).slice().sort((x,y)=>(+x.no||0)-(+y.no||0));
   for(const t of tournaments){const z=c?.imp?.[t.no];A(z?.players).forEach(p=>{const reg=deps.regKey(p.memberNumber);if(!reg)return;const x=period.get(reg)||{};if(x.before==null&&p.hcpBefore!=null)x.before=p.hcpBefore;if(p.hcpAfter!=null)x.after=p.hcpAfter;period.set(reg,x);});}
   return period;

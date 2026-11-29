@@ -3,7 +3,7 @@ name: Season navigation smoke
 on:
   push:
     branches:
-      - unify-season-tournament-navigation
+      - main
   pull_request:
     branches:
       - main

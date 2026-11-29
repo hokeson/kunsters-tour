@@ -20,8 +20,8 @@ function inject(app,html){
   const first=app.querySelector('h2');if(first)first.insertAdjacentElement('beforebegin',wrap);else app.appendChild(wrap);
 }
 const originalInstall=base.install.bind(base);
-base.install=function(deps){
+global.KunstersRecords=Object.freeze({install(deps){
   const api=originalInstall(deps);
   return Object.freeze({...api,async records(){const data=await awards();await api.records();inject(deps.app,section(data.events,deps));}});
-};
+}});
 })(window);

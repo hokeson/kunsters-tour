@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "test:finale1": "node scripts/import-cgf.js --tournament 1300152020 --category 377389 --dry-run",
+    "test:data-2025": "node tests/season-2025-data-integrity.mjs",
     "import": "node scripts/import-cgf.js"
   },
   "dependencies": {"playwright": "^1.49.0"}

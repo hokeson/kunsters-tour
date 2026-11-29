@@ -25,6 +25,8 @@ jobs:
           node-version: '20'
       - name: Install Node dependencies
         run: npm install
+      - name: Run 2025 season data integrity test
+        run: npm run test:data-2025
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run 2017-2026 season navigation smoke test

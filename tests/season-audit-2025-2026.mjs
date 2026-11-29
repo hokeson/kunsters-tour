@@ -63,6 +63,7 @@ async function auditSeason(year) {
       validMemberScorecards: 0,
       guestsOrNonMembers: 0,
       confirmedNonParticipants: 0,
+      withdrawnTechnicalScorecards: 0,
       stbMatches: 0,
       pickupMatches: 0,
       completeStrokeMatches: 0,
@@ -112,11 +113,21 @@ async function auditSeason(year) {
         continue;
       }
       const result = seasonPlayer.results.find(value => value.no === tournament.no);
+      const holes = cgfPlayer.holes ?? [];
+      const isWithdrawnTechnicalScorecard = result?.played === false
+        && String(result.note ?? '').toLowerCase().includes('odstoupil')
+        && Number(cgfPlayer.stbTotal) === 0
+        && holes.length === 18
+        && holes.every(hole => hole?.pickedUp === true && hole?.strokes == null && Number(hole?.stb ?? 0) === 0);
+      if (isWithdrawnTechnicalScorecard) {
+        row.withdrawnTechnicalScorecards += 1;
+        continue;
+      }
+
       assert.ok(result?.played, `${year} #${tournament.no} ${seasonPlayer.name}: scorecard not used by season`);
       assert.equal(Number(result.stb), Number(cgfPlayer.stbTotal), `${year} #${tournament.no} ${seasonPlayer.name}: STB mismatch`);
       row.stbMatches += 1;
 
-      const holes = cgfPlayer.holes ?? [];
       assert.equal(holes.length, 18, `${year} #${tournament.no} ${seasonPlayer.name}: scorecard must have 18 holes`);
       assert.equal(holes.reduce((sum, hole) => sum + Number(hole.stb ?? 0), 0), Number(cgfPlayer.stbTotal), `${year} #${tournament.no} ${seasonPlayer.name}: hole STB sum mismatch`);
 

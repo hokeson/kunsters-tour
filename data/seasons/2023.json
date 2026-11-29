@@ -2,7 +2,7 @@
   "year": 2023,
   "source": "data/almanac.json – historická data sezóny; nedoložené ČGF ID a bodové komponenty nejsou doplňovány",
   "asOf": "2026-11-29",
-  "counted": 0,
+  "counted": 5,
   "tournaments": [
     {
       "no": 1,
@@ -148,18 +148,17 @@
         }
       ],
       "totalAll": 182,
-      "best": 182,
+      "best": 165,
       "bestRank": 1,
       "bestPicked": [
-        29,
-        9,
-        24,
-        15,
+        66,
         31,
-        3,
-        5,
-        66
-      ]
+        29,
+        24,
+        15
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Plaček Michal",
@@ -243,16 +242,17 @@
         }
       ],
       "totalAll": 186,
-      "best": 186,
+      "best": 181,
       "bestRank": 2,
       "bestPicked": [
+        56,
         50,
         35,
         25,
-        5,
-        56,
         15
-      ]
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Kerzel Jan",
@@ -350,18 +350,17 @@
         }
       ],
       "totalAll": 222,
-      "best": 222,
+      "best": 195,
       "bestRank": 3,
       "bestPicked": [
-        6,
-        21,
+        59,
         59,
         41,
-        15,
-        59,
-        13,
-        8
-      ]
+        21,
+        15
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Opatrný Tomáš",
@@ -452,17 +451,17 @@
         }
       ],
       "totalAll": 188,
-      "best": 188,
+      "best": 157,
       "bestRank": 4,
       "bestPicked": [
-        16,
-        35,
-        21,
-        22,
         54,
-        15,
-        25
-      ]
+        35,
+        25,
+        22,
+        21
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Janeček Karel",
@@ -553,17 +552,17 @@
         }
       ],
       "totalAll": 136,
-      "best": 136,
+      "best": 133,
       "bestRank": 5,
       "bestPicked": [
-        35,
-        23,
-        6,
         38,
-        3,
-        0,
-        31
-      ]
+        35,
+        31,
+        23,
+        6
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Bauer Michal",
@@ -661,18 +660,17 @@
         }
       ],
       "totalAll": 117,
-      "best": 117,
+      "best": 123,
       "bestRank": 6,
       "bestPicked": [
-        -7,
-        31,
-        -2,
-        32,
-        5,
-        8,
         47,
-        3
-      ]
+        32,
+        31,
+        8,
+        5
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Majer Josef",
@@ -770,18 +768,17 @@
         }
       ],
       "totalAll": 106,
-      "best": 106,
+      "best": 108,
       "bestRank": 7,
       "bestPicked": [
-        0,
-        8,
-        9,
         26,
-        -10,
         25,
         25,
-        23
-      ]
+        23,
+        9
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Kracík Marek",
@@ -879,18 +876,17 @@
         }
       ],
       "totalAll": 158,
-      "best": 158,
+      "best": 149,
       "bestRank": 8,
       "bestPicked": [
+        50,
+        36,
         34,
         16,
-        36,
-        0,
-        50,
-        13,
-        3,
-        6
-      ]
+        13
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Šíp Jan",
@@ -970,12 +966,14 @@
       "best": 78,
       "bestRank": 9,
       "bestPicked": [
-        10,
-        -5,
+        38,
         20,
         15,
-        38
-      ]
+        10,
+        -5
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Bareš Roman",
@@ -1073,18 +1071,17 @@
         }
       ],
       "totalAll": 121,
-      "best": 121,
+      "best": 131,
       "bestRank": 10,
       "bestPicked": [
-        5,
         50,
         41,
-        0,
         35,
-        0,
-        -10,
+        5,
         0
-      ]
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Polák Tomáš",
@@ -1175,17 +1172,17 @@
         }
       ],
       "totalAll": 112,
-      "best": 112,
+      "best": 100,
       "bestRank": 11,
       "bestPicked": [
+        32,
         21,
         17,
         15,
-        32,
-        9,
-        15,
-        3
-      ]
+        15
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Kliment Tomáš",
@@ -1259,10 +1256,12 @@
       "bestRank": 12,
       "bestPicked": [
         50,
-        6,
         20,
+        6,
         0
-      ]
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     },
     {
       "name": "Čermák Jan",
@@ -1342,54 +1341,56 @@
       "best": 47,
       "bestRank": 13,
       "bestPicked": [
-        -5,
-        0,
+        28,
         18,
         6,
-        28
-      ]
+        0,
+        -5
+      ],
+      "hcpBefore": null,
+      "hcpAfter": null
     }
   ],
   "deductions": {
     "Hruška Petr": {
       "all": 182,
-      "best": 182,
-      "deduct": 0
+      "best": 165,
+      "deduct": 17
     },
     "Plaček Michal": {
       "all": 186,
-      "best": 186,
-      "deduct": 0
+      "best": 181,
+      "deduct": 5
     },
     "Kerzel Jan": {
       "all": 222,
-      "best": 222,
-      "deduct": 0
+      "best": 195,
+      "deduct": 27
     },
     "Opatrný Tomáš": {
       "all": 188,
-      "best": 188,
-      "deduct": 0
+      "best": 157,
+      "deduct": 31
     },
     "Janeček Karel": {
       "all": 136,
-      "best": 136,
-      "deduct": 0
+      "best": 133,
+      "deduct": 3
     },
     "Bauer Michal": {
       "all": 117,
-      "best": 117,
-      "deduct": 0
+      "best": 123,
+      "deduct": -6
     },
     "Majer Josef": {
       "all": 106,
-      "best": 106,
-      "deduct": 0
+      "best": 108,
+      "deduct": -2
     },
     "Kracík Marek": {
       "all": 158,
-      "best": 158,
-      "deduct": 0
+      "best": 149,
+      "deduct": 9
     },
     "Šíp Jan": {
       "all": 78,
@@ -1398,13 +1399,13 @@
     },
     "Bareš Roman": {
       "all": 121,
-      "best": 121,
-      "deduct": 0
+      "best": 131,
+      "deduct": -10
     },
     "Polák Tomáš": {
       "all": 112,
-      "best": 112,
-      "deduct": 0
+      "best": 100,
+      "deduct": 12
     },
     "Kliment Tomáš": {
       "all": 76,

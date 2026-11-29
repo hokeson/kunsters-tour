@@ -2,7 +2,7 @@
   "year": 2017,
   "source": "data/almanac.json – historická data sezóny; nedoložené ČGF ID a bodové komponenty nejsou doplňovány",
   "asOf": "2026-11-29",
-  "counted": 0,
+  "counted": 5,
   "tournaments": [
     {
       "no": 1,
@@ -107,7 +107,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 1,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 36,
+      "hcpAfter": 36
     },
     {
       "name": "Majer Josef",
@@ -171,7 +173,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 2,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 54,
+      "hcpAfter": 54
     },
     {
       "name": "Bauer Michal",
@@ -249,7 +253,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 3,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 25,
+      "hcpAfter": 25
     },
     {
       "name": "Hruška Petr",
@@ -320,7 +326,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 4,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 20.8,
+      "hcpAfter": 20.8
     },
     {
       "name": "Kerzel Jan",
@@ -391,7 +399,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 5,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 50,
+      "hcpAfter": 50
     },
     {
       "name": "Šíp Jan",
@@ -469,7 +479,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 6,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 39,
+      "hcpAfter": 39
     },
     {
       "name": "Polák Tomáš",
@@ -540,7 +552,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 7,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 18.7,
+      "hcpAfter": 18.7
     },
     {
       "name": "Kracík Marek",
@@ -611,7 +625,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 8,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 25.5,
+      "hcpAfter": 25.5
     },
     {
       "name": "Plaček Michal",
@@ -675,7 +691,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 9,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 43,
+      "hcpAfter": 43
     },
     {
       "name": "Opatrný Tomáš",
@@ -739,7 +757,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 10,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 21.2,
+      "hcpAfter": 21.2
     },
     {
       "name": "Kliment Tomáš",
@@ -810,7 +830,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 11,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 54,
+      "hcpAfter": 54
     },
     {
       "name": "Halama Jiří",
@@ -874,7 +896,9 @@
       "totalAll": 0,
       "best": 0,
       "bestRank": 12,
-      "bestPicked": []
+      "bestPicked": [],
+      "hcpBefore": 36,
+      "hcpAfter": 36
     }
   ],
   "deductions": {

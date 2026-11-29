@@ -22,8 +22,8 @@ function tournamentAwards(events,year,no,deps){
 function injectSeason(app,events,year,deps){if(!app.querySelector('.season-page-nav')){const h1=app.querySelector('h1');if(h1)h1.insertAdjacentHTML('afterend','<div class="season-page-nav">'+seasonNav(year)+'</div>');}if(+year<2023||app.querySelector('.season-headcovers'))return;const target=app.querySelector('.rulebox')||app.querySelector('h2');if(target)target.insertAdjacentHTML(target.classList&&target.classList.contains('rulebox')?'afterend':'beforebegin',summary(events,year,deps));}
 function injectTournament(app,events,year,no,deps){if(+year<2023||app.querySelector('.season-hc-award'))return;const target=app.querySelector('.meta')||app.querySelector('.kpis');if(target)target.insertAdjacentHTML('beforeend',tournamentAwards(events,year,no,deps));}
 const originalInstall=base.install.bind(base);
-base.install=function(deps){const api=originalInstall(deps);return Object.freeze({...api,
+global.KunstersSeasons=Object.freeze({install(deps){const api=originalInstall(deps);return Object.freeze({...api,
   async season(year){const data=+year>=2023?await awards():{events:[]};await api.season(year);injectSeason(deps.app,data.events,year,deps);},
   async seasonTournament(year,no){const data=+year>=2023?await awards():null;await api.seasonTournament(year,no);if(data)injectTournament(deps.app,data.events,year,no,deps);}
-});};
+});}});
 })(window);

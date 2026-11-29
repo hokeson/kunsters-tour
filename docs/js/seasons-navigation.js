@@ -36,10 +36,10 @@ function tournamentNav(a,year,no){
   return '<nav class="season-nav season-tournament-nav" aria-label="Listování turnaji">'+prevLink+' <a class="pill season-nav-home" href="#/sezona/'+(+year)+'">Sezóna '+(+year)+'</a> '+nextLink+'</nav>';
 }
 async function unifyTournamentNav(app,deps,year,no){
-  const a=await deps.ALM(),html=tournamentNav(a,year,no);if(!html)return;
+  const a=await deps.ALM(),html=tournamentNav(a,year,no);
   [...app.querySelectorAll(':scope > .season-nav')].forEach(n=>n.remove());
+  if(!html)return;
   const h1=app.querySelector(':scope > h1');if(h1)h1.insertAdjacentHTML('afterend',html);
-  const fit=[...app.querySelectorAll(':scope > .fit')].pop();if(fit)fit.insertAdjacentHTML('afterend',html);
   app.classList.add('season-tournament-layout-unified');
 }
 const originalInstall=base.install.bind(base);

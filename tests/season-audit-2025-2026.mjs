@@ -20,6 +20,10 @@ const historicalGuests = new Map([
   ['2025:3', new Set([2051])],
 ]);
 
+const confirmedNonParticipants = new Map([
+  ['2026:5', new Set([39830])],
+]);
+
 function countTypes(holes) {
   const counts = { pars: 0, birdies: 0, eagles: 0, hio: 0 };
   for (const hole of holes) {
@@ -58,6 +62,7 @@ async function auditSeason(year) {
       seasonPlayers: season.players.filter(player => player.results.some(result => result.no === tournament.no && result.played)).length,
       validMemberScorecards: 0,
       guestsOrNonMembers: 0,
+      confirmedNonParticipants: 0,
       stbMatches: 0,
       pickupMatches: 0,
       completeStrokeMatches: 0,
@@ -85,6 +90,10 @@ async function auditSeason(year) {
       if (ignoredGolferIds.has(Number(cgfPlayer.golferId))) continue;
       if (historicalGuests.get(`${year}:${tournament.no}`)?.has(Number(cgfPlayer.golferId))) {
         row.guestsOrNonMembers += 1;
+        continue;
+      }
+      if (confirmedNonParticipants.get(`${year}:${tournament.no}`)?.has(Number(cgfPlayer.golferId))) {
+        row.confirmedNonParticipants += 1;
         continue;
       }
 

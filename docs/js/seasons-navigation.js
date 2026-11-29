@@ -32,8 +32,8 @@ function unifySeasonLayout(app,year){
 function tournamentList(a){return A(a?.tournaments).filter(t=>t&&Number.isInteger(+t.year)&&Number.isInteger(+t.no)).slice().sort((x,y)=>(+x.year)-(+y.year)||(+x.no)-(+y.no));}
 function tournamentNav(a,year,no){
   const list=tournamentList(a),i=list.findIndex(t=>+t.year===+year&&+t.no===+no);if(i<0)return '';
-  const prev=list[i-1],next=list[i+1],link=(t,label,rel)=>t?'<a class="pill" rel="'+rel+'" href="#/sezona/'+(+t.year)+'/turnaj/'+(+t.no)+'">'+label+'</a>':'<span class="season-nav-spacer" aria-hidden="true"></span>';
-  return '<nav class="season-nav season-tournament-nav" aria-label="Listování turnaji">'+link(prev,'← '+prev.year+' · '+prev.no+'. turnaj','prev')+' <a class="pill season-nav-home" href="#/sezona/'+(+year)+'">Sezóna '+(+year)+'</a> '+link(next,next.year+' · '+next.no+'. turnaj →','next')+'</nav>';
+  const prev=list[i-1],next=list[i+1],link=(t,label,rel)=>t?'<a class="pill" rel="'+rel+'" href="#/sezona/'+(+t.year)+'/turnaj/'+(+t.no)+'">'+label+'</a>':'<span class="season-nav-spacer" aria-hidden="true"></span>',prevLink=prev?link(prev,'← '+prev.year+' · '+prev.no+'. turnaj','prev'):link(null,'','prev'),nextLink=next?link(next,next.year+' · '+next.no+'. turnaj →','next'):link(null,'','next');
+  return '<nav class="season-nav season-tournament-nav" aria-label="Listování turnaji">'+prevLink+' <a class="pill season-nav-home" href="#/sezona/'+(+year)+'">Sezóna '+(+year)+'</a> '+nextLink+'</nav>';
 }
 async function unifyTournamentNav(app,deps,year,no){
   const a=await deps.ALM(),html=tournamentNav(a,year,no);if(!html)return;

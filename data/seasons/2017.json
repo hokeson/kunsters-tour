@@ -1,0 +1,942 @@
+{
+  "year": 2017,
+  "source": "data/almanac.json – historická data sezóny; nedoložené ČGF ID a bodové komponenty nejsou doplňovány",
+  "asOf": "2026-11-29",
+  "counted": 0,
+  "tournaments": [
+    {
+      "no": 1,
+      "name": "Poděbrady 27.5.2016",
+      "coef": 1,
+      "date": "2016-05-27"
+    },
+    {
+      "no": 2,
+      "name": "MAJKL CUP 10.6.2017",
+      "coef": 1,
+      "date": "2017-06-10"
+    },
+    {
+      "no": 3,
+      "name": "Slapy, HCP podvečer 18.8.17",
+      "coef": 1
+    },
+    {
+      "no": 4,
+      "name": "Malevil MENTUR, 22.9.17",
+      "coef": 1
+    },
+    {
+      "no": 5,
+      "name": "Slapy, HCP tour, 13.10.17",
+      "coef": 1
+    },
+    {
+      "no": 6,
+      "name": "Loreta, Hezká hra, 14.10.17",
+      "coef": 1
+    }
+  ],
+  "players": [
+    {
+      "name": "Čermák Jan",
+      "rank": 1,
+      "reg": "18001546",
+      "hcp": 36,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 119,
+          "strokesNote": null,
+          "stb": 26,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 140,
+          "strokesNote": null,
+          "stb": 15,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 7
+        },
+        {
+          "no": 3,
+          "played": false
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 24,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 107,
+          "strokesNote": null,
+          "stb": 40,
+          "pars": 0,
+          "birdies": 2,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 27,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 1,
+      "bestPicked": []
+    },
+    {
+      "name": "Majer Josef",
+      "rank": 2,
+      "reg": "18002444",
+      "hcp": 54,
+      "results": [
+        {
+          "no": 1,
+          "played": false
+        },
+        {
+          "no": 2,
+          "played": false
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": 125,
+          "strokesNote": null,
+          "stb": 40,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 24,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 119,
+          "strokesNote": null,
+          "stb": 40,
+          "pars": 2,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 21,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 2,
+      "bestPicked": []
+    },
+    {
+      "name": "Bauer Michal",
+      "rank": 3,
+      "reg": "18001030",
+      "hcp": 25,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 105,
+          "strokesNote": null,
+          "stb": 27,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 102,
+          "strokesNote": null,
+          "stb": 34,
+          "pars": 3,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": 99,
+          "strokesNote": null,
+          "stb": 39,
+          "pars": 6,
+          "birdies": 1,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": 113,
+          "strokesNote": null,
+          "stb": 27,
+          "pars": 2,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 110,
+          "strokesNote": null,
+          "stb": 27,
+          "pars": 3,
+          "birdies": 0,
+          "total": null,
+          "place": 7
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": 122,
+          "strokesNote": null,
+          "stb": 19,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 3,
+      "bestPicked": []
+    },
+    {
+      "name": "Hruška Petr",
+      "rank": 4,
+      "reg": "18001564",
+      "hcp": 20.8,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 101,
+          "strokesNote": null,
+          "stb": 28,
+          "pars": 4,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 102,
+          "strokesNote": null,
+          "stb": 29,
+          "pars": 4,
+          "birdies": 0,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 3,
+          "played": false
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": 111,
+          "strokesNote": null,
+          "stb": 24,
+          "pars": 2,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 102,
+          "strokesNote": null,
+          "stb": 30,
+          "pars": 3,
+          "birdies": 0,
+          "total": null,
+          "place": 6
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": 94,
+          "strokesNote": null,
+          "stb": 37,
+          "pars": 5,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 4,
+      "bestPicked": []
+    },
+    {
+      "name": "Kerzel Jan",
+      "rank": 5,
+      "reg": "18002978",
+      "hcp": 50,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 139,
+          "strokesNote": null,
+          "stb": 28,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 126,
+          "strokesNote": null,
+          "stb": 52,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 29,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 6
+        },
+        {
+          "no": 4,
+          "played": false
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 22,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 8
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": 141,
+          "strokesNote": null,
+          "stb": 22,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 3
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 5,
+      "bestPicked": []
+    },
+    {
+      "name": "Šíp Jan",
+      "rank": 6,
+      "reg": "18002809",
+      "hcp": 39,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 17,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 6
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 25,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": 110,
+          "strokesNote": null,
+          "stb": 41,
+          "pars": 3,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": 128,
+          "strokesNote": null,
+          "stb": 26,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 111,
+          "strokesNote": null,
+          "stb": 38,
+          "pars": 3,
+          "birdies": 0,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 6,
+      "bestPicked": []
+    },
+    {
+      "name": "Polák Tomáš",
+      "rank": 7,
+      "reg": "18001262",
+      "hcp": 18.7,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 100,
+          "strokesNote": null,
+          "stb": 25,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 98,
+          "strokesNote": null,
+          "stb": 29,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": 104,
+          "strokesNote": null,
+          "stb": 24,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 8
+        },
+        {
+          "no": 4,
+          "played": false
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 96,
+          "strokesNote": null,
+          "stb": 34,
+          "pars": 3,
+          "birdies": 2,
+          "total": null,
+          "place": 3
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 7,
+      "bestPicked": []
+    },
+    {
+      "name": "Kracík Marek",
+      "rank": 8,
+      "reg": "00985544",
+      "hcp": 25.5,
+      "results": [
+        {
+          "no": 1,
+          "played": false
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": 105,
+          "strokesNote": null,
+          "stb": 34,
+          "pars": 1,
+          "birdies": 1,
+          "total": null,
+          "place": 2
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 31,
+          "pars": 4,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 106,
+          "strokesNote": null,
+          "stb": 31,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 8,
+      "bestPicked": []
+    },
+    {
+      "name": "Plaček Michal",
+      "rank": 9,
+      "reg": "18002663",
+      "hcp": 43,
+      "results": [
+        {
+          "no": 1,
+          "played": false
+        },
+        {
+          "no": 2,
+          "played": false
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": 123,
+          "strokesNote": null,
+          "stb": 36,
+          "pars": 2,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 34,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 1
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 32,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 9,
+      "bestPicked": []
+    },
+    {
+      "name": "Opatrný Tomáš",
+      "rank": 10,
+      "reg": "18001251",
+      "hcp": 21.2,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 102,
+          "strokesNote": null,
+          "stb": 23,
+          "pars": 2,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 25,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 3,
+          "played": false
+        },
+        {
+          "no": 4,
+          "played": false
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 98,
+          "strokesNote": null,
+          "stb": 32,
+          "pars": 5,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 10,
+      "bestPicked": []
+    },
+    {
+      "name": "Kliment Tomáš",
+      "rank": 11,
+      "reg": "18002981",
+      "hcp": 54,
+      "results": [
+        {
+          "no": 1,
+          "played": true,
+          "strokes": 159,
+          "strokesNote": null,
+          "stb": 23,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 22,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 3,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 26,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 7
+        },
+        {
+          "no": 4,
+          "played": false
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 32,
+          "pars": 1,
+          "birdies": 0,
+          "total": null,
+          "place": 4
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 11,
+      "bestPicked": []
+    },
+    {
+      "name": "Halama Jiří",
+      "rank": 12,
+      "reg": "18002758",
+      "hcp": 36,
+      "results": [
+        {
+          "no": 1,
+          "played": false
+        },
+        {
+          "no": 2,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 18,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 6
+        },
+        {
+          "no": 3,
+          "played": false
+        },
+        {
+          "no": 4,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": 12,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 5
+        },
+        {
+          "no": 5,
+          "played": true,
+          "strokes": 131,
+          "strokesNote": null,
+          "stb": 20,
+          "pars": 0,
+          "birdies": 0,
+          "total": null,
+          "place": 9
+        },
+        {
+          "no": 6,
+          "played": true,
+          "strokes": null,
+          "strokesNote": "x",
+          "stb": null,
+          "pars": null,
+          "birdies": 0,
+          "total": null,
+          "place": null
+        }
+      ],
+      "totalAll": 0,
+      "best": 0,
+      "bestRank": 12,
+      "bestPicked": []
+    }
+  ],
+  "deductions": {
+    "Čermák Jan": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Majer Josef": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Bauer Michal": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Hruška Petr": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Kerzel Jan": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Šíp Jan": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Polák Tomáš": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Kracík Marek": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Plaček Michal": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Opatrný Tomáš": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Kliment Tomáš": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    },
+    "Halama Jiří": {
+      "all": 0,
+      "best": 0,
+      "deduct": 0
+    }
+  }
+}

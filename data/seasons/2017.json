@@ -6,9 +6,9 @@
   "tournaments": [
     {
       "no": 1,
-      "name": "Poděbrady 27.5.2016",
+      "name": "Poděbrady 27.5.2017",
       "coef": 1,
-      "date": "2016-05-27"
+      "date": "2017-05-27"
     },
     {
       "no": 2,
@@ -43,6 +43,7 @@
       "rank": 1,
       "reg": "18001546",
       "hcp": 36,
+      "hcpAfter": 34.1,
       "results": [
         {
           "no": 1,
@@ -119,6 +120,7 @@
       "rank": 2,
       "reg": "18002444",
       "hcp": 54,
+      "hcpAfter": 43,
       "results": [
         {
           "no": 1,
@@ -188,6 +190,7 @@
       "rank": 3,
       "reg": "18001030",
       "hcp": 25,
+      "hcpAfter": 24.7,
       "results": [
         {
           "no": 1,
@@ -271,6 +274,7 @@
       "rank": 4,
       "reg": "18001564",
       "hcp": 20.8,
+      "hcpAfter": 21.1,
       "results": [
         {
           "no": 1,
@@ -347,6 +351,7 @@
       "rank": 5,
       "reg": "18002978",
       "hcp": 50,
+      "hcpAfter": 43,
       "results": [
         {
           "no": 1,
@@ -423,6 +428,7 @@
       "rank": 6,
       "reg": "18002809",
       "hcp": 39,
+      "hcpAfter": 34.1,
       "results": [
         {
           "no": 1,
@@ -499,6 +505,7 @@
       "rank": 7,
       "reg": "18001262",
       "hcp": 18.7,
+      "hcpAfter": 19.4,
       "results": [
         {
           "no": 1,
@@ -568,6 +575,7 @@
       "rank": 8,
       "reg": "00985544",
       "hcp": 25.5,
+      "hcpAfter": 25.7,
       "results": [
         {
           "no": 1,
@@ -629,6 +637,7 @@
       "rank": 9,
       "reg": "18002663",
       "hcp": 43,
+      "hcpAfter": 43,
       "results": [
         {
           "no": 1,
@@ -690,6 +699,7 @@
       "rank": 10,
       "reg": "18001251",
       "hcp": 21.2,
+      "hcpAfter": 19.2,
       "results": [
         {
           "no": 1,
@@ -751,6 +761,7 @@
       "rank": 11,
       "reg": "18002981",
       "hcp": 54,
+      "hcpAfter": 54,
       "results": [
         {
           "no": 1,
@@ -938,5 +949,6 @@
       "best": 0,
       "deduct": 0
     }
-  }
+  },
+  "hcpMethodology": "hcp je hodnota doložená finálním sezonním Excelem. hcpAfter je HCP po posledním dostupném výsledku hráče v získaných datech ČGF za rok 2017; nemusí jít o jeho skutečně poslední odehraný turnaj sezony. U hráče Halama Jiří nebyla koncová hodnota v dostupných datech ČGF doložena."
 }

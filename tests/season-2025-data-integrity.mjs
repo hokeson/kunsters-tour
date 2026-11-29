@@ -51,6 +51,15 @@ for (const [historicalId, currentId] of Object.entries(membership.aliases ?? {})
 assert.ok(ignoredGolferIds.has(168119), 'Known non-member golferId 168119 must stay ignored');
 assert.equal(memberByGolferId.get(181073)?.golferId, 175098, 'Tomáš Kliment historical golferId mapping is broken');
 
+// Historical participation is authoritative for season scoring. A player who is a
+// current member can still have participated only as a guest in an older season.
+// Arnošt Wagner played Barbora 2025 as a guest and must not be promoted into the
+// 2025 KUNSTERS season standings or member-only hole statistics by current membership.
+const historicalGuestsByTournament = new Map([
+  [3, new Set([2051])], // Arnošt Wagner, Barbora 2025
+]);
+assert.equal(season.players.some(player => String(player.reg) === '05100928'), false, 'Arnošt Wagner was a 2025 guest, not a season standings player');
+
 const seasonByReg = new Map(season.players.map(player => [String(player.reg), player]));
 const checkedPlayedResults = new Set();
 let matchedScorecards = 0;
@@ -61,6 +70,7 @@ for (const [no, tournamentId] of expectedCgfIds) {
 
   for (const cgfPlayer of imported.players ?? []) {
     if (ignoredGolferIds.has(Number(cgfPlayer.golferId))) continue;
+    if (historicalGuestsByTournament.get(no)?.has(Number(cgfPlayer.golferId))) continue;
 
     const memberFromGolferId = memberByGolferId.get(Number(cgfPlayer.golferId));
     const memberFromCgfNumber = memberByCgfNumber.get(String(cgfPlayer.memberNumber));

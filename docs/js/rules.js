@@ -32,17 +32,18 @@ async function rulesPage(){
   const a=await ALM();const cnt={};a.tournaments.forEach(t=>cnt[t.year]=(cnt[t.year]||0)+1);
   const rows=RULES.map(r=>Object.assign({played:cnt[r.year]},r));
   const v=x=>x==null?'–':String(x);
-  app.innerHTML='<h1>Vývoj pravidel</h1><p class="muted">Podle PDF propozic jednotlivých ročníků. Do ročníkového pořadí se započítávají jen nejlepší výsledky, ostatní se škrtají.</p>'+
-   '<div class="fit"><table class="rules"><thead><tr><th>Rok</th><th class="n">Turnajů v propozicích</th><th class="n">Odehráno (almanach)</th><th class="n">Počítá se nejlepších</th><th class="n">Škrtá se</th><th>Body za umístění</th><th class="n">Par</th><th class="n">Birdie</th><th class="n">Eagle</th><th class="n">Albatros</th><th class="n">HIO</th><th>Srážky za STB 19–15 / 14–10 / ≤9</th><th>Koeficienty</th><th>Startovné</th><th>Při rovnosti</th><th>Poznámka</th></tr></thead><tbody>'+
-   rows.map(r=>r.missing?'<tr><td><a href="#/sezona/'+r.year+'">'+r.year+'</a></td><td class="n">?</td><td class="n">'+v(r.played)+'</td><td colspan="13" class="muted">Propozice nejsou k dispozici</td></tr>':
-    '<tr><td><a href="#/sezona/'+r.year+'">'+r.year+'</a></td><td class="n">'+(r.plannedNote||r.planned)+'</td><td class="n'+(r.played!==(r.plannedN||r.planned)?' warn':'')+'">'+v(r.played)+'</td><td class="n big">'+r.counted+'</td><td class="n">'+r.drop+'</td><td>'+r.place+'</td><td class="n">'+r.par+'</td><td class="n">'+r.birdie+'</td><td class="n">'+r.eagle+'</td><td class="n">'+v(r.alb)+'</td><td class="n">'+r.hio+'</td><td>'+r.low+'</td><td>'+r.coef+'</td><td>'+r.fee+'</td><td>'+r.tie+'</td><td class="small">'+esc(r.note||'')+'</td></tr>').join('')+
-   '</tbody></table></div><p class="muted small">„Škrtá se“ = kolik nejhorších výsledků škrtne hráč, který odehraje všechny turnaje z propozic. Zvýrazněný počet odehraných turnajů se liší od plánu v propozicích.</p>'+
+  const note=r=>r.note?'<span class="rule-note" tabindex="0" title="'+esc(r.note)+'" aria-label="Poznámka: '+esc(r.note)+'">ⓘ</span>':'<span class="muted">–</span>';
+  app.innerHTML='<h1>Vývoj pravidel</h1><p class="muted">Podle PDF propozic jednotlivých ročníků. Do ročníkového pořadí se započítávají jen nejlepší výsledky, ostatní se škrtají.</p>'+ 
+   '<div class="fit"><table class="rules"><thead><tr><th>Rok</th><th class="n">Turnajů v propozicích</th><th class="n">Odehráno (almanach)</th><th class="n">Počítá se nejlepších</th><th class="n">Škrtá se</th><th>Body za umístění</th><th class="n">Par</th><th class="n">Birdie</th><th class="n">Eagle</th><th class="n">Albatros</th><th class="n">HIO</th><th>Srážky za STB 19–15 / 14–10 / ≤9</th><th>Koeficienty</th><th>Při rovnosti</th><th title="Poznámka">ⓘ</th></tr></thead><tbody>'+ 
+   rows.map(r=>r.missing?'<tr><td style="white-space:nowrap"><a href="#/sezona/'+r.year+'">'+r.year+'</a></td><td class="n">?</td><td class="n">'+v(r.played)+'</td><td colspan="12" class="muted">Propozice nejsou k dispozici</td></tr>':
+    '<tr><td style="white-space:nowrap"><a href="#/sezona/'+r.year+'">'+r.year+'</a></td><td class="n">'+(r.plannedNote||r.planned)+'</td><td class="n'+(r.played!==(r.plannedN||r.planned)?' warn':'')+'">'+v(r.played)+'</td><td class="n big">'+r.counted+'</td><td class="n">'+r.drop+'</td><td>'+r.place+'</td><td class="n">'+r.par+'</td><td class="n">'+r.birdie+'</td><td class="n">'+r.eagle+'</td><td class="n">'+v(r.alb)+'</td><td class="n">'+r.hio+'</td><td>'+r.low+'</td><td>'+esc(r.coef)+'</td><td>'+esc(r.tie)+'</td><td class="n">'+note(r)+'</td></tr>').join('')+
+   '</tbody></table></div><p class="muted small">„Škrtá se“ = kolik nejhorších výsledků škrtne hráč, který odehraje všechny turnaje z propozic. Zvýrazněný počet odehraných turnajů se liší od plánu v propozicích. Ikona ⓘ obsahuje poznámku k ročníku.</p>'+ 
    '<h2>Co se kdy měnilo</h2><div class="timeline">'+CHANGES.map(([y,t])=>'<div class="tl"><div class="y">'+y+'</div><div>'+esc(t)+'</div></div>').join('')+'</div>';
 }
 
 async function methodology(){
   const a=await ALM();
-  app.innerHTML='<h1>Metodika almanachu</h1><p class="muted">Zdroj: '+esc(a.source)+'</p>'+
+  app.innerHTML='<h1>Metodika almanachu</h1><p class="muted">Zdroj: '+esc(a.source)+'</p>'+ 
    table([{k:'area',label:'Oblast'},{k:'method',label:'Postup',f:r=>'<span class="wrap">'+esc(r.method)+'</span>'},{k:'note',label:'Poznámka',f:r=>'<span class="wrap">'+esc(r.note)+'</span>'}],a.methodology)+
    '<h2>Zdrojová data podle sezón</h2>'+table([{k:'year',label:'Rok',n:1},{k:'summary',label:'Načteno'}],a.seasonSources||[]);
 }

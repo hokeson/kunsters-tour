@@ -2,21 +2,25 @@
 'use strict';
 let _mem=null;
 function install(deps){
+const required=['getJSON','IDX','tUrl','regKey','slug'];
+const missing=required.filter(k=>typeof deps?.[k]!=='function');
+if(missing.length)throw new Error('KunstersMembers: chybí závislosti '+missing.join(', '));
 const {getJSON,IDX,tUrl,regKey,slug}=deps;
 const memberNameKey=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,]/g,' ').replace(/\s+/g,' ').trim().toUpperCase();
 const memberGolferId=v=>{const n=Number(v);return Number.isInteger(n)&&n>0?n:null;};
 async function MEM(){
   if(_mem)return _mem;
-  const m=await getJSON('data/members.json').catch(()=>({members:[]}));
-  const members=Array.isArray(m.members)?m.members:[];
-  const ignored=new Set((m.ignoredGolferIds||[]).map(memberGolferId).filter(Boolean));
-  const aliases=new Map(Object.entries(m.aliases||{}).map(([from,to])=>[memberGolferId(from),memberGolferId(to)]).filter(([from,to])=>from&&to));
+  const m=await getJSON('data/members.json').catch(e=>{console.error('KunstersMembers: members.json se nepodařilo načíst',e);return {members:[]};});
+  const members=Array.isArray(m?.members)?m.members:[];
+  const ignored=new Set((Array.isArray(m?.ignoredGolferIds)?m.ignoredGolferIds:[]).map(memberGolferId).filter(Boolean));
+  const aliases=new Map(Object.entries(m?.aliases||{}).map(([from,to])=>[memberGolferId(from),memberGolferId(to)]).filter(([from,to])=>from&&to));
   const byId=new Map(),byNumber=new Map(),byName=new Map();
   members.forEach(member=>{
+    if(!member||typeof member!=='object')return;
     const canonical=memberGolferId(member.golferId);
     if(canonical)byId.set(canonical,member);
-    (member.historicalGolferIds||[]).forEach(v=>{const id=memberGolferId(v);if(id)byId.set(id,member);});
-    (member.cgfNumbers||[]).forEach(v=>{const n=regKey(v);if(n)byNumber.set(n,member);});
+    (Array.isArray(member.historicalGolferIds)?member.historicalGolferIds:[]).forEach(v=>{const id=memberGolferId(v);if(id)byId.set(id,member);});
+    (Array.isArray(member.cgfNumbers)?member.cgfNumbers:[]).forEach(v=>{const n=regKey(v);if(n)byNumber.set(n,member);});
     const nk=memberNameKey(member.name);if(nk){const a=byName.get(nk)||[];a.push(member);byName.set(nk,a);}
   });
   const resolve=p=>{
@@ -33,9 +37,22 @@ async function MEM(){
 }
 async function cgfStats(){
   const idx=await IDX();const m={};const M=await MEM();
-  for(const t of idx.tournaments){try{const d=await getJSON(tUrl(t.tournamentId));
-    d.players.forEach(p=>{if(!M.is(p)||!p.holes.some(h=>h.strokes!=null))return;const k=regKey(p.memberNumber);const s=m[k]||(m[k]={rounds:0,eagles:0,birdies:0,pars:0,bogeys:0,doubles:0,worse:0,picked:0,holes:0,hio:0,eagleList:[]});m['n:'+slug(p.name)]=s;s.rounds++;s.name=s.name||M.name(p);
-      p.holes.forEach(h=>{s.holes++;if(h.pickedUp||h.type==='PICKED UP'){s.picked++;return;}const r=h.relativeToPar;if(r==null)return;if(h.type==='HOLE IN ONE')s.hio++;if(r<=-2){s.eagles++;s.eagleList.push({d,p,h});}else if(r===-1)s.birdies++;else if(r===0)s.pars++;else if(r===1)s.bogeys++;else if(r===2)s.doubles++;else s.worse++;});});}catch(e){}}
+  const tournaments=Array.isArray(idx?.tournaments)?idx.tournaments:[];
+  for(const t of tournaments){
+    try{
+      if(!t?.tournamentId){console.warn('KunstersMembers: turnaj bez tournamentId byl přeskočen',t);continue;}
+      const d=await getJSON(tUrl(t.tournamentId));
+      if(!Array.isArray(d?.players)){console.warn('KunstersMembers: import nemá pole players',t.tournamentId);continue;}
+      d.players.forEach(p=>{
+        const holes=Array.isArray(p?.holes)?p.holes:[];
+        if(!M.is(p)||!holes.some(h=>h&&h.strokes!=null))return;
+        const k=regKey(p.memberNumber);
+        const s=m[k]||(m[k]={rounds:0,eagles:0,birdies:0,pars:0,bogeys:0,doubles:0,worse:0,picked:0,holes:0,hio:0,eagleList:[]});
+        m['n:'+slug(p.name)]=s;s.rounds++;s.name=s.name||M.name(p);
+        holes.forEach(h=>{if(!h)return;s.holes++;if(h.pickedUp||h.type==='PICKED UP'){s.picked++;return;}const r=h.relativeToPar;if(r==null)return;if(h.type==='HOLE IN ONE')s.hio++;if(r<=-2){s.eagles++;s.eagleList.push({d,p,h});}else if(r===-1)s.birdies++;else if(r===0)s.pars++;else if(r===1)s.bogeys++;else if(r===2)s.doubles++;else s.worse++;});
+      });
+    }catch(e){console.error('KunstersMembers: statistiky turnaje se nepodařilo načíst',t?.tournamentId,e);}
+  }
   return m;
 }
 return Object.freeze({MEM,cgfStats});

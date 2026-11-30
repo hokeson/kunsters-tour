@@ -2,13 +2,12 @@
 // Čisté funkce bez závislostí: pořadí turnaje, body za turnaj a součty sezóny.
 //
 // rules.tie – pořadí při shodě STB na turnaji i při shodě Kunsters bodů v sezóně:
-//   'higherHcp'          – lepší místo má hráč s horším (vyšším) HCP (2017–2018)
-//   'kunraticeHigherHcp' – nejdřív trvalé bydliště v Kunraticích, pak horší HCP (2019–2023)
-//   'lowerHcp'           – lepší místo má hráč s nižším HCP (2024–)
+//   'higherHcp' – lepší místo má hráč s horším (vyšším) HCP (2017–2023; kritérium bydliště
+//                 v Kunraticích z propozic 2019–2023 se nepoužívá, Excel ho nedodržoval)
+//   'lowerHcp'  – lepší místo má hráč s nižším HCP (2024–)
 
 // Záporné číslo = a má lepší umístění než b; 0 = pravidla shodu nerozhodnou.
 const tieCompare = (tie, a, b) => {
-  if (tie === 'kunraticeHigherHcp' && !!a.kunratice !== !!b.kunratice) return a.kunratice ? -1 : 1;
   if (a.hcp == null || b.hcp == null || a.hcp === b.hcp) return 0;
   return tie === 'lowerHcp' ? a.hcp - b.hcp : b.hcp - a.hcp;
 };
@@ -47,7 +46,7 @@ export function resultPoints(rules, { place, stb, pars = 0, birdies = 0, eagles 
 }
 
 // Pořadí a body členů v jednom turnaji.
-// players: [{ name, stb, hcp, kunratice, pars, birdies, eagles, albatrosses, holesInOne }], hcp = HCP před turnajem.
+// players: [{ name, stb, hcp, pars, birdies, eagles, albatrosses, holesInOne }], hcp = HCP před turnajem.
 // Vrací kopie hráčů s place, total (před koeficientem) a bonus (po koeficientu, jen když coef ≠ 1).
 export function scoreTournament(rules, coef, players) {
   const { sorted, ties } = rank(rules, players, 'stb');
@@ -70,7 +69,7 @@ export function seasonTotals(rules, results, adjustments = []) {
   return { totalAll: sum(values) + sum(adj), best: sum(bestPicked) + sum(adj.filter(p => p > 0)), bestPicked };
 }
 
-// Pořadí sezóny podle best; players: [{ name, best, hcp, kunratice }], hcp = HCP po skončení tour.
+// Pořadí sezóny podle best; players: [{ name, best, hcp }], hcp = HCP po skončení tour.
 export function rankSeason(rules, players) {
   const { sorted, ties } = rank(rules, players, 'best');
   return { results: sorted.map((p, i) => ({ ...p, rank: i + 1 })), ties };

@@ -41,7 +41,7 @@ export function tournamentEntries(season, imp, membership) {
     if (c.hcpBefore == null) problems.push(`${c.name}: chybí HCP před turnajem (potřeba pro shodu STB)`);
     const pickedUp = holes.some(h => h.pickedUp);
     entries.push({
-      name: found.player.name, stb: c.stbTotal, hcp: c.hcpBefore, kunratice: found.member.kunratice,
+      name: found.player.name, stb: c.stbTotal, hcp: c.hcpBefore,
       strokes: pickedUp ? null : holes.reduce((a, h) => a + h.strokes, 0), strokesNote: pickedUp ? 'x' : null,
       ...countHoles(holes),
     });
@@ -60,7 +60,7 @@ const seasonResult = (no, r) => {
 };
 
 // Zapíše výsledky turnaje do sezóny a přepočítá součty a pořadí sezóny.
-export function applyToSeason(season, rules, no, results, membership) {
+export function applyToSeason(season, rules, no, results) {
   const byName = new Map(results.map(r => [r.name, r]));
   for (const p of season.players) {
     const i = p.results.findIndex(r => r.no === no);
@@ -69,8 +69,7 @@ export function applyToSeason(season, rules, no, results, membership) {
     p.results.sort((a, b) => a.no - b.no);
     Object.assign(p, seasonTotals(rules, p.results, p.adjustments));
   }
-  const kunratice = new Map(membership.members.flatMap(m => (m.cgfNumbers ?? []).map(reg => [reg, m.kunratice])));
-  const { results: ranked, ties } = rankSeason(rules, season.players.map(p => ({ name: p.name, best: p.best, hcp: p.hcpAfter ?? p.hcp, kunratice: kunratice.get(p.reg) })));
+  const { results: ranked, ties } = rankSeason(rules, season.players.map(p => ({ name: p.name, best: p.best, hcp: p.hcpAfter ?? p.hcp })));
   for (const r of ranked) Object.assign(season.players.find(p => p.name === r.name), { rank: r.rank, bestRank: r.rank });
   season.players.sort((a, b) => a.rank - b.rank);
   season.deductions = Object.fromEntries(season.players.map(p => [p.name, { all: p.totalAll, best: p.best, deduct: p.totalAll - p.best }]));
@@ -107,7 +106,7 @@ async function main() {
 
   if (season.players.some(p => p.results.some(r => r.no === no && r.played))) throw new Error(`Turnaj ${year} #${no} už má výsledky – historická data se nepřepisují.`);
   if (problems.length) throw new Error('Výsledky nezapsány: nejdřív je potřeba vyřešit problémy výše.');
-  const seasonTies = applyToSeason(season, rules, no, results, membership);
+  const seasonTies = applyToSeason(season, rules, no, results);
   if (seasonTies.length) console.log(`POZOR: shoda bodů v sezóně, pořadí nerozhodnuto: ${JSON.stringify(seasonTies)}`);
   await fs.writeFile(seasonFile, JSON.stringify(season, null, 2) + '\n');
   console.log(`Zapsáno do ${seasonFile}.`);

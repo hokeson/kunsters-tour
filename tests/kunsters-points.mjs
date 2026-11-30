@@ -22,7 +22,6 @@ for (const [historicalId, currentId] of Object.entries(membership.aliases ?? {})
 
 // Výsledky, kde historická Excel tabulka nepostupovala podle propozic. Body v datech
 // zůstávají podle Excelu; výpočet je správně podle propozic.
-const KUNRATICE = 'Excel při shodě STB nedal přednost bydlišti v Kunraticích (propozice 2019–2023), rozhodl jen HCP';
 const NO_PENALTY = 'Excel neodečetl srážku za nízké STB';
 const SCORECARD = 'počet parů opraven podle skórkarty ČGF, body zůstaly podle Excelu';
 const excelExceptions = new Map(Object.entries({
@@ -39,16 +38,10 @@ const excelExceptions = new Map(Object.entries({
   '2021:4:Bareš Roman': NO_PENALTY + ' (celý rok 2021)',
   '2021:5:Hruška Petr': NO_PENALTY + ' (celý rok 2021)',
   '2021:5:Majer Josef': NO_PENALTY + ' (celý rok 2021)',
-  '2021:5:Bareš Roman': NO_PENALTY + ' (celý rok 2021)',
   '2021:6:Majer Josef': NO_PENALTY + ' (celý rok 2021)',
   '2021:7:Bareš Roman': NO_PENALTY + ' (celý rok 2021)',
-  '2022:6:Hruška Petr': KUNRATICE,
-  '2022:6:Bareš Roman': KUNRATICE,
-  '2023:1:Kerzel Jan': KUNRATICE,
-  '2023:1:Bareš Roman': KUNRATICE,
-  '2023:5:Hruška Petr': KUNRATICE,
-  '2023:5:Polák Tomáš': KUNRATICE,
-  '2023:5:Bareš Roman': KUNRATICE,
+  '2022:2:Šíp Jan': 'Excel při shodě STB 34 dal Šípa (HCP 33,6) před Bareše (HCP 42,2), podle HCP by byl Bareš první',
+  '2022:2:Bareš Roman': 'Excel při shodě STB 34 dal Šípa (HCP 33,6) před Bareše (HCP 42,2), podle HCP by byl Bareš první',
   '2024:8:Bareš Roman': NO_PENALTY,
   '2025:3:Majer Josef': SCORECARD + ' (Excel 0 parů, skórkarta 3)',
   '2025:6:Hlavatý Jan': NO_PENALTY,
@@ -77,7 +70,7 @@ for (let year = 2017; year <= 2026; year++) {
       if (!r?.played) continue;
       const member = memberByReg.get(p.reg) ?? memberByName.get(nameKey(p.name));
       const cgf = member && imp?.players.find(x => memberByGolferId.get(Number(x.golferId)) === member);
-      entries.push({ name: p.name, stb: r.stb, pars: r.pars, birdies: r.birdies, eagles: r.eagles ?? 0, hcp: cgf?.hcpBefore ?? null, kunratice: member?.kunratice, stored: r });
+      entries.push({ name: p.name, stb: r.stb, pars: r.pars, birdies: r.birdies, eagles: r.eagles ?? 0, hcp: cgf?.hcpBefore ?? null, stored: r });
     }
     const { results: calc, ties } = scoreTournament(rules, t.coef, entries);
     tournaments++;
@@ -112,8 +105,7 @@ for (let year = 2017; year <= 2026; year++) {
     }
   }
   const rows = season.players.map(p => {
-    const member = memberByReg.get(p.reg) ?? memberByName.get(nameKey(p.name));
-    return { name: p.name, ...seasonTotals(rules, p.results, p.adjustments), hcp: p.hcpAfter ?? p.hcp, kunratice: member?.kunratice, p };
+    return { name: p.name, ...seasonTotals(rules, p.results, p.adjustments), hcp: p.hcpAfter ?? p.hcp, p };
   });
   for (const r of rows) {
     const key = `${year}:season:${r.name}`, num = xs => [...xs].sort((a, b) => b - a).join();

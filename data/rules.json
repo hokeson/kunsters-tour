@@ -1,4 +1,13 @@
 {
-  "2026": {"placePoints":[50,35,25,20,15,10,5,3],"par":2,"birdie":5,"eagle":15,"albatross":30,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"coefficients":{"final1":1.25,"final2":1.5}},
+  "2017": {"placePoints":[40,30,15,10,5],"par":2,"birdie":10,"eagle":30,"albatross":null,"holeInOne":40,"stbPenalties":[],"counted":4,"tie":"higherHcp"},
+  "2018": {"placePoints":[45,30,20,15,10,5],"par":2,"birdie":10,"eagle":30,"albatross":null,"holeInOne":40,"stbPenalties":[],"counted":4,"tie":"higherHcp"},
+  "2019": {"placePoints":[50,35,25,20,15,10,5,3],"par":3,"birdie":10,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[],"counted":4,"tie":"kunraticeHigherHcp"},
+  "2020": {"placePoints":[50,35,25,20,15,10,5,3],"par":3,"birdie":10,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"kunraticeHigherHcp"},
+  "2021": {"placePoints":[50,35,25,20,15,10,5,3],"par":3,"birdie":10,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"kunraticeHigherHcp"},
+  "2022": {"placePoints":[50,35,25,20,15,10,5,3],"par":3,"birdie":10,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"kunraticeHigherHcp"},
+  "2023": {"placePoints":[50,35,25,20,15,10,5,3],"par":3,"birdie":10,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"kunraticeHigherHcp"},
+  "2024": {"placePoints":[50,35,25,20,15,10,5,3],"par":2,"birdie":5,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"lowerHcp"},
+  "2025": {"placePoints":[50,35,25,20,15,10,5,3],"par":2,"birdie":5,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"lowerHcp"},
+  "2026": {"placePoints":[50,35,25,20,15,10,5,3],"par":2,"birdie":5,"eagle":30,"albatross":35,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"counted":5,"tie":"lowerHcp","coefficients":{"final1":1.25,"final2":1.5}},
   "2027": {"placePoints":[50,35,25,20,15,10,5,3],"par":1.5,"birdie":5,"eagle":15,"albatross":30,"holeInOne":50,"stbPenalties":[{"max":9,"points":-20},{"max":14,"points":-10},{"max":19,"points":-5}],"coefficients":{"karlovyVaryJune":1.25,"final1":1.25,"final2":1.5},"provisional":true}
 }

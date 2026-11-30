@@ -20,19 +20,22 @@
       "no": 3,
       "name": "DÝŠINA 26.5.2023",
       "coef": 1,
-      "date": "2023-05-26"
+      "date": "2023-05-26",
+      "cgfId": 1300129532
     },
     {
       "no": 4,
       "name": "LORETA MAJKL CUP 9. 6. 2023, BONUS 1,5",
       "coef": 1.5,
-      "date": "2023-06-09"
+      "date": "2023-06-09",
+      "cgfId": 1300129560
     },
     {
       "no": 5,
       "name": "CASA SERENA 23.6.2023",
       "coef": 1,
-      "date": "2023-06-23"
+      "date": "2023-06-23",
+      "cgfId": 1300129943
     },
     {
       "no": 6,
@@ -43,12 +46,14 @@
     {
       "no": 7,
       "name": "30.9. HAUGSCHLAG BONUS 1,75",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 1300132121
     },
     {
       "no": 8,
       "name": "1.10. HAUGSCHLAG BONUS 2",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 1300132122
     }
   ],
   "players": [

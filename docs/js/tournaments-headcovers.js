@@ -47,7 +47,6 @@ global.KunstersTournaments=Object.freeze({install(deps){
   const api=originalInstall(deps);
   return Object.freeze({...api,
     async tournamentsAll(){const data=await awards();await api.tournamentsAll();injectList(deps.app,data.events||[],deps.pLink);},
-    async tournamentHist(year,no){const event=+year>=2023?await eventFor(year,no):null;await api.tournamentHist(year,no);injectDetail(deps.app,event,deps.pLink);},
     async tournament(id){const ctx=await contextFor(id,deps.SEAS);const event=ctx?await eventFor(ctx.year,ctx.no):null;await api.tournament(id);injectDetail(deps.app,event,deps.pLink);}
   });
 }});

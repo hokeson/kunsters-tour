@@ -16,3 +16,4 @@
  .season-page-nav .season-nav>a:last-child,.season-tournament-nav>a:last-child{grid-column:2;grid-row:2;justify-self:stretch}
  .season-nav-spacer{display:none}
 }
+table.tournament-results th{overflow-wrap:normal;word-break:normal;hyphens:none}

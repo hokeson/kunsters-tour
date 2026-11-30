@@ -43,11 +43,13 @@ async function recordDetail(key){
   const sortRes=rows=>rows.sort((x,y)=>y.year-x.year||y.no-x.no);
   let html='';
   if(key==='eagle'){
-    const list=[...new Set(Object.values(cs))].flatMap(s=>s.eagleList).sort((x,y)=>parseDate(y.d.tournament.date)-parseDate(x.d.tournament.date));
-    html=head('Eagle','Kdo a kdy zahrál eagle (2 a více ran pod par na jamce). Zdroj: skórkarty naimportované z ČGF.')+
-     '<div class="scroll"><table><thead><tr><th>Datum</th><th>Hráč</th><th>Turnaj</th><th class="n">Jamka</th><th class="n">Par</th><th class="n">Rány</th><th>Odkaz</th></tr></thead><tbody>'+
-     list.map(x=>'<tr><td>'+esc(x.d.tournament.date)+'</td><td>'+esc(x.p.name)+'</td><td>'+esc(x.d.tournament.name)+'</td><td class="n">'+x.h.hole+'</td><td class="n">'+x.h.par+'</td><td class="n">'+x.h.strokes+'</td><td><a href="#/t/'+x.d.tournamentId+'/p/'+x.p.golferId+'">skórkarta</a></td></tr>').join('')+'</tbody></table></div>'+
-     '<p class="muted small">Eagle je známý jen z turnajů naimportovaných z ČGF ('+idx.tournaments.length+').</p>';
+    const S=[...new Set(Object.values(cs))];
+    const section=(title,k)=>{const list=S.flatMap(s=>s[k]).sort((x,y)=>parseDate(y.d.tournament.date)-parseDate(x.d.tournament.date));
+     return '<h2>'+title+' ('+list.length+')</h2>'+(list.length?'<div class="scroll"><table><thead><tr><th>Datum</th><th>Hráč</th><th>Turnaj</th><th class="n">Jamka</th><th class="n">Par</th><th class="n">Rány</th><th>Odkaz</th></tr></thead><tbody>'+
+     list.map(x=>'<tr><td>'+esc(x.d.tournament.date)+'</td><td>'+esc(x.p.name)+'</td><td>'+esc(x.d.tournament.name)+'</td><td class="n">'+x.h.hole+'</td><td class="n">'+x.h.par+'</td><td class="n">'+x.h.strokes+'</td><td><a href="#/t/'+x.d.tournamentId+'/p/'+x.p.golferId+'">skórkarta</a></td></tr>').join('')+'</tbody></table></div>':'<p class="muted">Zatím žádný.</p>');};
+    html=head('Eagle, albatros a hole-in-one','Eagle = 2 rány pod par, albatros = 3 rány pod par, hole-in-one = jamka na 1 ránu (počítá se jen jako HIO, ne zároveň jako eagle nebo albatros). Zdroj: skórkarty naimportované z ČGF, jen hráči tour.')+
+     section('Hole-in-one','hioList')+section('Albatros','albatrosList')+section('Eagle','eagleList')+
+     '<p class="muted small">Známe je jen z turnajů naimportovaných z ČGF ('+idx.tournaments.length+').</p>';
   } else if(key==='birdie'||key==='par'){
     const k=key==='birdie'?'birdies':'pars',L=key==='birdie'?'Birdie':'Par';
     const rows=sortRes(res.filter(r=>r[k]>0));const tot=rows.reduce((x,r)=>x+r[k],0);

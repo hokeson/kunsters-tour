@@ -33,3 +33,6 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run 2017-2026 season navigation smoke test
         run: node tests/season-navigation-smoke.mjs
+      - name: Run production GitHub Pages navigation smoke test
+        if: github.event_name != 'pull_request'
+        run: node tests/season-navigation-live-smoke.mjs

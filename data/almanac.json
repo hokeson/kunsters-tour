@@ -8677,12 +8677,12 @@
       "player": "Bareš Roman",
       "reg": "9403946",
       "hcp": 42.2,
-      "strokes": 0,
+      "strokes": null,
       "stb": 34,
       "pars": 1,
       "birdies": 0,
-      "points": 23,
-      "rank": 4
+      "points": 18,
+      "rank": 5
     },
     {
       "year": 2022,
@@ -8695,8 +8695,8 @@
       "stb": 28,
       "pars": 1,
       "birdies": 0,
-      "points": 8,
-      "rank": 7
+      "points": 6,
+      "rank": 8
     },
     {
       "year": 2022,
@@ -8737,8 +8737,8 @@
       "stb": 28,
       "pars": 1,
       "birdies": 0,
-      "points": 6,
-      "rank": 8
+      "points": 8,
+      "rank": 7
     },
     {
       "year": 2022,
@@ -8780,7 +8780,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2022,
@@ -8807,8 +8807,8 @@
       "stb": 34,
       "pars": 0,
       "birdies": 0,
-      "points": 15,
-      "rank": 5
+      "points": 20,
+      "rank": 4
     },
     {
       "year": 2022,
@@ -9422,7 +9422,7 @@
       "strokes": null,
       "stb": 14,
       "pars": 0,
-      "birdies": null,
+      "birdies": 0,
       "points": -10,
       "rank": 11
     },

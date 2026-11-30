@@ -28,7 +28,7 @@ function install(deps){
   }
   function holeStats(c){
     const holes=A(c?.holes);if(!holes.length)return null;
-    let eagles=0,picked=0;holes.forEach(h=>{if(!h)return;if(h.pickedUp||h.type==='PICKED UP')picked++;else if(h.type==='EAGLE'||h.relativeToPar===-2)eagles++;});
+    let eagles=0,picked=0;holes.forEach(h=>{if(!h)return;if(h.pickedUp||h.type==='PICKED UP')picked++;else if(h.type==='EAGLE')eagles++;});
     return {eagles,picked};
   }
   function navHtml(list,year,no){

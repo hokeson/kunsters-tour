@@ -6,7 +6,7 @@ function showStartupError(error){
   console.error(error);
 }
 try{
-  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersHeadcovers'];
+  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersHeadcovers'];
   const missing=required.filter(name=>!window[name]);
   if(missing.length)throw new Error('Chybí moduly: '+missing.join(', '));
 
@@ -14,7 +14,9 @@ try{
   if(!C.app||!('innerHTML' in C.app))throw new Error('Chybí cílový element aplikace.');
   const M=window.KunstersMembers.install(C);
   const R=window.KunstersRules.install(C);
-  const S=window.KunstersSeasons.install({...C,RULES:window.KunstersRules.RULES});
+  const seasonDeps={...C,RULES:window.KunstersRules.RULES};
+  const S0=window.KunstersSeasons.install(seasonDeps);
+  const S=window.KunstersSeasonHeadcovers.install(seasonDeps,S0);
   const deps={...C,...M,...R,...S,RULES:window.KunstersRules.RULES};
   const H=window.KunstersHome.install(deps);
   const P=window.KunstersPlayers.install(deps);

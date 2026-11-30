@@ -19,7 +19,7 @@ function injectDetail(app,event,pLink){
   const meta=app.querySelector('.meta');
   if(meta)meta.insertAdjacentHTML('beforeend',awardPills(event,pLink));
 }
-function injectList(app,pLink){
+function injectList(app,events,pLink){
   const table=app.querySelector('table');
   if(!table||table.dataset.headcovers==='1')return;
   table.dataset.headcovers='1';
@@ -28,7 +28,7 @@ function injectList(app,pLink){
   table.querySelectorAll('tbody tr').forEach(row=>{
     const link=row.querySelector('a[href^="#/turnaj/"]');
     const match=link&&/^#\/turnaj\/(\d+)\/(\d+)$/.exec(link.getAttribute('href'));
-    const event=match?(cache.events.find(e=>+e.year===+match[1]&&+e.no===+match[2])||null):null;
+    const event=match?(events.find(e=>+e.year===+match[1]&&+e.no===+match[2])||null):null;
     row.insertAdjacentHTML('beforeend','<td>'+(event?holder(event.tiger,pLink):'–')+'</td><td>'+(event?holder(event.pig,pLink):'–')+'</td>');
   });
 }
@@ -46,7 +46,7 @@ const originalInstall=base.install.bind(base);
 global.KunstersTournaments=Object.freeze({install(deps){
   const api=originalInstall(deps);
   return Object.freeze({...api,
-    async tournamentsAll(){await awards();await api.tournamentsAll();injectList(deps.app,deps.pLink);},
+    async tournamentsAll(){const data=await awards();await api.tournamentsAll();injectList(deps.app,data.events||[],deps.pLink);},
     async tournamentHist(year,no){const event=+year>=2023?await eventFor(year,no):null;await api.tournamentHist(year,no);injectDetail(deps.app,event,deps.pLink);},
     async tournament(id){const ctx=await contextFor(id,deps.SEAS);const event=ctx?await eventFor(ctx.year,ctx.no):null;await api.tournament(id);injectDetail(deps.app,event,deps.pLink);}
   });

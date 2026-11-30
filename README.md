@@ -51,7 +51,7 @@ Projekt kombinuje několik zdrojů s rozdílnou rolí:
 1. **ČGF** – primární zdroj výsledků jednotlivých turnajů a skórkaret.
 2. **Historické KUNSTERS tabulky** – referenční zdroj uzavřených sezón a kontrola automatických výpočtů.
 3. **Propozice jednotlivých ročníků** – zdroj bodování, koeficientů, počtu započítávaných výsledků a historických tie-breaků.
-4. `docs/data/members.json` – autoritativní seznam členů KUNSTERS včetně historických ID a aliasů.
+4. `data/members.json` – autoritativní seznam členů KUNSTERS včetně historických ID a aliasů.
 5. `docs/data/guests.json` – samostatně potvrzení hosté tour.
 
 ## Členové, hosté a ostatní hráči
@@ -80,18 +80,25 @@ Headcovery vycházejí z pořadí konkrétního turnaje, nikoli z celkových sez
 ## Struktura repozitáře
 
 ```text
-docs/
-├── index.html              GitHub Pages
-├── app.js                  hlavní logika webu
+docs/                       zdroj webu pro GitHub Pages
+├── index.html              vstupní stránka
+├── app.js                  start aplikace a routování
+├── js/                     moduly stránek (sezóny, turnaje, hráči, rekordy, …)
+├── headcovers*.js/.css     putovní headcovery
 ├── style.css               vzhled a responsive layout
-├── img/                    logo a grafické podklady
+├── img/                    logo a grafika (base64, dekóduje se při buildu)
 └── data/
-    ├── imports/            výsledky ČGF a skórkarty
-    ├── seasons/            sezonní výsledky a KUNSTERS body
-    ├── members.json        členové tour a historická ID
     └── guests.json         potvrzení hosté
 
-scripts/                    importní a validační skripty
+data/                       data, při buildu se kopírují do webu jako data/…
+├── almanac.json            historický almanach 2017–2026
+├── seasons/                sezonní výsledky a KUNSTERS body
+├── imports/                výsledky ČGF a skórkarty
+├── members.json            členové tour a historická ID
+└── import-request.json     požadavek na import z ČGF
+
+scripts/                    importní a buildovací skripty
+tests/                      datové testy a Playwright smoke testy
 .github/workflows/          automatizace GitHub Actions
 ```
 

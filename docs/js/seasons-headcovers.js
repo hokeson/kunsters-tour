@@ -40,7 +40,6 @@ function install(d, previous){
   const textHolder=x=>!x?'–':x.unresolved?((x.players||x.tied||[]).join(' / ')||'–'):(x.player||'–');
   const counts=(events,key)=>{const m=new Map();events.forEach(e=>{const x=e[key];if(x&&!x.unresolved&&x.player)m.set(x.player,(m.get(x.player)||0)+1)});return [...m].map(([player,count])=>({player,count})).sort((a,b)=>b.count-a.count||a.player.localeCompare(b.player,'cs'));};
   const holderList=(rows,icon)=>rows.length?rows.map(x=>'<span class="season-hc-player">'+icon.repeat(x.count)+' '+pLink(x.player)+'</span>').join(' · '):'<span class="muted">–</span>';
-  async function tournamentAwards(year,no){const events=await headcoverEvents(),e=events.find(x=>+x.year===+year&&+x.no===+no);if(!e)return '';return '<div class="kpi"><div class="v">🐯 '+esc(textHolder(e.tiger))+'</div><div class="l">Tygřík</div></div><div class="kpi"><div class="v">🐷 '+esc(textHolder(e.pig))+'</div><div class="l">Prasátko</div></div>';}
   async function injectSeason(year){
     if(+year<2023)return;
     const events=(await headcoverEvents()).filter(x=>+x.year===+year).sort((a,b)=>a.no-b.no);if(!events.length)return;
@@ -50,10 +49,8 @@ function install(d, previous){
     app.insertBefore(s,h);
   }
   function reorderSeason(){const points=findHeading('Výsledky'),finalH=findHeading('Konečné pořadí');if(finalH){finalH.textContent='Konečné pořadí podle výsledků KUNSTERS';if(points)moveBlockBefore(finalH,points)}}
-  async function fillHistoricPoints(year,no){if(!getJSON||(+year!==2025&&+year!==2026))return;let s;try{s=await getJSON('data/seasons/'+year+'.json')}catch(e){return}const t=(s.tournaments||[]).find(x=>+x.no===+no);if(!t)return;const rule=RULES.find(x=>+x.year===+year)||{},placeScale=String(rule.place||'50/35/25/20/15/10/5/3').split('/').map(Number),parValue=Number(rule.par)||2,birdieValue=Number(rule.birdie)||5,coef=Number(t.coef)||1,data=(s.players||[]).map(p=>({p,r:(p.results||[]).find(r=>+r.no===+no)})).filter(x=>x.r&&x.r.played).map(x=>x.r).sort((a,b)=>(a.place??99)-(b.place??99)),table=[...app.querySelectorAll('table.season')].find(tb=>[...tb.querySelectorAll('th')].some(th=>titleOf(th)==='Body za pořadí dle STB'));if(!table)return;[...table.querySelectorAll('tbody tr')].forEach((tr,i)=>{const r=data[i];if(!r)return;const td=[...tr.children],place=Number(r.place),placePts=r.placePts??(place>=1&&place<=placeScale.length?placeScale[place-1]:0),parPts=r.parPts??((Number(r.pars)||0)*parValue),birdiePts=r.birdiePts??((Number(r.birdies)||0)*birdieValue);if(td[6])td[6].textContent=placePts;if(td[7])td[7].textContent=parPts;if(td[8])td[8].textContent=birdiePts;if(coef!==1&&td[10]&&(r.bonus==null||r.bonus===''))td[10].textContent=Math.round((Number(r.total)||0)*coef);});}
   const out=Object.assign({},previous);
   if(typeof previous.season==='function')out.season=async y=>{await previous.season(y);reorderSeason();try{await enhanceFinalTable(app,y,d,previous);}catch(e){console.warn('Kunsters season final table enhancement failed',e);}await injectSeason(y);};
-  if(typeof previous.seasonTournament==='function')out.seasonTournament=async(y,no)=>{await previous.seasonTournament(y,no);await fillHistoricPoints(y,no);if(+y>=2023){const awards=await tournamentAwards(y,no),k=app.querySelector('.kpis');if(k&&awards)k.insertAdjacentHTML('beforeend',awards)}};
   return Object.freeze(out);
 }
 global.KunstersSeasonHeadcovers=Object.freeze({install});

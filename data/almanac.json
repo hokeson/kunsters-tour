@@ -242,7 +242,7 @@
       "wins": 7,
       "podiums": 21,
       "titles": 0,
-      "top3Seasons": 2,
+      "top3Seasons": 1,
       "avgStb": 29.93,
       "bestStb": 46,
       "avgStrokes": 109.97,
@@ -278,7 +278,7 @@
       "wins": 6,
       "podiums": 10,
       "titles": 0,
-      "top3Seasons": 0,
+      "top3Seasons": 1,
       "avgStb": 27.54,
       "bestStb": 50,
       "avgStrokes": 127.6,
@@ -963,16 +963,16 @@
     {
       "year": 2022,
       "rank": 3,
-      "player": "Majer Josef",
-      "reg": "18002444",
-      "hcp": 25.3
+      "player": "Bareš Roman",
+      "reg": "9403946",
+      "hcp": 42.2
     },
     {
       "year": 2022,
       "rank": 4,
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": 35.1
+      "player": "Majer Josef",
+      "reg": "18002444",
+      "hcp": 25.3
     },
     {
       "year": 2022,
@@ -984,16 +984,16 @@
     {
       "year": 2022,
       "rank": 6,
-      "player": "Bareš Roman",
-      "reg": "9403946",
-      "hcp": 42.2
+      "player": "Kracík Marek",
+      "reg": "985544",
+      "hcp": 29.9
     },
     {
       "year": 2022,
       "rank": 7,
-      "player": "Kracík Marek",
-      "reg": "985544",
-      "hcp": 29.9
+      "player": "Kerzel Jan",
+      "reg": "18002978",
+      "hcp": 27.4
     },
     {
       "year": 2022,
@@ -1005,23 +1005,23 @@
     {
       "year": 2022,
       "rank": 9,
-      "player": "Bauer Michal",
-      "reg": "18001030",
-      "hcp": 26
+      "player": "Čermák Jan",
+      "reg": "18001546",
+      "hcp": 35.1
     },
     {
       "year": 2022,
       "rank": 10,
-      "player": "Kerzel Jan",
-      "reg": "18002978",
-      "hcp": 27.4
+      "player": "Polák Tomáš",
+      "reg": "18001262",
+      "hcp": 16.5
     },
     {
       "year": 2022,
       "rank": 11,
-      "player": "Polák Tomáš",
-      "reg": "18001262",
-      "hcp": 16.5
+      "player": "Bauer Michal",
+      "reg": "18001030",
+      "hcp": 26
     },
     {
       "year": 2022,
@@ -1441,7 +1441,7 @@
     {
       "year": 2017,
       "no": 1,
-      "name": "Poděbrady 27.5.2016",
+      "name": "Poděbrady 26.5.2017",
       "participants": 8,
       "winner": "Hruška Petr, Kerzel Jan",
       "bestStb": 28,
@@ -3899,7 +3899,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Bauer Michal",
       "reg": "18001030",
       "hcp": 25,
@@ -3913,7 +3913,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Hruška Petr",
       "reg": "18001564",
       "hcp": 20.8,
@@ -3927,7 +3927,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Kerzel Jan",
       "reg": "18002978",
       "hcp": 50,
@@ -3941,7 +3941,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Kliment Tomáš",
       "reg": "18002981",
       "hcp": 54,
@@ -3955,7 +3955,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Opatrný Tomáš",
       "reg": "18001251",
       "hcp": 21.2,
@@ -3969,7 +3969,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Polák Tomáš",
       "reg": "18001262",
       "hcp": 18.7,
@@ -3983,7 +3983,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Čermák Jan",
       "reg": "18001546",
       "hcp": 36,
@@ -3997,7 +3997,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Šíp Jan",
       "reg": "18002809",
       "hcp": 39,
@@ -15146,8 +15146,8 @@
     },
     {
       "area": "2017 datum",
-      "method": "V názvu prvního turnaje je „Poděbrady 27.5.2016“, ačkoli soubor je ročník 2017.",
-      "note": "Pravděpodobně překlep ve zdroji; v almanachu je ponechán původní text."
+      "method": "V Excelu je první turnaj nadepsán „Poděbrady 27.5.2016“, ačkoli soubor je ročník 2017.",
+      "note": "Opraveno na 26. 5. 2017 podle ČGF (turnaj 1300087677) a potvrzení Honzy, že v roce 2016 se ještě nehrálo."
     },
     {
       "area": "Turnajové body",

@@ -339,8 +339,18 @@
           "place": 4
         }
       ],
-      "totalAll": 198,
-      "best": 179,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Karla"
+        },
+        {
+          "points": 10,
+          "note": "od Romea"
+        }
+      ],
+      "totalAll": 218,
+      "best": 199,
       "bestRank": 3,
       "bestPicked": [
         66,
@@ -617,8 +627,18 @@
           "place": 8
         }
       ],
-      "totalAll": 145.5,
-      "best": 145.5,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Hokeho"
+        },
+        {
+          "points": 10,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 165.5,
+      "best": 165.5,
       "bestRank": 6,
       "bestPicked": [
         66.5,
@@ -709,8 +729,18 @@
           "played": false
         }
       ],
-      "totalAll": 119.25,
-      "best": 119.25,
+      "adjustments": [
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": 10,
+          "note": "od Karta"
+        }
+      ],
+      "totalAll": 124.25,
+      "best": 129.25,
       "bestRank": 7,
       "bestPicked": [
         41,
@@ -802,8 +832,26 @@
           "place": 10
         }
       ],
-      "totalAll": 102.5,
-      "best": 102.5,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Karla"
+        },
+        {
+          "points": -10,
+          "note": "od Hokeho"
+        },
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 92.5,
+      "best": 112.5,
       "bestRank": 8,
       "bestPicked": [
         75,
@@ -1088,8 +1136,18 @@
           "place": 5
         }
       ],
-      "totalAll": 75.75,
-      "best": 72.75,
+      "adjustments": [
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": 10,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 80.75,
+      "best": 82.75,
       "bestRank": 11,
       "bestPicked": [
         42,
@@ -1114,8 +1172,8 @@
       "deduct": 52
     },
     "Bauer Michal": {
-      "all": 198,
-      "best": 179,
+      "all": 218,
+      "best": 199,
       "deduct": 19
     },
     "Opatrný Tomáš": {
@@ -1129,19 +1187,19 @@
       "deduct": 4.5
     },
     "Plaček Michal": {
-      "all": 145.5,
-      "best": 145.5,
+      "all": 165.5,
+      "best": 165.5,
       "deduct": 0
     },
     "Majer Josef": {
-      "all": 119.25,
-      "best": 119.25,
-      "deduct": 0
+      "all": 124.25,
+      "best": 129.25,
+      "deduct": -5
     },
     "Bareš Roman": {
-      "all": 102.5,
-      "best": 102.5,
-      "deduct": 0
+      "all": 92.5,
+      "best": 112.5,
+      "deduct": -20
     },
     "Šíp Jan": {
       "all": 111.75,
@@ -1154,9 +1212,9 @@
       "deduct": 0
     },
     "Hruška Petr": {
-      "all": 75.75,
-      "best": 72.75,
-      "deduct": 3
+      "all": 80.75,
+      "best": 82.75,
+      "deduct": -2
     }
   }
 }

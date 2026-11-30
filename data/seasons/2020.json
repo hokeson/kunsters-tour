@@ -334,8 +334,15 @@
           "place": 8
         }
       ],
-      "totalAll": 257.5,
-      "best": 224.5,
+      "adjustments": [
+        {
+          "no": 3,
+          "points": 10,
+          "note": "Majkl Cup od Pepína"
+        }
+      ],
+      "totalAll": 267.5,
+      "best": 234.5,
       "bestRank": 3,
       "bestPicked": [
         56,
@@ -727,8 +734,20 @@
           "place": 4
         }
       ],
-      "totalAll": 186.75,
-      "best": 166.5,
+      "adjustments": [
+        {
+          "no": 5,
+          "points": 10,
+          "note": "Loreta od Pláči"
+        },
+        {
+          "no": 7,
+          "points": 5,
+          "note": "Malevil od Šípáka"
+        }
+      ],
+      "totalAll": 201.75,
+      "best": 181.5,
       "bestRank": 7,
       "bestPicked": [
         56,
@@ -920,8 +939,25 @@
           "place": 7
         }
       ],
-      "totalAll": 64.75,
-      "best": 56.5,
+      "adjustments": [
+        {
+          "no": 4,
+          "points": 10,
+          "note": "Dar. Dvůr od Pepína"
+        },
+        {
+          "no": 6,
+          "points": 10,
+          "note": "Česká Lípa od Hokeho"
+        },
+        {
+          "no": 7,
+          "points": 5,
+          "note": "Malevil od Šípáka"
+        }
+      ],
+      "totalAll": 89.75,
+      "best": 81.5,
       "bestRank": 9,
       "bestPicked": [
         19.5,
@@ -998,8 +1034,20 @@
           "played": false
         }
       ],
-      "totalAll": 59.5,
-      "best": 59.5,
+      "adjustments": [
+        {
+          "no": 1,
+          "points": 10,
+          "note": "Slapy od Janečka"
+        },
+        {
+          "no": 2,
+          "points": 10,
+          "note": "Bohdaneč od Pláči"
+        }
+      ],
+      "totalAll": 79.5,
+      "best": 79.5,
       "bestRank": 10,
       "bestPicked": [
         31.5,
@@ -1094,8 +1142,8 @@
       "deduct": 22
     },
     "Polák Tomáš": {
-      "all": 257.5,
-      "best": 224.5,
+      "all": 267.5,
+      "best": 234.5,
       "deduct": 33
     },
     "Majer Josef": {
@@ -1114,8 +1162,8 @@
       "deduct": 0
     },
     "Janeček Karel": {
-      "all": 186.75,
-      "best": 166.5,
+      "all": 201.75,
+      "best": 181.5,
       "deduct": 20.25
     },
     "Plaček Michal": {
@@ -1124,13 +1172,13 @@
       "deduct": 0
     },
     "Bauer Michal": {
-      "all": 64.75,
-      "best": 56.5,
+      "all": 89.75,
+      "best": 81.5,
       "deduct": 8.25
     },
     "Kracík Marek": {
-      "all": 59.5,
-      "best": 59.5,
+      "all": 79.5,
+      "best": 79.5,
       "deduct": 0
     },
     "Kliment Tomáš": {

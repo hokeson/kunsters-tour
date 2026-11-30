@@ -21,12 +21,16 @@ async function cgfSeasonHcp(year,deps,api){
   return period;
 }
 async function enhanceFinalTable(app,year,deps,api){
-  const h=heading(app,'Konečné pořadí'),table=h?.nextElementSibling?.querySelector('table')||(h?.nextElementSibling?.tagName==='TABLE'?h.nextElementSibling:null);if(!table||table.dataset.seasonEnhanced)return;
-  const a=await deps.ALM(),st=A(a?.standings).filter(x=>x&&+x.year===+year).sort((a,b)=>a.rank-b.rank),period=await cgfSeasonHcp(year,deps,api),K=await memberKey(deps),hr=table.tHead?.rows?.[0];if(!hr||hr.cells.length<3)return;
-  hr.cells[2].textContent='HCP po sezóně';const before=document.createElement('th');before.className='n';before.textContent='HCP před sezónou';hr.insertBefore(before,hr.cells[2]);const pts=document.createElement('th');pts.className='n';pts.textContent='KUNSTERS body';hr.insertBefore(pts,hr.cells[4]);
-  [...table.tBodies[0].rows].forEach((tr,i)=>{const s=st[i]||{},x=period.get(K(s.reg,s.player))||{},b=document.createElement('td');b.className='n';b.textContent=deps.fmt(x.before);tr.insertBefore(b,tr.cells[2]);tr.cells[3].textContent=deps.fmt(x.after);const p=document.createElement('td');p.className='n';p.textContent='–';tr.insertBefore(p,tr.cells[4]);});table.dataset.seasonEnhanced='1';
-  try{const c=await api.seasonCtx(year),ts=A(c?.s?.tournaments).slice().sort((x,y)=>(+x.no||0)-(+y.no||0)),withImp=ts.filter(t=>c?.imp?.[t.no]),hasStatic=A(c?.s?.players).some(p=>p.hcpBefore!=null||p.hcpAfter!=null);if(!hasStatic&&withImp.length&&withImp.length<ts.length){const f=withImp[0],l=withImp[withImp.length-1],note=document.createElement('p');note.className='muted small season-hcp-note';note.textContent='HCP podle výsledků ČGF: před sezónou = HCP před '+f.no+'. turnajem, po sezóně = HCP po '+l.no+'. turnaji. Výsledky ČGF jsou k dispozici pro '+withImp.length+' z '+ts.length+' turnajů.';(table.closest('.scroll')||table).insertAdjacentElement('afterend',note);}}catch(e){}
-  try{const c=await api.seasonCtx(year),points=new Map(A(c?.s?.players).map(p=>[K(p.reg,p.name),p.best]));[...table.tBodies[0].rows].forEach((tr,i)=>{const s=st[i]||{};tr.cells[4].textContent=deps.fmt(points.get(K(s.reg,s.player)));});}catch(e){console.info('KunstersSeasonsHeadcovers: historické KUNSTERS body nejsou v samostatných datech sezóny',year);}
+  // Re-render the final standings through the shared sortable table, so the HCP and points columns survive sorting.
+  const h=heading(app,'Konečné pořadí'),box=h?.nextElementSibling;if(!box||!box.querySelector('table')||box.dataset.seasonEnhanced)return;
+  const a=await deps.ALM(),py=Object.fromEntries(A(a?.playerYears).filter(x=>x&&+x.year===+year).map(x=>[x.player,x])),st=A(a?.standings).filter(x=>x&&+x.year===+year).sort((a,b)=>a.rank-b.rank),period=await cgfSeasonHcp(year,deps,api),K=await memberKey(deps);
+  let c=null;try{c=await api.seasonCtx(year);}catch(e){console.info('KunstersSeasonsHeadcovers: historické KUNSTERS body nejsou v samostatných datech sezóny',year);}
+  const points=new Map(A(c?.s?.players).map(p=>[K(p.reg,p.name),p.best]));
+  const rows=st.map(x=>{const k=K(x.reg,x.player),hp=period.get(k)||{};return Object.assign({},py[x.player]||{},x,{hcpBefore:hp.before??null,hcpAfter:hp.after??null,kpts:points.get(k)??null});});
+  box.outerHTML=deps.table([{k:'rank',label:'#',n:1},{k:'player',label:'Hráč',f:x=>deps.pLink(x.player)},{k:'hcpBefore',label:'HCP před sezónou',n:1},{k:'hcpAfter',label:'HCP po sezóně',n:1},{k:'kpts',label:'KUNSTERS body',n:1},{k:'tournaments',label:'Turnaje',n:1},{k:'wins',label:'Vítězství',n:1},{k:'podiums',label:'Pódia',n:1},{k:'avgStb',label:'Průměr STB',n:1,hs:1},{k:'bestStb',label:'Nejlepší STB',n:1,hs:1}],rows);
+  const scroll=h.nextElementSibling;if(scroll)scroll.dataset.seasonEnhanced='1';
+  const ts=A(c?.s?.tournaments).slice().sort((x,y)=>(+x.no||0)-(+y.no||0)),withImp=ts.filter(t=>c?.imp?.[t.no]),hasStatic=A(c?.s?.players).some(p=>p.hcpBefore!=null||p.hcpAfter!=null);
+  if(scroll&&!hasStatic&&withImp.length&&withImp.length<ts.length){const f=withImp[0],l=withImp[withImp.length-1],note=document.createElement('p');note.className='muted small season-hcp-note';note.textContent='HCP podle výsledků ČGF: před sezónou = HCP před '+f.no+'. turnajem, po sezóně = HCP po '+l.no+'. turnaji. Výsledky ČGF jsou k dispozici pro '+withImp.length+' z '+ts.length+' turnajů.';scroll.insertAdjacentElement('afterend',note);}
 }
 function install(d, previous){
   if(!previous||typeof previous!=='object')return previous;

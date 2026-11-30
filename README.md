@@ -118,9 +118,9 @@ tests/                      datové testy a Playwright smoke testy
 Aktuálně připravujeme další generaci historických statistik a automatizace:
 
 - [x] automatický výpočet KUNSTERS bodů ze skórkaret,
-- [ ] oddělení ČGF a KUNSTERS pořadí,
+- [x] oddělení ČGF a KUNSTERS pořadí,
 - [ ] přesné rozlišení Eagle / Albatros / HIO,
-- [ ] člen / host / ostatní účastník,
+- [x] člen / host / ostatní účastník,
 - [ ] responsive tabulky a sticky hlavičky,
 - [ ] 🐯 tygříci a 🐷 prasátka v turnajích, sezónách, hráčích, profilech a rekordech,
 - [ ] audit dokončených vs. škrtnutých jamek,

@@ -107,6 +107,13 @@ jobs:
                   echo "ERROR: ignored golferId 168119 was treated as a KUNSTERS member or received a scorecard"
                   FAIL=1
                 fi
+
+                SEASON_TOURNAMENT=$(jq -r --arg id "$T" '.year as $y | .tournaments[] | select(((.cgfId // .cgfTournamentId) | tostring) == $id) | "\($y) \(.no)"' data/seasons/*.json | head -1)
+                if [ -n "$SEASON_TOURNAMENT" ]; then
+                  read -r Y N <<< "$SEASON_TOURNAMENT"
+                  echo "--- KUNSTERS body (náhled jen z kategorie $C) ---"
+                  node scripts/kunsters-tournament.js --year "$Y" --no "$N" --import "$OUT" || FAIL=1
+                fi
               else
                 echo "FAILED $T"
                 FAIL=1
@@ -115,6 +122,25 @@ jobs:
               node scripts/import-cgf.js --tournament "$T" --category "$C" || { echo "FAILED $T"; FAIL=1; }
             fi
           done < /tmp/list.txt
+
+          # KUNSTERS body ze skórkaret: zapisují se jen do turnaje v data/seasons, který ještě nemá výsledky.
+          if [ "$DRY_RUN" != "true" ]; then
+            for T in $(cut -d' ' -f1 /tmp/list.txt | sort -u); do
+              SEASON_TOURNAMENT=$(jq -r --arg id "$T" '.year as $y | .tournaments[] | select(((.cgfId // .cgfTournamentId) | tostring) == $id) | "\($y) \(.no)"' data/seasons/*.json | head -1)
+              if [ -z "$SEASON_TOURNAMENT" ]; then
+                echo "Turnaj $T není v data/seasons – KUNSTERS body nespočítány."
+                continue
+              fi
+              read -r Y N <<< "$SEASON_TOURNAMENT"
+              PLAYED=$(jq --argjson no "$N" '[.players[].results[] | select(.no == $no and .played)] | length' "data/seasons/$Y.json")
+              if [ "$PLAYED" -eq 0 ]; then
+                node scripts/kunsters-tournament.js --year "$Y" --no "$N" --write || FAIL=1
+              else
+                echo "Turnaj $Y #$N už má výsledky – jen porovnání, nic se nepřepisuje."
+                node scripts/kunsters-tournament.js --year "$Y" --no "$N" || FAIL=1
+              fi
+            done
+          fi
 
           echo "fail=$FAIL" >> "$GITHUB_ENV"
           echo "dry_run=$DRY_RUN" >> "$GITHUB_ENV"
@@ -136,8 +162,8 @@ jobs:
         run: |
           git config user.name "kunsters-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/imports
-          git diff --cached --quiet || git commit -m "Import CGF tournaments"
+          git add data/imports data/seasons
+          git diff --cached --quiet || git commit -m "Import CGF tournaments and KUNSTERS points"
           git pull --rebase
           git push
 

@@ -34,6 +34,8 @@ KUNSTERS pořadí je až druhá vrstva nad výsledkem turnaje. Do KUNSTERS pořa
 
 Cílem projektu je tento výpočet plně automatizovat ze skórkaret, aby pořadatelé po turnaji nemuseli body ručně přepočítávat.
 
+Výpočet dělá `scripts/kunsters-points.js` podle pravidel ročníku v `data/rules.json` (přepis propozic). Po importu z ČGF workflow spustí `scripts/kunsters-tournament.js`, který body, pořadí turnaje i součty sezóny zapíše do `data/seasons/<rok>.json` – jen pokud tam turnaj už je (s ČGF ID a koeficientem) a ještě nemá výsledky. Ručně: `node scripts/kunsters-tournament.js --year 2026 --no 9` vypíše výpočet a porovná ho s daty. Test `npm run test:points` ověřuje výpočet na všech výsledcích 2017–2026.
+
 Výpočet musí respektovat dobová pravidla, například:
 
 - bodovou stupnici za umístění,
@@ -115,7 +117,7 @@ tests/                      datové testy a Playwright smoke testy
 
 Aktuálně připravujeme další generaci historických statistik a automatizace:
 
-- [ ] automatický výpočet KUNSTERS bodů ze skórkaret,
+- [x] automatický výpočet KUNSTERS bodů ze skórkaret,
 - [ ] oddělení ČGF a KUNSTERS pořadí,
 - [ ] přesné rozlišení Eagle / Albatros / HIO,
 - [ ] člen / host / ostatní účastník,

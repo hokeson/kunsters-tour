@@ -16,7 +16,7 @@
     },
     {
       "label": "Hráčské výsledky",
-      "value": 785
+      "value": 783
     },
     {
       "label": "Celkem birdie",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Celkem parů",
-      "value": 1356
+      "value": 1354
     }
   ],
   "top10": [
@@ -53,8 +53,8 @@
       "player": "Čermák Jan",
       "titles": 1,
       "wins": 1,
-      "podiums": 12,
-      "tournaments": 37
+      "podiums": 11,
+      "tournaments": 36
     },
     {
       "player": "Kerzel Jan",
@@ -201,17 +201,17 @@
       "reg": "18001546",
       "firstYear": 2017,
       "lastYear": 2026,
-      "seasons": 8,
-      "tournaments": 37,
+      "seasons": 7,
+      "tournaments": 36,
       "wins": 1,
-      "podiums": 12,
+      "podiums": 11,
       "titles": 1,
       "top3Seasons": 1,
-      "avgStb": 28.68,
+      "avgStb": 28.44,
       "bestStb": 40,
-      "avgStrokes": 122.74,
+      "avgStrokes": 123.1,
       "bestStrokes": 107,
-      "pars": 31,
+      "pars": 29,
       "birdies": 2
     },
     {
@@ -242,7 +242,7 @@
       "wins": 7,
       "podiums": 21,
       "titles": 0,
-      "top3Seasons": 2,
+      "top3Seasons": 1,
       "avgStb": 29.93,
       "bestStb": 46,
       "avgStrokes": 109.97,
@@ -278,7 +278,7 @@
       "wins": 6,
       "podiums": 10,
       "titles": 0,
-      "top3Seasons": 0,
+      "top3Seasons": 1,
       "avgStb": 27.54,
       "bestStb": 50,
       "avgStrokes": 127.6,
@@ -363,13 +363,13 @@
       "reg": "18002455",
       "firstYear": 2017,
       "lastYear": 2023,
-      "seasons": 6,
-      "tournaments": 25,
+      "seasons": 5,
+      "tournaments": 24,
       "wins": 2,
-      "podiums": 8,
+      "podiums": 7,
       "titles": 0,
       "top3Seasons": 1,
-      "avgStb": 29.62,
+      "avgStb": 28.96,
       "bestStb": 45,
       "avgStrokes": 129,
       "bestStrokes": 114,
@@ -947,13 +947,6 @@
       "hcp": 19.1
     },
     {
-      "year": 2021,
-      "rank": 12,
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": null
-    },
-    {
       "year": 2022,
       "rank": 1,
       "player": "Opatrný Tomáš",
@@ -970,16 +963,16 @@
     {
       "year": 2022,
       "rank": 3,
-      "player": "Majer Josef",
-      "reg": "18002444",
-      "hcp": 25.3
+      "player": "Bareš Roman",
+      "reg": "9403946",
+      "hcp": 42.2
     },
     {
       "year": 2022,
       "rank": 4,
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": 35.1
+      "player": "Majer Josef",
+      "reg": "18002444",
+      "hcp": 25.3
     },
     {
       "year": 2022,
@@ -991,16 +984,16 @@
     {
       "year": 2022,
       "rank": 6,
-      "player": "Bareš Roman",
-      "reg": "9403946",
-      "hcp": 42.2
+      "player": "Kracík Marek",
+      "reg": "985544",
+      "hcp": 29.9
     },
     {
       "year": 2022,
       "rank": 7,
-      "player": "Kracík Marek",
-      "reg": "985544",
-      "hcp": 29.9
+      "player": "Kerzel Jan",
+      "reg": "18002978",
+      "hcp": 27.4
     },
     {
       "year": 2022,
@@ -1012,23 +1005,23 @@
     {
       "year": 2022,
       "rank": 9,
-      "player": "Bauer Michal",
-      "reg": "18001030",
-      "hcp": 26
+      "player": "Čermák Jan",
+      "reg": "18001546",
+      "hcp": 35.1
     },
     {
       "year": 2022,
       "rank": 10,
-      "player": "Kerzel Jan",
-      "reg": "18002978",
-      "hcp": 27.4
+      "player": "Polák Tomáš",
+      "reg": "18001262",
+      "hcp": 16.5
     },
     {
       "year": 2022,
       "rank": 11,
-      "player": "Polák Tomáš",
-      "reg": "18001262",
-      "hcp": 16.5
+      "player": "Bauer Michal",
+      "reg": "18001030",
+      "hcp": 26
     },
     {
       "year": 2022,
@@ -1036,13 +1029,6 @@
       "player": "Plaček Michal",
       "reg": "18002663",
       "hcp": 36.9
-    },
-    {
-      "year": 2022,
-      "rank": 13,
-      "player": "Kliment Tomáš",
-      "reg": "18002455",
-      "hcp": 45.3
     },
     {
       "year": 2023,
@@ -1455,7 +1441,7 @@
     {
       "year": 2017,
       "no": 1,
-      "name": "Poděbrady 27.5.2016",
+      "name": "Poděbrady 26.5.2017",
       "participants": 8,
       "winner": "Hruška Petr, Kerzel Jan",
       "bestStb": 28,
@@ -1756,11 +1742,11 @@
       "year": 2021,
       "no": 5,
       "name": "Beroun 17.9.2021",
-      "participants": 11,
+      "participants": 10,
       "winner": "Janeček Karel",
       "bestStb": 39,
-      "avgStb": 26.64,
-      "bestStrokes": 112
+      "avgStb": 25.6,
+      "bestStrokes": 114
     },
     {
       "year": 2021,
@@ -1786,10 +1772,10 @@
       "year": 2022,
       "no": 1,
       "name": "SLAPY 22.4.2022",
-      "participants": 13,
+      "participants": 12,
       "winner": "Janeček Karel",
       "bestStb": 48,
-      "avgStb": 34.31,
+      "avgStb": 33.42,
       "bestStrokes": 85
     },
     {
@@ -2935,19 +2921,6 @@
     },
     {
       "player": "Kliment Tomáš",
-      "year": 2022,
-      "tournaments": 1,
-      "avgStb": 45,
-      "bestStb": 45,
-      "avgStrokes": null,
-      "bestStrokes": null,
-      "wins": 0,
-      "podiums": 1,
-      "pars": 0,
-      "birdies": 0
-    },
-    {
-      "player": "Kliment Tomáš",
       "year": 2023,
       "tournaments": 4,
       "avgStb": 29.75,
@@ -3741,19 +3714,6 @@
     },
     {
       "player": "Čermák Jan",
-      "year": 2021,
-      "tournaments": 1,
-      "avgStb": 37,
-      "bestStb": 37,
-      "avgStrokes": 112,
-      "bestStrokes": 112,
-      "wins": 0,
-      "podiums": 1,
-      "pars": 2,
-      "birdies": 0
-    },
-    {
-      "player": "Čermák Jan",
       "year": 2022,
       "tournaments": 6,
       "avgStb": 33.5,
@@ -3939,7 +3899,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Bauer Michal",
       "reg": "18001030",
       "hcp": 25,
@@ -3953,7 +3913,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Hruška Petr",
       "reg": "18001564",
       "hcp": 20.8,
@@ -3967,7 +3927,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Kerzel Jan",
       "reg": "18002978",
       "hcp": 50,
@@ -3981,7 +3941,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Kliment Tomáš",
       "reg": "18002981",
       "hcp": 54,
@@ -3995,7 +3955,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Opatrný Tomáš",
       "reg": "18001251",
       "hcp": 21.2,
@@ -4009,7 +3969,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Polák Tomáš",
       "reg": "18001262",
       "hcp": 18.7,
@@ -4023,7 +3983,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Čermák Jan",
       "reg": "18001546",
       "hcp": 36,
@@ -4037,7 +3997,7 @@
     {
       "year": 2017,
       "no": 1,
-      "tournament": "Poděbrady 27.5.2016",
+      "tournament": "Poděbrady 26.5.2017",
       "player": "Šíp Jan",
       "reg": "18002809",
       "hcp": 39,
@@ -8238,20 +8198,6 @@
       "year": 2021,
       "no": 5,
       "tournament": "Beroun 17.9.2021",
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": null,
-      "strokes": 112,
-      "stb": 37,
-      "pars": 2,
-      "birdies": 0,
-      "points": 6,
-      "rank": 2
-    },
-    {
-      "year": 2021,
-      "no": 5,
-      "tournament": "Beroun 17.9.2021",
       "player": "Šíp Jan",
       "reg": "18002809",
       "hcp": 33.7,
@@ -8630,20 +8576,6 @@
       "year": 2022,
       "no": 1,
       "tournament": "SLAPY 22.4.2022",
-      "player": "Kliment Tomáš",
-      "reg": "18002455",
-      "hcp": 45.3,
-      "strokes": null,
-      "stb": 45,
-      "pars": null,
-      "birdies": null,
-      "points": 0,
-      "rank": 2
-    },
-    {
-      "year": 2022,
-      "no": 1,
-      "tournament": "SLAPY 22.4.2022",
       "player": "Kracík Marek",
       "reg": "985544",
       "hcp": 29.9,
@@ -8745,12 +8677,12 @@
       "player": "Bareš Roman",
       "reg": "9403946",
       "hcp": 42.2,
-      "strokes": 0,
+      "strokes": null,
       "stb": 34,
       "pars": 1,
       "birdies": 0,
-      "points": 23,
-      "rank": 4
+      "points": 18,
+      "rank": 5
     },
     {
       "year": 2022,
@@ -8763,8 +8695,8 @@
       "stb": 28,
       "pars": 1,
       "birdies": 0,
-      "points": 8,
-      "rank": 7
+      "points": 6,
+      "rank": 8
     },
     {
       "year": 2022,
@@ -8805,8 +8737,8 @@
       "stb": 28,
       "pars": 1,
       "birdies": 0,
-      "points": 6,
-      "rank": 8
+      "points": 8,
+      "rank": 7
     },
     {
       "year": 2022,
@@ -8848,7 +8780,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2022,
@@ -8875,8 +8807,8 @@
       "stb": 34,
       "pars": 0,
       "birdies": 0,
-      "points": 15,
-      "rank": 5
+      "points": 20,
+      "rank": 4
     },
     {
       "year": 2022,
@@ -9490,7 +9422,7 @@
       "strokes": null,
       "stb": 14,
       "pars": 0,
-      "birdies": null,
+      "birdies": 0,
       "points": -10,
       "rank": 11
     },
@@ -15214,8 +15146,8 @@
     },
     {
       "area": "2017 datum",
-      "method": "V názvu prvního turnaje je „Poděbrady 27.5.2016“, ačkoli soubor je ročník 2017.",
-      "note": "Pravděpodobně překlep ve zdroji; v almanachu je ponechán původní text."
+      "method": "V Excelu je první turnaj nadepsán „Poděbrady 27.5.2016“, ačkoli soubor je ročník 2017.",
+      "note": "Opraveno na 26. 5. 2017 podle ČGF (turnaj 1300087677) a potvrzení Honzy, že v roce 2016 se ještě nehrálo."
     },
     {
       "area": "Turnajové body",
@@ -15247,11 +15179,11 @@
     },
     {
       "year": 2021,
-      "summary": "12 hráčů, 7 turnajů, 71 výsledků"
+      "summary": "11 hráčů, 7 turnajů, 70 výsledků"
     },
     {
       "year": 2022,
-      "summary": "13 hráčů, 8 turnajů, 82 výsledků"
+      "summary": "12 hráčů, 8 turnajů, 81 výsledků"
     },
     {
       "year": 2023,

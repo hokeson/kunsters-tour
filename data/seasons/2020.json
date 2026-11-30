@@ -17,7 +17,9 @@
     {
       "no": 3,
       "name": "MAJKL CUP Loreta PÁTEK 5. června 2020 BONUS 1,5",
-      "coef": 1.5
+      "coef": 1.5,
+      "cgfId": 1300108878,
+      "cgfCategory": 96469
     },
     {
       "no": 4,
@@ -32,12 +34,16 @@
     {
       "no": 6,
       "name": "1. den finále - Česká Lípa /COVID-19 2.října 2020 BONUS 1,75",
-      "coef": 1
+      "coef": 1.75,
+      "cgfId": 1300113476,
+      "cgfCategory": 87661
     },
     {
       "no": 7,
       "name": "2. den finále - Malevil /COVID-19 3. října 2020 BONUS 2",
-      "coef": 1
+      "coef": 2,
+      "cgfId": 1300113136,
+      "cgfCategory": 87629
     }
   ],
   "players": [
@@ -78,6 +84,7 @@
           "pars": 5,
           "birdies": 0,
           "total": 40,
+          "bonus": 60,
           "place": 3
         },
         {
@@ -111,6 +118,7 @@
           "pars": 6,
           "birdies": 0,
           "total": 53,
+          "bonus": 92.75,
           "place": 2
         },
         {
@@ -122,18 +130,19 @@
           "pars": 5,
           "birdies": 0,
           "total": 50,
+          "bonus": 100,
           "place": 2
         }
       ],
-      "totalAll": 251,
-      "best": 234,
+      "totalAll": 360.75,
+      "best": 343.75,
       "bestRank": 1,
       "bestPicked": [
-        53,
-        50,
+        100,
+        92.75,
+        60,
         48,
-        43,
-        40
+        43
       ],
       "hcpBefore": 21.7,
       "hcpAfter": 21.7
@@ -175,6 +184,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 27,
+          "bonus": 40.5,
           "place": 5
         },
         {
@@ -208,6 +218,7 @@
           "pars": 5,
           "birdies": 1,
           "total": 50,
+          "bonus": 87.5,
           "place": 3
         },
         {
@@ -219,17 +230,18 @@
           "pars": 5,
           "birdies": 0,
           "total": 30,
+          "bonus": 60,
           "place": 5
         }
       ],
-      "totalAll": 204,
-      "best": 182,
+      "totalAll": 285,
+      "best": 263,
       "bestRank": 2,
       "bestPicked": [
+        87.5,
+        60,
         51,
-        50,
-        30,
-        27,
+        40.5,
         24
       ],
       "hcpBefore": 17.1,
@@ -272,6 +284,7 @@
           "pars": 5,
           "birdies": 0,
           "total": 35,
+          "bonus": 52.5,
           "place": 4
         },
         {
@@ -305,6 +318,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 32,
+          "bonus": 56,
           "place": 4
         },
         {
@@ -316,17 +330,25 @@
           "pars": 1,
           "birdies": 0,
           "total": 6,
+          "bonus": 12,
           "place": 8
         }
       ],
-      "totalAll": 210,
-      "best": 183,
+      "adjustments": [
+        {
+          "no": 3,
+          "points": 10,
+          "note": "Majkl Cup od Pepína"
+        }
+      ],
+      "totalAll": 267.5,
+      "best": 234.5,
       "bestRank": 3,
       "bestPicked": [
+        56,
+        52.5,
         51,
         35,
-        35,
-        32,
         30
       ],
       "hcpBefore": 19.9,
@@ -369,6 +391,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 59,
+          "bonus": 88.5,
           "place": 1
         },
         {
@@ -402,6 +425,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 8.75,
           "place": 7
         },
         {
@@ -413,18 +437,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 13,
+          "bonus": 26,
           "place": 6
         }
       ],
-      "totalAll": 178,
-      "best": 173,
+      "totalAll": 224.25,
+      "best": 215.5,
       "bestRank": 4,
       "bestPicked": [
-        59,
+        88.5,
         53,
+        26,
         25,
-        23,
-        13
+        23
       ],
       "hcpBefore": 35.2,
       "hcpAfter": 35.2
@@ -466,6 +491,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 35,
+          "bonus": 52.5,
           "place": 2
         },
         {
@@ -499,6 +525,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 59,
+          "bonus": 103.25,
           "place": 1
         },
         {
@@ -510,15 +537,16 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 9
         }
       ],
-      "totalAll": 134,
-      "best": 131,
+      "totalAll": 195.75,
+      "best": 192.75,
       "bestRank": 5,
       "bestPicked": [
-        59,
-        35,
+        103.25,
+        52.5,
         25,
         9,
         3
@@ -556,6 +584,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 11
         },
         {
@@ -589,6 +618,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 13,
+          "bonus": 22.75,
           "place": 6
         },
         {
@@ -600,16 +630,17 @@
           "pars": 2,
           "birdies": 0,
           "total": 56,
+          "bonus": 112,
           "place": 1
         }
       ],
-      "totalAll": 127,
-      "best": 127,
+      "totalAll": 192.75,
+      "best": 192.75,
       "bestRank": 6,
       "bestPicked": [
-        56,
+        112,
         38,
-        13,
+        22.75,
         10,
         10
       ],
@@ -653,6 +684,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 13,
+          "bonus": 19.5,
           "place": 6
         },
         {
@@ -686,6 +718,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 8
         },
         {
@@ -697,18 +730,31 @@
           "pars": 0,
           "birdies": 0,
           "total": 20,
+          "bonus": 40,
           "place": 4
         }
       ],
-      "totalAll": 158,
-      "best": 142,
+      "adjustments": [
+        {
+          "no": 5,
+          "points": 10,
+          "note": "Loreta od Pláči"
+        },
+        {
+          "no": 7,
+          "points": 5,
+          "note": "Malevil od Šípáka"
+        }
+      ],
+      "totalAll": 201.75,
+      "best": 181.5,
       "bestRank": 7,
       "bestPicked": [
         56,
+        40,
         28,
         23,
-        20,
-        15
+        19.5
       ],
       "hcpBefore": 42.4,
       "hcpAfter": 42.4
@@ -750,6 +796,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -776,6 +823,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 9
         },
         {
@@ -787,16 +835,17 @@
           "pars": 1,
           "birdies": 0,
           "total": 28,
+          "bonus": 56,
           "place": 3
         }
       ],
-      "totalAll": 140,
-      "best": 140,
+      "totalAll": 168,
+      "best": 168,
       "bestRank": 8,
       "bestPicked": [
         56,
+        56,
         50,
-        28,
         6,
         0
       ],
@@ -840,6 +889,7 @@
           "pars": 0,
           "birdies": 1,
           "total": 13,
+          "bonus": 19.5,
           "place": 8
         },
         {
@@ -873,6 +923,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 10
         },
         {
@@ -884,18 +935,36 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 10,
           "place": 7
         }
       ],
-      "totalAll": 51,
-      "best": 45,
+      "adjustments": [
+        {
+          "no": 4,
+          "points": 10,
+          "note": "Dar. Dvůr od Pepína"
+        },
+        {
+          "no": 6,
+          "points": 10,
+          "note": "Česká Lípa od Hokeho"
+        },
+        {
+          "no": 7,
+          "points": 5,
+          "note": "Malevil od Šípáka"
+        }
+      ],
+      "totalAll": 89.75,
+      "best": 81.5,
       "bestRank": 9,
       "bestPicked": [
+        19.5,
         13,
-        13,
+        10,
         8,
-        6,
-        5
+        6
       ],
       "hcpBefore": 25.9,
       "hcpAfter": 25.9
@@ -930,6 +999,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 6,
+          "bonus": 9,
           "place": 9
         },
         {
@@ -956,6 +1026,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 18,
+          "bonus": 31.5,
           "place": 5
         },
         {
@@ -963,14 +1034,27 @@
           "played": false
         }
       ],
-      "totalAll": 43,
-      "best": 43,
+      "adjustments": [
+        {
+          "no": 1,
+          "points": 10,
+          "note": "Slapy od Janečka"
+        },
+        {
+          "no": 2,
+          "points": 10,
+          "note": "Bohdaneč od Pláči"
+        }
+      ],
+      "totalAll": 79.5,
+      "best": 79.5,
       "bestRank": 10,
       "bestPicked": [
-        18,
+        31.5,
         13,
+        9,
         6,
-        6
+        0
       ],
       "hcpBefore": 28,
       "hcpAfter": 28
@@ -1012,6 +1096,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 7.5,
           "place": 7
         },
         {
@@ -1031,13 +1116,15 @@
           "played": false
         }
       ],
-      "totalAll": 46,
-      "best": 46,
+      "totalAll": 48.5,
+      "best": 48.5,
       "bestRank": 11,
       "bestPicked": [
         38,
-        5,
-        3
+        7.5,
+        3,
+        0,
+        0
       ],
       "hcpBefore": 44.6,
       "hcpAfter": 44.6
@@ -1045,58 +1132,58 @@
   ],
   "deductions": {
     "Hruška Petr": {
-      "all": 251,
-      "best": 234,
+      "all": 360.75,
+      "best": 343.75,
       "deduct": 17
     },
     "Opatrný Tomáš": {
-      "all": 204,
-      "best": 182,
+      "all": 285,
+      "best": 263,
       "deduct": 22
     },
     "Polák Tomáš": {
-      "all": 210,
-      "best": 183,
-      "deduct": 27
+      "all": 267.5,
+      "best": 234.5,
+      "deduct": 33
     },
     "Majer Josef": {
-      "all": 178,
-      "best": 173,
-      "deduct": 5
+      "all": 224.25,
+      "best": 215.5,
+      "deduct": 8.75
     },
     "Kerzel Jan": {
-      "all": 134,
-      "best": 131,
+      "all": 195.75,
+      "best": 192.75,
       "deduct": 3
     },
     "Šíp Jan": {
-      "all": 127,
-      "best": 127,
+      "all": 192.75,
+      "best": 192.75,
       "deduct": 0
     },
     "Janeček Karel": {
-      "all": 158,
-      "best": 142,
-      "deduct": 16
+      "all": 201.75,
+      "best": 181.5,
+      "deduct": 20.25
     },
     "Plaček Michal": {
-      "all": 140,
-      "best": 140,
+      "all": 168,
+      "best": 168,
       "deduct": 0
     },
     "Bauer Michal": {
-      "all": 51,
-      "best": 45,
-      "deduct": 6
+      "all": 89.75,
+      "best": 81.5,
+      "deduct": 8.25
     },
     "Kracík Marek": {
-      "all": 43,
-      "best": 43,
+      "all": 79.5,
+      "best": 79.5,
       "deduct": 0
     },
     "Kliment Tomáš": {
-      "all": 46,
-      "best": 46,
+      "all": 48.5,
+      "best": 48.5,
       "deduct": 0
     }
   }

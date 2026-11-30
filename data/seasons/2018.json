@@ -8,19 +8,25 @@
       "no": 1,
       "name": "Slapy 20. 4. 2018",
       "coef": 1,
-      "date": "2018-04-20"
+      "date": "2018-04-20",
+      "cgfId": 1300093919,
+      "cgfCategory": 139831
     },
     {
       "no": 2,
       "name": "Barbora 11. 5. 2018",
       "coef": 1,
-      "date": "2018-05-11"
+      "date": "2018-05-11",
+      "cgfId": 1300093835,
+      "cgfCategory": 140049
     },
     {
       "no": 3,
       "name": "MAJKL CUP Loreta 2. 6. 2018 BONUS",
       "coef": 1.5,
-      "date": "2018-06-02"
+      "date": "2018-06-02",
+      "cgfId": 1300094446,
+      "cgfCategory": 138264
     },
     {
       "no": 4,
@@ -93,7 +99,8 @@
           "stb": 33,
           "pars": 3,
           "birdies": 0,
-          "total": 63.0,
+          "total": 36,
+          "bonus": 63,
           "place": 2
         },
         {
@@ -104,7 +111,8 @@
           "stb": 37,
           "pars": 4,
           "birdies": 0,
-          "total": 106,
+          "total": 53,
+          "bonus": 106,
           "place": 1
         }
       ],
@@ -149,7 +157,8 @@
           "stb": 24,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 8
         },
         {
@@ -171,7 +180,8 @@
           "stb": 33,
           "pars": 0,
           "birdies": 0,
-          "total": 78.75,
+          "total": 45,
+          "bonus": 78.75,
           "place": 1
         },
         {
@@ -182,7 +192,8 @@
           "stb": 35,
           "pars": 1,
           "birdies": 0,
-          "total": 64,
+          "total": 32,
+          "bonus": 64,
           "place": 2
         }
       ],
@@ -234,7 +245,8 @@
           "stb": 26,
           "pars": 1,
           "birdies": 0,
-          "total": 18.0,
+          "total": 12,
+          "bonus": 18,
           "place": 5
         },
         {
@@ -256,7 +268,8 @@
           "stb": 29,
           "pars": 1,
           "birdies": 0,
-          "total": 21.0,
+          "total": 12,
+          "bonus": 21,
           "place": 5
         },
         {
@@ -267,7 +280,8 @@
           "stb": 35,
           "pars": 2,
           "birdies": 0,
-          "total": 48,
+          "total": 24,
+          "bonus": 48,
           "place": 3
         }
       ],
@@ -312,7 +326,8 @@
           "stb": 25,
           "pars": 0,
           "birdies": 0,
-          "total": 7.5,
+          "total": 5,
+          "bonus": 7.5,
           "place": 6
         },
         {
@@ -334,7 +349,8 @@
           "stb": 31,
           "pars": 1,
           "birdies": 0,
-          "total": 38.5,
+          "total": 22,
+          "bonus": 38.5,
           "place": 3
         },
         {
@@ -346,6 +362,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 8
         }
       ],
@@ -397,7 +414,8 @@
           "stb": 33,
           "pars": 3,
           "birdies": 0,
-          "total": 31.5,
+          "total": 21,
+          "bonus": 31.5,
           "place": 4
         },
         {
@@ -419,7 +437,8 @@
           "stb": 30,
           "pars": 1,
           "birdies": 0,
-          "total": 29.75,
+          "total": 17,
+          "bonus": 29.75,
           "place": 4
         },
         {
@@ -430,7 +449,8 @@
           "stb": 35,
           "pars": 3,
           "birdies": 0,
-          "total": 42,
+          "total": 21,
+          "bonus": 42,
           "place": 4
         }
       ],
@@ -482,7 +502,8 @@
           "stb": 36,
           "pars": 0,
           "birdies": 0,
-          "total": 67.5,
+          "total": 45,
+          "bonus": 67.5,
           "place": 1
         },
         {
@@ -504,7 +525,8 @@
           "stb": 19,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -516,6 +538,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 7
         }
       ],
@@ -567,7 +590,8 @@
           "stb": 34,
           "pars": 0,
           "birdies": 0,
-          "total": 45.0,
+          "total": 30,
+          "bonus": 45,
           "place": 2
         },
         {
@@ -582,7 +606,8 @@
           "stb": 28,
           "pars": 2,
           "birdies": 0,
-          "total": 15.75,
+          "total": 9,
+          "bonus": 15.75,
           "place": 6
         },
         {
@@ -593,7 +618,8 @@
           "stb": 31,
           "pars": 0,
           "birdies": 0,
-          "total": 10,
+          "total": 5,
+          "bonus": 10,
           "place": 6
         }
       ],
@@ -645,7 +671,8 @@
           "stb": 20,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -667,7 +694,8 @@
           "stb": 28,
           "pars": 1,
           "birdies": 0,
-          "total": 3.5,
+          "total": 2,
+          "bonus": 3.5,
           "place": 7
         },
         {
@@ -678,7 +706,8 @@
           "stb": 33,
           "pars": 2,
           "birdies": 0,
-          "total": 28,
+          "total": 14,
+          "bonus": 28,
           "place": 5
         }
       ],
@@ -716,7 +745,8 @@
           "stb": 34,
           "pars": 5,
           "birdies": 0,
-          "total": 45.0,
+          "total": 30,
+          "bonus": 45,
           "place": 3
         },
         {
@@ -738,7 +768,8 @@
           "stb": 0,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 11
         },
         {
@@ -749,7 +780,8 @@
           "stb": 13,
           "pars": 1,
           "birdies": 0,
-          "total": 4,
+          "total": 2,
+          "bonus": 4,
           "place": 11
         }
       ],
@@ -801,7 +833,8 @@
           "stb": 25,
           "pars": 1,
           "birdies": 0,
-          "total": 3.0,
+          "total": 2,
+          "bonus": 3,
           "place": 7
         },
         {
@@ -823,7 +856,8 @@
           "stb": 21,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 9
         },
         {
@@ -834,7 +868,8 @@
           "stb": 21,
           "pars": 1,
           "birdies": 0,
-          "total": 4,
+          "total": 2,
+          "bonus": 4,
           "place": 10
         }
       ],
@@ -886,7 +921,8 @@
           "stb": 19,
           "pars": 1,
           "birdies": 0,
-          "total": 3.0,
+          "total": 2,
+          "bonus": 3,
           "place": 11
         },
         {
@@ -901,7 +937,8 @@
           "stb": 22,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 8
         },
         {
@@ -912,7 +949,8 @@
           "stb": 23,
           "pars": 1,
           "birdies": 0,
-          "total": 4,
+          "total": 2,
+          "bonus": 4,
           "place": 9
         }
       ],
@@ -957,7 +995,8 @@
           "stb": 23,
           "pars": 0,
           "birdies": 0,
-          "total": 0.0,
+          "total": 0,
+          "bonus": 0,
           "place": 9
         },
         {
@@ -978,7 +1017,9 @@
       "bestRank": 12,
       "bestPicked": [
         0,
-        0.0
+        0,
+        0,
+        0
       ],
       "hcpBefore": 36,
       "hcpAfter": 36

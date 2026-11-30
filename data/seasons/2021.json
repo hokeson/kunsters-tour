@@ -37,14 +37,18 @@
     {
       "no": 6,
       "name": "Haugschlag Waldwiertel 9. 10. 2021 BONUS 1,75",
-      "coef": 1,
-      "date": "2021-10-09"
+      "coef": 1.75,
+      "date": "2021-10-09",
+      "cgfId": 1300119260,
+      "cgfCategory": 71872
     },
     {
       "no": 7,
       "name": "Haugschlag Haugschlag 10.10.2021 BONUS 2",
-      "coef": 1,
-      "date": "2021-10-10"
+      "coef": 2,
+      "date": "2021-10-10",
+      "cgfId": 1300119261,
+      "cgfCategory": 71870
     }
   ],
   "players": [
@@ -85,6 +89,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 25,
+          "bonus": 37.5,
           "place": 3
         },
         {
@@ -118,6 +123,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 53,
+          "bonus": 92.75,
           "place": 1
         },
         {
@@ -129,16 +135,17 @@
           "pars": 0,
           "birdies": 0,
           "total": 50,
+          "bonus": 100,
           "place": 1
         }
       ],
-      "totalAll": 301,
-      "best": 256,
+      "totalAll": 403.25,
+      "best": 345.75,
       "bestRank": 1,
       "bestPicked": [
+        100,
+        92.75,
         53,
-        53,
-        50,
         50,
         50
       ],
@@ -182,6 +189,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 29,
+          "bonus": 43.5,
           "place": 4
         },
         {
@@ -215,6 +223,7 @@
           "pars": 1,
           "birdies": 1,
           "total": 38,
+          "bonus": 66.5,
           "place": 3
         },
         {
@@ -226,18 +235,19 @@
           "pars": 2,
           "birdies": 0,
           "total": 31,
+          "bonus": 62,
           "place": 3
         }
       ],
-      "totalAll": 241,
-      "best": 189,
+      "totalAll": 315,
+      "best": 263,
       "bestRank": 2,
       "bestPicked": [
+        66.5,
+        62,
         53,
-        38,
-        38,
-        31,
-        29
+        43.5,
+        38
       ],
       "hcpBefore": 36,
       "hcpAfter": 36
@@ -279,6 +289,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 44,
+          "bonus": 66,
           "place": 2
         },
         {
@@ -312,6 +323,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 8,
+          "bonus": 14,
           "place": 7
         },
         {
@@ -323,18 +335,29 @@
           "pars": 3,
           "birdies": 0,
           "total": 29,
+          "bonus": 58,
           "place": 4
         }
       ],
-      "totalAll": 141,
-      "best": 125,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Karla"
+        },
+        {
+          "points": 10,
+          "note": "od Romea"
+        }
+      ],
+      "totalAll": 218,
+      "best": 199,
       "bestRank": 3,
       "bestPicked": [
-        44,
-        29,
+        66,
+        58,
         23,
         18,
-        11
+        14
       ],
       "hcpBefore": 26.6,
       "hcpAfter": 26.6
@@ -369,6 +392,7 @@
           "pars": 9,
           "birdies": 0,
           "total": 42,
+          "bonus": 63,
           "place": 5
         },
         {
@@ -402,6 +426,7 @@
           "pars": 1,
           "birdies": 1,
           "total": 28,
+          "bonus": 49,
           "place": 5
         },
         {
@@ -413,17 +438,18 @@
           "pars": 3,
           "birdies": 0,
           "total": 14,
+          "bonus": 28,
           "place": 7
         }
       ],
-      "totalAll": 138,
-      "best": 132,
+      "totalAll": 194,
+      "best": 188,
       "bestRank": 4,
       "bestPicked": [
-        42,
+        63,
+        49,
         40,
         28,
-        14,
         8
       ],
       "hcpBefore": 16.8,
@@ -466,6 +492,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 4.5,
           "place": 9
         },
         {
@@ -499,6 +526,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 16,
+          "bonus": 28,
           "place": 6
         },
         {
@@ -510,17 +538,18 @@
           "pars": 2,
           "birdies": 0,
           "total": 41,
+          "bonus": 82,
           "place": 2
         }
       ],
-      "totalAll": 136,
-      "best": 133,
+      "totalAll": 190.5,
+      "best": 186,
       "bestRank": 5,
       "bestPicked": [
+        82,
         44,
-        41,
+        28,
         26,
-        16,
         6
       ],
       "hcpBefore": 28.5,
@@ -582,6 +611,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 38,
+          "bonus": 66.5,
           "place": 2
         },
         {
@@ -593,18 +623,29 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 6,
           "place": 8
         }
       ],
-      "totalAll": 114,
-      "best": 114,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Hokeho"
+        },
+        {
+          "points": 10,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 165.5,
+      "best": 165.5,
       "bestRank": 6,
       "bestPicked": [
-        38,
+        66.5,
         35,
         28,
         10,
-        3
+        6
       ],
       "hcpBefore": 36.7,
       "hcpAfter": 36.7
@@ -646,6 +687,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 16,
+          "bonus": 24,
           "place": 6
         },
         {
@@ -679,6 +721,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 11
         },
         {
@@ -686,15 +729,25 @@
           "played": false
         }
       ],
-      "totalAll": 109,
-      "best": 109,
+      "adjustments": [
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": 10,
+          "note": "od Karta"
+        }
+      ],
+      "totalAll": 124.25,
+      "best": 129.25,
       "bestRank": 7,
       "bestPicked": [
         41,
         28,
+        24,
         21,
-        16,
-        3
+        5.25
       ],
       "hcpBefore": 34.6,
       "hcpAfter": 34.6
@@ -729,6 +782,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 50,
+          "bonus": 75,
           "place": 1
         },
         {
@@ -762,6 +816,7 @@
           "pars": 0,
           "birdies": 1,
           "total": 10,
+          "bonus": 17.5,
           "place": 10
         },
         {
@@ -773,15 +828,34 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         }
       ],
-      "totalAll": 70,
-      "best": 70,
+      "adjustments": [
+        {
+          "points": 10,
+          "note": "od Karla"
+        },
+        {
+          "points": -10,
+          "note": "od Hokeho"
+        },
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 92.5,
+      "best": 112.5,
       "bestRank": 8,
       "bestPicked": [
-        50,
-        10,
+        75,
+        17.5,
         10,
         0,
         0
@@ -826,6 +900,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 7.5,
           "place": 7
         },
         {
@@ -859,6 +934,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 23,
+          "bonus": 40.25,
           "place": 4
         },
         {
@@ -870,18 +946,19 @@
           "pars": 0,
           "birdies": 0,
           "total": 10,
+          "bonus": 20,
           "place": 6
         }
       ],
-      "totalAll": 82,
-      "best": 77,
+      "totalAll": 111.75,
+      "best": 106.75,
       "bestRank": 9,
       "bestPicked": [
+        40.25,
         26,
-        23,
+        20,
         13,
-        10,
-        5
+        7.5
       ],
       "hcpBefore": 33.7,
       "hcpAfter": 33.7
@@ -923,6 +1000,7 @@
           "pars": 6,
           "birdies": 0,
           "total": 21,
+          "bonus": 31.5,
           "place": 8
         },
         {
@@ -942,6 +1020,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 9
         },
         {
@@ -953,18 +1032,19 @@
           "pars": 3,
           "birdies": 0,
           "total": 9,
+          "bonus": 18,
           "place": 9
         }
       ],
-      "totalAll": 82,
-      "best": 82,
+      "totalAll": 103.75,
+      "best": 103.75,
       "bestRank": 10,
       "bestPicked": [
+        31.5,
         27,
         22,
-        21,
-        9,
-        3
+        18,
+        5.25
       ],
       "hcpBefore": 18.1,
       "hcpAfter": 18.1
@@ -1006,6 +1086,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -1039,6 +1120,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 9,
+          "bonus": 15.75,
           "place": 8
         },
         {
@@ -1050,134 +1132,89 @@
           "pars": 2,
           "birdies": 0,
           "total": 21,
+          "bonus": 42,
           "place": 5
         }
       ],
-      "totalAll": 48,
-      "best": 45,
+      "adjustments": [
+        {
+          "points": -5,
+          "note": "od Karla/mínus STB"
+        },
+        {
+          "points": 10,
+          "note": "od Karla/mínus STB"
+        }
+      ],
+      "totalAll": 80.75,
+      "best": 82.75,
       "bestRank": 11,
       "bestPicked": [
-        21,
-        9,
+        42,
+        15.75,
         6,
         6,
         3
       ],
       "hcpBefore": 19.1,
       "hcpAfter": 19.1
-    },
-    {
-      "name": "Čermák Jan",
-      "rank": 12,
-      "reg": "18001546",
-      "hcp": null,
-      "results": [
-        {
-          "no": 1,
-          "played": false
-        },
-        {
-          "no": 2,
-          "played": false
-        },
-        {
-          "no": 3,
-          "played": false
-        },
-        {
-          "no": 4,
-          "played": false
-        },
-        {
-          "no": 5,
-          "played": true,
-          "strokes": 112,
-          "strokesNote": null,
-          "stb": 37,
-          "pars": 2,
-          "birdies": 0,
-          "total": 6,
-          "place": 2
-        },
-        {
-          "no": 6,
-          "played": false
-        },
-        {
-          "no": 7,
-          "played": false
-        }
-      ],
-      "totalAll": 6,
-      "best": 6,
-      "bestRank": 12,
-      "bestPicked": [
-        6
-      ],
-      "hcpBefore": null,
-      "hcpAfter": null
     }
   ],
   "deductions": {
     "Janeček Karel": {
-      "all": 301,
-      "best": 256,
-      "deduct": 45
+      "all": 403.25,
+      "best": 345.75,
+      "deduct": 57.5
     },
     "Kerzel Jan": {
-      "all": 241,
-      "best": 189,
+      "all": 315,
+      "best": 263,
       "deduct": 52
     },
     "Bauer Michal": {
-      "all": 141,
-      "best": 125,
-      "deduct": 16
+      "all": 218,
+      "best": 199,
+      "deduct": 19
     },
     "Opatrný Tomáš": {
-      "all": 138,
-      "best": 132,
+      "all": 194,
+      "best": 188,
       "deduct": 6
     },
     "Kracík Marek": {
-      "all": 136,
-      "best": 133,
-      "deduct": 3
+      "all": 190.5,
+      "best": 186,
+      "deduct": 4.5
     },
     "Plaček Michal": {
-      "all": 114,
-      "best": 114,
+      "all": 165.5,
+      "best": 165.5,
       "deduct": 0
     },
     "Majer Josef": {
-      "all": 109,
-      "best": 109,
-      "deduct": 0
+      "all": 124.25,
+      "best": 129.25,
+      "deduct": -5
     },
     "Bareš Roman": {
-      "all": 70,
-      "best": 70,
-      "deduct": 0
+      "all": 92.5,
+      "best": 112.5,
+      "deduct": -20
     },
     "Šíp Jan": {
-      "all": 82,
-      "best": 77,
+      "all": 111.75,
+      "best": 106.75,
       "deduct": 5
     },
     "Polák Tomáš": {
-      "all": 82,
-      "best": 82,
+      "all": 103.75,
+      "best": 103.75,
       "deduct": 0
     },
     "Hruška Petr": {
-      "all": 48,
-      "best": 45,
-      "deduct": 3
-    },
-    "Čermák Jan": {
-      "all": 6,
-      "best": 6,
-      "deduct": 0
+      "all": 80.75,
+      "best": 82.75,
+      "deduct": -2
     }
   }
 }

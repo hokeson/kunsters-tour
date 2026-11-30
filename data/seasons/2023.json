@@ -21,21 +21,24 @@
       "name": "DÝŠINA 26.5.2023",
       "coef": 1,
       "date": "2023-05-26",
-      "cgfId": 1300129532
+      "cgfId": 1300129532,
+      "cgfCategory": 45078
     },
     {
       "no": 4,
       "name": "LORETA MAJKL CUP 9. 6. 2023, BONUS 1,5",
       "coef": 1.5,
       "date": "2023-06-09",
-      "cgfId": 1300129560
+      "cgfId": 1300129560,
+      "cgfCategory": 45010
     },
     {
       "no": 5,
       "name": "CASA SERENA 23.6.2023",
       "coef": 1,
       "date": "2023-06-23",
-      "cgfId": 1300129943
+      "cgfId": 1300129943,
+      "cgfCategory": 43884
     },
     {
       "no": 6,
@@ -46,14 +49,16 @@
     {
       "no": 7,
       "name": "30.9. HAUGSCHLAG BONUS 1,75",
-      "coef": 1,
-      "cgfId": 1300132121
+      "coef": 1.75,
+      "cgfId": 1300132121,
+      "cgfCategory": 37802
     },
     {
       "no": 8,
       "name": "1.10. HAUGSCHLAG BONUS 2",
-      "coef": 1,
-      "cgfId": 1300132122
+      "coef": 2,
+      "cgfId": 1300132122,
+      "cgfCategory": 37800
     }
   ],
   "players": [
@@ -105,6 +110,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 15,
+          "bonus": 22.5,
           "place": 8
         },
         {
@@ -138,6 +144,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 8.75,
           "place": 7
         },
         {
@@ -149,18 +156,19 @@
           "pars": 2,
           "birdies": 1,
           "total": 66,
+          "bonus": 132,
           "place": 1
         }
       ],
-      "totalAll": 182,
-      "best": 165,
+      "totalAll": 259.25,
+      "best": 238.5,
       "bestRank": 1,
       "bestPicked": [
-        66,
+        132,
         31,
         29,
         24,
-        15
+        22.5
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -213,6 +221,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 7.5,
           "place": 7
         },
         {
@@ -232,6 +241,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 56,
+          "bonus": 98,
           "place": 1
         },
         {
@@ -243,18 +253,19 @@
           "pars": 0,
           "birdies": 0,
           "total": 15,
+          "bonus": 30,
           "place": 5
         }
       ],
-      "totalAll": 186,
-      "best": 181,
+      "totalAll": 245.5,
+      "best": 238,
       "bestRank": 2,
       "bestPicked": [
-        56,
+        98,
         50,
         35,
-        25,
-        15
+        30,
+        25
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -307,6 +318,7 @@
           "pars": 2,
           "birdies": 1,
           "total": 41,
+          "bonus": 61.5,
           "place": 3
         },
         {
@@ -340,6 +352,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 13,
+          "bonus": 22.75,
           "place": 6
         },
         {
@@ -351,18 +364,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 8,
+          "bonus": 16,
           "place": 7
         }
       ],
-      "totalAll": 222,
-      "best": 195,
+      "totalAll": 260.25,
+      "best": 223.25,
       "bestRank": 3,
       "bestPicked": [
+        61.5,
         59,
         59,
-        41,
-        21,
-        15
+        22.75,
+        21
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -408,6 +422,7 @@
           "pars": 7,
           "birdies": 0,
           "total": 21,
+          "bonus": 31.5,
           "place": 9
         },
         {
@@ -441,6 +456,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 15,
+          "bonus": 26.25,
           "place": 8
         },
         {
@@ -452,18 +468,19 @@
           "pars": 5,
           "birdies": 0,
           "total": 25,
+          "bonus": 50,
           "place": 6
         }
       ],
-      "totalAll": 188,
-      "best": 157,
+      "totalAll": 234.75,
+      "best": 196.75,
       "bestRank": 4,
       "bestPicked": [
         54,
+        50,
         35,
-        25,
-        22,
-        21
+        31.5,
+        26.25
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -516,6 +533,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 38,
+          "bonus": 57,
           "place": 2
         },
         {
@@ -542,6 +560,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -553,16 +572,17 @@
           "pars": 2,
           "birdies": 0,
           "total": 31,
+          "bonus": 62,
           "place": 3
         }
       ],
-      "totalAll": 136,
-      "best": 133,
+      "totalAll": 186,
+      "best": 183,
       "bestRank": 5,
       "bestPicked": [
-        38,
+        62,
+        57,
         35,
-        31,
         23,
         6
       ],
@@ -617,6 +637,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 32,
+          "bonus": 48,
           "place": 4
         },
         {
@@ -650,6 +671,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 47,
+          "bonus": 82.25,
           "place": 2
         },
         {
@@ -661,18 +683,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 6,
           "place": 11
         }
       ],
-      "totalAll": 117,
-      "best": 123,
+      "totalAll": 171.25,
+      "best": 175.25,
       "bestRank": 6,
       "bestPicked": [
-        47,
-        32,
+        82.25,
+        48,
         31,
         8,
-        5
+        6
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -725,6 +748,7 @@
           "pars": 2,
           "birdies": 1,
           "total": 26,
+          "bonus": 39,
           "place": 6
         },
         {
@@ -758,6 +782,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 25,
+          "bonus": 43.75,
           "place": 3
         },
         {
@@ -769,17 +794,18 @@
           "pars": 1,
           "birdies": 0,
           "total": 23,
+          "bonus": 46,
           "place": 4
         }
       ],
-      "totalAll": 106,
-      "best": 108,
+      "totalAll": 160.75,
+      "best": 162.75,
       "bestRank": 7,
       "bestPicked": [
-        26,
+        46,
+        43.75,
+        39,
         25,
-        25,
-        23,
         9
       ],
       "hcpBefore": null,
@@ -833,6 +859,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 13
         },
         {
@@ -866,6 +893,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 11
         },
         {
@@ -877,10 +905,11 @@
           "pars": 1,
           "birdies": 0,
           "total": 6,
+          "bonus": 12,
           "place": 8
         }
       ],
-      "totalAll": 158,
+      "totalAll": 166.25,
       "best": 149,
       "bestRank": 8,
       "bestPicked": [
@@ -920,6 +949,7 @@
           "pars": 0,
           "birdies": 1,
           "total": 10,
+          "bonus": 15,
           "place": 10
         },
         {
@@ -953,6 +983,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 15,
+          "bonus": 26.25,
           "place": 5
         },
         {
@@ -964,18 +995,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 38,
+          "bonus": 76,
           "place": 2
         }
       ],
-      "totalAll": 78,
-      "best": 78,
+      "totalAll": 132.25,
+      "best": 137.25,
       "bestRank": 9,
       "bestPicked": [
-        38,
+        76,
+        26.25,
         20,
         15,
-        10,
-        -5
+        0
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -1028,6 +1060,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 12
         },
         {
@@ -1061,6 +1094,7 @@
           "pars": 0,
           "birdies": 0,
           "total": -10,
+          "bonus": -17.5,
           "place": 12
         },
         {
@@ -1072,10 +1106,11 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         }
       ],
-      "totalAll": 121,
+      "totalAll": 113.5,
       "best": 131,
       "bestRank": 10,
       "bestPicked": [
@@ -1129,6 +1164,7 @@
           "pars": 5,
           "birdies": 0,
           "total": 15,
+          "bonus": 22.5,
           "place": 11
         },
         {
@@ -1162,6 +1198,7 @@
           "pars": 5,
           "birdies": 0,
           "total": 15,
+          "bonus": 26.25,
           "place": 9
         },
         {
@@ -1173,18 +1210,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 6,
           "place": 12
         }
       ],
-      "totalAll": 112,
-      "best": 100,
+      "totalAll": 133.75,
+      "best": 118.75,
       "bestRank": 11,
       "bestPicked": [
         32,
+        26.25,
+        22.5,
         21,
-        17,
-        15,
-        15
+        17
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -1216,6 +1254,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 50,
+          "bonus": 75,
           "place": 1
         },
         {
@@ -1242,6 +1281,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 20,
+          "bonus": 35,
           "place": 4
         },
         {
@@ -1253,16 +1293,18 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 9
         }
       ],
-      "totalAll": 76,
-      "best": 76,
+      "totalAll": 116,
+      "best": 116,
       "bestRank": 12,
       "bestPicked": [
-        50,
-        20,
+        75,
+        35,
         6,
+        0,
         0
       ],
       "hcpBefore": null,
@@ -1309,6 +1351,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 18,
+          "bonus": 27,
           "place": 5
         },
         {
@@ -1342,15 +1385,15 @@
           "played": false
         }
       ],
-      "totalAll": 47,
-      "best": 47,
+      "totalAll": 56,
+      "best": 61,
       "bestRank": 13,
       "bestPicked": [
         28,
-        18,
+        27,
         6,
         0,
-        -5
+        0
       ],
       "hcpBefore": null,
       "hcpAfter": null
@@ -1358,69 +1401,69 @@
   ],
   "deductions": {
     "Hruška Petr": {
-      "all": 182,
-      "best": 165,
-      "deduct": 17
+      "all": 259.25,
+      "best": 238.5,
+      "deduct": 20.75
     },
     "Plaček Michal": {
-      "all": 186,
-      "best": 181,
-      "deduct": 5
+      "all": 245.5,
+      "best": 238,
+      "deduct": 7.5
     },
     "Kerzel Jan": {
-      "all": 222,
-      "best": 195,
-      "deduct": 27
+      "all": 260.25,
+      "best": 223.25,
+      "deduct": 37
     },
     "Opatrný Tomáš": {
-      "all": 188,
-      "best": 157,
-      "deduct": 31
+      "all": 234.75,
+      "best": 196.75,
+      "deduct": 38
     },
     "Janeček Karel": {
-      "all": 136,
-      "best": 133,
+      "all": 186,
+      "best": 183,
       "deduct": 3
     },
     "Bauer Michal": {
-      "all": 117,
-      "best": 123,
-      "deduct": -6
+      "all": 171.25,
+      "best": 175.25,
+      "deduct": -4
     },
     "Majer Josef": {
-      "all": 106,
-      "best": 108,
+      "all": 160.75,
+      "best": 162.75,
       "deduct": -2
     },
     "Kracík Marek": {
-      "all": 158,
+      "all": 166.25,
       "best": 149,
-      "deduct": 9
+      "deduct": 17.25
     },
     "Šíp Jan": {
-      "all": 78,
-      "best": 78,
-      "deduct": 0
+      "all": 132.25,
+      "best": 137.25,
+      "deduct": -5
     },
     "Bareš Roman": {
-      "all": 121,
+      "all": 113.5,
       "best": 131,
-      "deduct": -10
+      "deduct": -17.5
     },
     "Polák Tomáš": {
-      "all": 112,
-      "best": 100,
-      "deduct": 12
+      "all": 133.75,
+      "best": 118.75,
+      "deduct": 15
     },
     "Kliment Tomáš": {
-      "all": 76,
-      "best": 76,
+      "all": 116,
+      "best": 116,
       "deduct": 0
     },
     "Čermák Jan": {
-      "all": 47,
-      "best": 47,
-      "deduct": 0
+      "all": 56,
+      "best": 61,
+      "deduct": -5
     }
   }
 }

@@ -6,35 +6,45 @@
   "tournaments": [
     {
       "no": 1,
-      "name": "Poděbrady 27.5.2017",
+      "name": "Poděbrady 26.5.2017",
       "coef": 1,
-      "date": "2017-05-27"
+      "date": "2017-05-26",
+      "cgfId": 1300087677,
+      "cgfCategory": 156752
     },
     {
       "no": 2,
       "name": "MAJKL CUP 10.6.2017",
-      "coef": 1,
+      "coef": 1.5,
       "date": "2017-06-10"
     },
     {
       "no": 3,
       "name": "Slapy, HCP podvečer 18.8.17",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 1300086117,
+      "cgfCategory": 160555
     },
     {
       "no": 4,
       "name": "Malevil MENTUR, 22.9.17",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 1300091184,
+      "cgfCategory": 146837
     },
     {
       "no": 5,
       "name": "Slapy, HCP tour, 13.10.17",
-      "coef": 2
+      "coef": 2,
+      "cgfId": 1300086125,
+      "cgfCategory": 160547
     },
     {
       "no": 6,
       "name": "Loreta, Hezká hra, 14.10.17",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 1300091375,
+      "cgfCategory": 146275
     }
   ],
   "players": [
@@ -46,10 +56,10 @@
       "hcpAfter": 34.1,
       "results": [
         {"no": 1, "played": true, "strokes": 119, "strokesNote": null, "stb": 26, "pars": 0, "birdies": 0, "total": 10, "place": 3},
-        {"no": 2, "played": true, "strokes": 140, "strokesNote": null, "stb": 15, "pars": 0, "birdies": 0, "total": 0, "place": 7},
+        {"no": 2, "played": true, "strokes": 140, "strokesNote": null, "stb": 15, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 7},
         {"no": 3, "played": false},
         {"no": 4, "played": true, "strokes": null, "strokesNote": "x", "stb": 24, "pars": 1, "birdies": 0, "total": 7, "place": 4},
-        {"no": 5, "played": true, "strokes": 107, "strokesNote": null, "stb": 40, "pars": 0, "birdies": 2, "total": 100, "place": 1},
+        {"no": 5, "played": true, "strokes": 107, "strokesNote": null, "stb": 40, "pars": 0, "birdies": 2, "total": 50, "bonus": 100, "place": 1},
         {"no": 6, "played": true, "strokes": null, "strokesNote": "x", "stb": 27, "pars": 0, "birdies": 0, "total": 30, "place": 2}
       ],
       "totalAll": 147,
@@ -68,7 +78,7 @@
         {"no": 2, "played": false},
         {"no": 3, "played": true, "strokes": 125, "strokesNote": null, "stb": 40, "pars": 0, "birdies": 0, "total": 30, "place": 2},
         {"no": 4, "played": true, "strokes": null, "strokesNote": "x", "stb": 24, "pars": 1, "birdies": 0, "total": 12, "place": 4},
-        {"no": 5, "played": true, "strokes": 119, "strokesNote": null, "stb": 40, "pars": 2, "birdies": 0, "total": 88, "place": 1},
+        {"no": 5, "played": true, "strokes": 119, "strokesNote": null, "stb": 40, "pars": 2, "birdies": 0, "total": 44, "bonus": 88, "place": 1},
         {"no": 6, "played": true, "strokes": null, "strokesNote": "x", "stb": 21, "pars": 0, "birdies": 0, "total": 10, "place": 4}
       ],
       "totalAll": 140,
@@ -84,10 +94,10 @@
       "hcpAfter": 24.7,
       "results": [
         {"no": 1, "played": true, "strokes": 105, "strokesNote": null, "stb": 27, "pars": 1, "birdies": 0, "total": 17, "place": 2},
-        {"no": 2, "played": true, "strokes": 102, "strokesNote": null, "stb": 34, "pars": 3, "birdies": 0, "total": 42.75, "place": 2},
+        {"no": 2, "played": true, "strokes": 102, "strokesNote": null, "stb": 34, "pars": 3, "birdies": 0, "total": 28.5, "bonus": 42.75, "place": 2},
         {"no": 3, "played": true, "strokes": 99, "strokesNote": null, "stb": 39, "pars": 6, "birdies": 1, "total": 37, "place": 3},
         {"no": 4, "played": true, "strokes": 113, "strokesNote": null, "stb": 27, "pars": 2, "birdies": 0, "total": 34, "place": 2},
-        {"no": 5, "played": true, "strokes": 110, "strokesNote": null, "stb": 27, "pars": 3, "birdies": 0, "total": 12, "place": 7},
+        {"no": 5, "played": true, "strokes": 110, "strokesNote": null, "stb": 27, "pars": 3, "birdies": 0, "total": 6, "bonus": 12, "place": 7},
         {"no": 6, "played": true, "strokes": 122, "strokesNote": null, "stb": 19, "pars": 0, "birdies": 0, "total": 5, "place": 5}
       ],
       "totalAll": 147.75,
@@ -103,10 +113,10 @@
       "hcpAfter": 21.1,
       "results": [
         {"no": 1, "played": true, "strokes": 101, "strokesNote": null, "stb": 28, "pars": 4, "birdies": 0, "total": 38, "place": 1},
-        {"no": 2, "played": true, "strokes": 102, "strokesNote": null, "stb": 29, "pars": 4, "birdies": 0, "total": 27, "place": 3},
+        {"no": 2, "played": true, "strokes": 102, "strokesNote": null, "stb": 29, "pars": 4, "birdies": 0, "total": 18, "bonus": 27, "place": 3},
         {"no": 3, "played": false},
         {"no": 4, "played": true, "strokes": 111, "strokesNote": null, "stb": 24, "pars": 2, "birdies": 0, "total": 4, "place": 4},
-        {"no": 5, "played": true, "strokes": 102, "strokesNote": null, "stb": 30, "pars": 3, "birdies": 0, "total": 12, "place": 6},
+        {"no": 5, "played": true, "strokes": 102, "strokesNote": null, "stb": 30, "pars": 3, "birdies": 0, "total": 6, "bonus": 12, "place": 6},
         {"no": 6, "played": true, "strokes": 94, "strokesNote": null, "stb": 37, "pars": 5, "birdies": 0, "total": 50, "place": 1}
       ],
       "totalAll": 131,
@@ -122,10 +132,10 @@
       "hcpAfter": 43,
       "results": [
         {"no": 1, "played": true, "strokes": 139, "strokesNote": null, "stb": 28, "pars": 0, "birdies": 0, "total": 40, "place": 1},
-        {"no": 2, "played": true, "strokes": 126, "strokesNote": null, "stb": 52, "pars": 1, "birdies": 0, "total": 63, "place": 1},
+        {"no": 2, "played": true, "strokes": 126, "strokesNote": null, "stb": 52, "pars": 1, "birdies": 0, "total": 42, "bonus": 63, "place": 1},
         {"no": 3, "played": true, "strokes": null, "strokesNote": "x", "stb": 29, "pars": 1, "birdies": 0, "total": 2, "place": 6},
         {"no": 4, "played": false},
-        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 22, "pars": 1, "birdies": 0, "total": 4, "place": 8},
+        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 22, "pars": 1, "birdies": 0, "total": 2, "bonus": 4, "place": 8},
         {"no": 6, "played": true, "strokes": 141, "strokesNote": null, "stb": 22, "pars": 1, "birdies": 0, "total": 17, "place": 3}
       ],
       "totalAll": 126,
@@ -141,10 +151,10 @@
       "hcpAfter": 34.1,
       "results": [
         {"no": 1, "played": true, "strokes": null, "strokesNote": "xx", "stb": 17, "pars": 1, "birdies": 0, "total": 2, "place": 6},
-        {"no": 2, "played": true, "strokes": null, "strokesNote": "xx", "stb": 25, "pars": 0, "birdies": 0, "total": 0, "place": 4},
+        {"no": 2, "played": true, "strokes": null, "strokesNote": "xx", "stb": 25, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 4},
         {"no": 3, "played": true, "strokes": 110, "strokesNote": null, "stb": 41, "pars": 3, "birdies": 0, "total": 46, "place": 1},
         {"no": 4, "played": true, "strokes": 128, "strokesNote": null, "stb": 26, "pars": 0, "birdies": 0, "total": 15, "place": 3},
-        {"no": 5, "played": true, "strokes": 111, "strokesNote": null, "stb": 38, "pars": 3, "birdies": 0, "total": 42, "place": 2},
+        {"no": 5, "played": true, "strokes": 111, "strokesNote": null, "stb": 38, "pars": 3, "birdies": 0, "total": 21, "bonus": 42, "place": 2},
         {"no": 6, "played": false}
       ],
       "totalAll": 105,
@@ -160,10 +170,10 @@
       "hcpAfter": 19.4,
       "results": [
         {"no": 1, "played": true, "strokes": 100, "strokesNote": null, "stb": 25, "pars": 1, "birdies": 0, "total": 7, "place": 4},
-        {"no": 2, "played": true, "strokes": 98, "strokesNote": null, "stb": 29, "pars": 0, "birdies": 0, "total": 0, "place": 3},
+        {"no": 2, "played": true, "strokes": 98, "strokesNote": null, "stb": 29, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 3},
         {"no": 3, "played": true, "strokes": 104, "strokesNote": null, "stb": 24, "pars": 1, "birdies": 0, "total": 2, "place": 8},
         {"no": 4, "played": false},
-        {"no": 5, "played": true, "strokes": 96, "strokesNote": null, "stb": 34, "pars": 3, "birdies": 2, "total": 72, "place": 3},
+        {"no": 5, "played": true, "strokes": 96, "strokesNote": null, "stb": 34, "pars": 3, "birdies": 2, "total": 36, "bonus": 72, "place": 3},
         {"no": 6, "played": false}
       ],
       "totalAll": 81,
@@ -179,16 +189,16 @@
       "hcpAfter": 25.7,
       "results": [
         {"no": 1, "played": false},
-        {"no": 2, "played": true, "strokes": 105, "strokesNote": null, "stb": 34, "pars": 1, "birdies": 1, "total": 51.75, "place": 2},
+        {"no": 2, "played": true, "strokes": 105, "strokesNote": null, "stb": 34, "pars": 1, "birdies": 1, "total": 34.5, "bonus": 51.75, "place": 2},
         {"no": 3, "played": true, "strokes": null, "strokesNote": "x", "stb": 31, "pars": 4, "birdies": 0, "total": 13, "place": 5},
         {"no": 4, "played": false},
-        {"no": 5, "played": true, "strokes": 106, "strokesNote": null, "stb": 31, "pars": 0, "birdies": 0, "total": 0, "place": 5},
+        {"no": 5, "played": true, "strokes": 106, "strokesNote": null, "stb": 31, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 5},
         {"no": 6, "played": false}
       ],
       "totalAll": 64.75,
       "best": 64.75,
       "bestRank": 8,
-      "bestPicked": [51.75, 13, 0]
+      "bestPicked": [51.75, 13, 0, 0]
     },
     {
       "name": "Plaček Michal",
@@ -201,13 +211,13 @@
         {"no": 2, "played": false},
         {"no": 3, "played": true, "strokes": 123, "strokesNote": null, "stb": 36, "pars": 2, "birdies": 0, "total": 14, "place": 4},
         {"no": 4, "played": true, "strokes": null, "strokesNote": "x", "stb": 34, "pars": 1, "birdies": 0, "total": 42, "place": 1},
-        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 32, "pars": 0, "birdies": 0, "total": 0, "place": 4},
+        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 32, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 4},
         {"no": 6, "played": false}
       ],
       "totalAll": 56,
       "best": 56,
       "bestRank": 9,
-      "bestPicked": [42, 14, 0]
+      "bestPicked": [42, 14, 0, 0]
     },
     {
       "name": "Opatrný Tomáš",
@@ -217,16 +227,16 @@
       "hcpAfter": 19.2,
       "results": [
         {"no": 1, "played": true, "strokes": 102, "strokesNote": null, "stb": 23, "pars": 2, "birdies": 0, "total": 4, "place": 5},
-        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 25, "pars": 1, "birdies": 0, "total": 3, "place": 4},
+        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 25, "pars": 1, "birdies": 0, "total": 2, "bonus": 3, "place": 4},
         {"no": 3, "played": false},
         {"no": 4, "played": false},
-        {"no": 5, "played": true, "strokes": 98, "strokesNote": null, "stb": 32, "pars": 5, "birdies": 0, "total": 20, "place": 4},
+        {"no": 5, "played": true, "strokes": 98, "strokesNote": null, "stb": 32, "pars": 5, "birdies": 0, "total": 10, "bonus": 20, "place": 4},
         {"no": 6, "played": false}
       ],
       "totalAll": 27,
       "best": 27,
       "bestRank": 10,
-      "bestPicked": [20, 4, 3]
+      "bestPicked": [20, 4, 3, 0]
     },
     {
       "name": "Kliment Tomáš",
@@ -236,10 +246,10 @@
       "hcpAfter": 54,
       "results": [
         {"no": 1, "played": true, "strokes": 159, "strokesNote": null, "stb": 23, "pars": 0, "birdies": 0, "total": 0, "place": 5},
-        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 22, "pars": 0, "birdies": 0, "total": 0, "place": 5},
+        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 22, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 5},
         {"no": 3, "played": true, "strokes": null, "strokesNote": "x", "stb": 26, "pars": 0, "birdies": 0, "total": 0, "place": 7},
         {"no": 4, "played": false},
-        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 32, "pars": 1, "birdies": 0, "total": 14, "place": 4},
+        {"no": 5, "played": true, "strokes": null, "strokesNote": "x", "stb": 32, "pars": 1, "birdies": 0, "total": 7, "bonus": 14, "place": 4},
         {"no": 6, "played": false}
       ],
       "totalAll": 14,
@@ -254,16 +264,16 @@
       "hcpBefore": 36,
       "results": [
         {"no": 1, "played": false},
-        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 18, "pars": 0, "birdies": 0, "total": 0, "place": 6},
+        {"no": 2, "played": true, "strokes": null, "strokesNote": "x", "stb": 18, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 6},
         {"no": 3, "played": false},
         {"no": 4, "played": true, "strokes": null, "strokesNote": "x", "stb": 12, "pars": 0, "birdies": 0, "total": 0, "place": 5},
-        {"no": 5, "played": true, "strokes": 131, "strokesNote": null, "stb": 20, "pars": 0, "birdies": 0, "total": 0, "place": 9},
+        {"no": 5, "played": true, "strokes": 131, "strokesNote": null, "stb": 20, "pars": 0, "birdies": 0, "total": 0, "bonus": 0, "place": 9},
         {"no": 6, "played": false}
       ],
       "totalAll": 0,
       "best": 0,
       "bestRank": 12,
-      "bestPicked": [0, 0, 0]
+      "bestPicked": [0, 0, 0, 0]
     }
   ],
   "deductions": {

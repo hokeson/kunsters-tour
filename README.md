@@ -2,6 +2,8 @@
 
 **Historický almanach, výsledky a statistiky kunratické golfové tour od roku 2017.**
 
+> **Projektová pravidla a aktuální source of truth:** viz [`PROJECT_STATUS.md`](PROJECT_STATUS.md). Před auditem, implementací nebo nasazením změn je nutné tento dokument respektovat.
+
 ### 🟢 [Otevřít KUNSTERS Golf Tour](https://<scrubbed-url-domain>/kunsters-tour/)
 
 ---

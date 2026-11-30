@@ -6,7 +6,7 @@ function showStartupError(error){
   console.error(error);
 }
 try{
-  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersHeadcovers'];
+  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersTournament','KunstersHeadcovers'];
   const missing=required.filter(name=>!window[name]);
   if(missing.length)throw new Error('Chybí moduly: '+missing.join(', '));
 
@@ -22,6 +22,7 @@ try{
   const P=window.KunstersPlayers.install(deps);
   const E=window.KunstersRecords.install(deps);
   const T=window.KunstersTournaments.install(deps);
+  const TT=window.KunstersTournament.install(deps);
   const {app,esc,IDX}=C;
 
   const NAV=[['','Almanach'],['sezony','Sezóny'],['turnaje','Turnaje'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
@@ -30,7 +31,8 @@ try{
   function paint(sec,h){const y=(h[0]==='sezona'||h[0]==='turnaj')&&YC[h[1]]?+h[1]:SC[sec]??2021;if(document.body)document.body.style.setProperty('--bg',YC[y]);}
   function nav(cur){const n=document.getElementById('nav');if(n)n.innerHTML=NAV.map(([k,l])=>'<a href="#/'+k+'"'+(cur===k?' class="on"':'')+'>'+l+'</a>').join('');}
   async function route(){
-    const h=location.hash.replace(/^#\/?/,'').split('/');
+    let h=location.hash.replace(/^#\/?/,'').split('/');
+    if(h[0]==='turnaj'&&h[1]&&h[2]){history.replaceState(null,'','#/sezona/'+h[1]+'/turnaj/'+h[2]);h=['sezona',h[1],'turnaj',h[2]];}
     const sec={t:'',sezona:'sezony',turnaj:'turnaje',hrac:'hraci',rekord:'rekordy'}[h[0]]??h[0];
     nav(sec);paint(sec,h);if(document.body)document.body.classList.toggle('wide',h[0]==='pravidla'||h[0]==='sezona');
     try{
@@ -38,10 +40,9 @@ try{
       else if(h[0]==='t'&&h[1])await T.tournament(h[1]);
       else if(h[0]==='sezony')await S.seasons();
       else if(h[0]==='sezona'&&h[2]==='odpocty')await S.seasonDeductions(h[1]);
-      else if(h[0]==='sezona'&&h[2]==='turnaj')await S.seasonTournament(h[1],h[3]);
+      else if(h[0]==='sezona'&&h[2]==='turnaj')await TT.page(h[1],h[3]);
       else if(h[0]==='sezona')await S.season(h[1]);
       else if(h[0]==='turnaje')await T.tournamentsAll();
-      else if(h[0]==='turnaj')await T.tournamentHist(h[1],h[2]);
       else if(h[0]==='hraci')await P.players();
       else if(h[0]==='hrac')await P.playerProfile(h[1]);
       else if(h[0]==='rekordy')await E.records();

@@ -1,5 +1,6 @@
 // Pokrytí dat z ČGF pro stránku Metodika: kolik turnajů, skórkaret a jamek KUNSTERS
-// je doloženo importem z ČGF, kolik chybí a kolik je celkem (podle data/seasons).
+// je doloženo importem z ČGF, kolik chybí a kolik je celkem (podle data/seasons),
+// a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení).
 //   node scripts/build-coverage.js _site/data/cgf-coverage.json
 import fs from 'node:fs/promises';
 import { tournamentEntries } from './kunsters-tournament.js';
@@ -13,7 +14,7 @@ const years = (await fs.readdir('data/seasons')).map(f => /^(\d{4})\.json$/.exec
 const rows = [];
 for (const year of years) {
   const season = await readJson(`data/seasons/${year}.json`);
-  const row = { year, tournaments: 0, tournamentsCgf: 0, scorecards: 0, scorecardsCgf: 0 };
+  const row = { year, tournaments: 0, tournamentsCgf: 0, scorecards: 0, scorecardsCgf: 0, holesPickedUpCgf: 0 };
   for (const t of season.tournaments) {
     const played = season.players.filter(p => p.results.some(r => r.no === t.no && r.played)).length;
     if (!played) continue;
@@ -21,9 +22,10 @@ for (const year of years) {
     row.scorecards += played;
     const cgfId = t.cgfId ?? t.cgfTournamentId;
     const imp = cgfId ? await readJson(`data/imports/${cgfId}.json`).catch(() => null) : null;
-    const cards = imp ? tournamentEntries(season, imp, membership).entries.length : 0;
-    if (cards) row.tournamentsCgf++;
-    row.scorecardsCgf += cards;
+    const cards = imp ? tournamentEntries(season, imp, membership).entries : [];
+    if (cards.length) row.tournamentsCgf++;
+    row.scorecardsCgf += cards.length;
+    row.holesPickedUpCgf += cards.reduce((a, c) => a + c.pickedUpHoles, 0);
   }
   rows.push(row);
 }

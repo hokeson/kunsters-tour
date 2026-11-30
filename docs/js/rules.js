@@ -26,7 +26,7 @@ const CHANGES=[
  [2026,'Jubilejní 10. ročník: 9 turnajů, ale počítá se jen 5 nejlepších (škrtají se 4).']];
 
 function install(deps){
-  const {app, ALM, esc, table} = deps;
+  const {app, ALM, esc, table, getJSON} = deps;
 
 async function rulesPage(){
   const a=await ALM();const cnt={};a.tournaments.forEach(t=>cnt[t.year]=(cnt[t.year]||0)+1);
@@ -45,8 +45,24 @@ async function methodology(){
   const a=await ALM();
   app.innerHTML='<h1>Metodika almanachu</h1><p class="muted">Zdroj: '+esc(a.source)+'</p>'+ 
    table([{k:'area',label:'Oblast'},{k:'method',label:'Postup',f:r=>'<span class="wrap">'+esc(r.method)+'</span>'},{k:'note',label:'Poznámka',f:r=>'<span class="wrap">'+esc(r.note)+'</span>'}],a.methodology)+
-   '<h2>Zdrojová data podle sezón</h2>'+table([{k:'year',label:'Rok',n:1},{k:'summary',label:'Načteno'}],a.seasonSources||[]);
+   '<h2>Zdrojová data podle sezón</h2>'+table([{k:'year',label:'Rok',n:1},{k:'summary',label:'Načteno'}],a.seasonSources||[])+
+   await coverage();
 }
+
+// Pokrytí daty z ČGF: data/cgf-coverage.json vzniká při publikaci webu (scripts/build-coverage.js).
+async function coverage(){
+  const c=await getJSON('data/cgf-coverage.json').catch(()=>null);
+  if(!c?.years?.length)return '';
+  const sum=(xs,k)=>xs.reduce((a,x)=>a+x[k],0);
+  const kinds=[['Turnaje','tournaments',1],['Skórkarty','scorecards',1],['Jamky','scorecards',18]];
+  const total=kinds.map(([label,k,m])=>{const all=sum(c.years,k)*m,cgf=sum(c.years,k+'Cgf')*m;return {label,cgf,miss:all-cgf,all,pct:Math.round(100*cgf/all)+' %'};});
+  const of=(x,k,m)=>(x[k+'Cgf']*m)+' z '+(x[k]*m);
+  return '<h2>Pokrytí daty z ČGF</h2><p class="muted">Kolik KUNSTERS turnajů, skórkaret členů a jejich jamek je doloženo importem z ČGF. Celkem = odehrané výsledky v datech sezón; chybějící vycházejí jen z historických Excel tabulek. Turnaj je z ČGF, když má aspoň jednu skórkartu člena.</p>'+
+   table([{k:'label',label:''},{k:'cgf',label:'Z ČGF',n:1},{k:'miss',label:'Chybí',n:1},{k:'all',label:'Celkem',n:1},{k:'pct',label:'Pokryto'}],total)+
+   '<h3>Podle sezón (z ČGF z celkem)</h3>'+
+   table([{k:'year',label:'Rok',n:1},{k:'t',label:'Turnaje'},{k:'s',label:'Skórkarty'},{k:'h',label:'Jamky'}],c.years.map(x=>({year:x.year,t:of(x,'tournaments',1),s:of(x,'scorecards',1),h:of(x,'scorecards',18)})));
+}
+
 
   return Object.freeze({rulesPage, methodology});
 }

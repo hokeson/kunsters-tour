@@ -6,6 +6,7 @@ on:
       - docs/**
       - data/**
       - scripts/build-index.cjs
+      - scripts/build-coverage.js
       - .github/workflows/pages.yml
   workflow_run:
     workflows: ["Import CGF tournament"]
@@ -41,6 +42,7 @@ jobs:
           cp data/members.json _site/data/members.json
           if [ -d data/seasons ]; then cp -r data/seasons _site/data/seasons; fi
           node scripts/build-index.cjs _site/data/imports
+          node scripts/build-coverage.js _site/data/cgf-coverage.json
           for f in _site/img/*.b64; do [ -e "$f" ] && base64 -d "$f" > "${f%.b64}" && rm "$f"; done
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5

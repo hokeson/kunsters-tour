@@ -24,6 +24,18 @@ const confirmedNonParticipants = new Map([
   ['2026:5', new Set([39830])],
 ]);
 
+// Evidence-backed differences discovered during the 2025-2026 audit. Almanac/Excel
+// values are historical provenance and are intentionally not rewritten.
+const documentedCorrections = new Map([
+  ['2026:5:06801757', [
+    { field: 'pars', originalExcelAlmanacValue: 6, scorecardValue: 5, seasonValue: 5, evidence: 'data/imports/1300148961.json; golferId 170678; PAR holes 1,5,10,14,16' },
+  ]],
+  ['2026:7:18001546', [
+    { field: 'stb', originalExcelAlmanacValue: 26, scorecardValue: 28, seasonValue: 28, evidence: 'data/imports/1300151299.json; detailed netto stbTotal' },
+    { field: 'pars', originalExcelAlmanacValue: 0, scorecardValue: 1, seasonValue: 1, evidence: 'data/imports/1300151299.json; detailed hole types' },
+  ]],
+]);
+
 function countTypes(holes) {
   const counts = { pars: 0, birdies: 0, eagles: 0, hio: 0 };
   for (const hole of holes) {
@@ -58,7 +70,9 @@ async function auditSeason(year) {
       name: tournament.name,
       tournamentId: tournament.cgfId ?? null,
       importAvailable: false,
-      categories: [],
+      declaredCategories: [tournament.cgfCategory, ...(tournament.cgfCategories ?? [])].filter(value => value != null).map(Number).sort((a, b) => a - b),
+      relevantMemberCategories: [],
+      observedImportCategories: [],
       seasonPlayers: season.players.filter(player => player.results.some(result => result.no === tournament.no && result.played)).length,
       validMemberScorecards: 0,
       guestsOrNonMembers: 0,
@@ -67,27 +81,36 @@ async function auditSeason(year) {
       stbMatches: 0,
       pickupMatches: 0,
       completeStrokeMatches: 0,
+      almanacConflict: false,
+      corrections: [],
+      evidence: [],
+      openItems: [],
       issues: [],
     };
 
     if (!tournament.cgfId) {
-      row.issues.push('No CGF tournament ID; historical values left unverified');
+      const issue = 'No CGF tournament ID; historical values left unverified';
+      row.issues.push(issue);
+      row.openItems.push(issue);
       report.push(row);
       continue;
     }
 
     const imported = await readImport(tournament.cgfId);
     if (!imported) {
-      row.issues.push('CGF tournament ID known but import unavailable; historical values left unverified');
+      const issue = 'CGF tournament ID known but import unavailable; historical values left unverified';
+      row.issues.push(issue);
+      row.openItems.push(issue);
       report.push(row);
       continue;
     }
     row.importAvailable = true;
     assert.equal(Number(imported.tournamentId), Number(tournament.cgfId), `${year} #${tournament.no}: import tournamentId mismatch`);
-    const categories = new Set([tournament.cgfCategory, ...(tournament.cgfCategories ?? [])].filter(value => value != null).map(Number));
+    const observedCategories = new Set();
+    const relevantMemberCategories = new Set(row.declaredCategories);
 
     for (const cgfPlayer of imported.players ?? []) {
-      if (cgfPlayer.categoryId != null) categories.add(Number(cgfPlayer.categoryId));
+      if (cgfPlayer.categoryId != null) observedCategories.add(Number(cgfPlayer.categoryId));
       if (ignoredGolferIds.has(Number(cgfPlayer.golferId))) continue;
       if (historicalGuests.get(`${year}:${tournament.no}`)?.has(Number(cgfPlayer.golferId))) {
         row.guestsOrNonMembers += 1;
@@ -125,6 +148,7 @@ async function auditSeason(year) {
       }
 
       assert.ok(result?.played, `${year} #${tournament.no} ${seasonPlayer.name}: scorecard not used by season`);
+      if (cgfPlayer.categoryId != null) relevantMemberCategories.add(Number(cgfPlayer.categoryId));
       assert.equal(Number(result.stb), Number(cgfPlayer.stbTotal), `${year} #${tournament.no} ${seasonPlayer.name}: STB mismatch`);
       row.stbMatches += 1;
 
@@ -148,11 +172,22 @@ async function auditSeason(year) {
       assert.equal(Number(result.eagles ?? 0), types.eagles, `${year} #${tournament.no} ${seasonPlayer.name}: EAGLE mismatch`);
       if ('hio' in result || types.hio > 0) assert.equal(Number(result.hio ?? 0), types.hio, `${year} #${tournament.no} ${seasonPlayer.name}: HIO mismatch`);
 
+      const reg = String(seasonPlayer.reg);
+      const corrections = documentedCorrections.get(`${year}:${tournament.no}:${reg}`) ?? [];
+      for (const correction of corrections) {
+        assert.equal(Number(result[correction.field] ?? 0), Number(correction.seasonValue), `${year} #${tournament.no} ${seasonPlayer.name}: documented correction not reflected in season`);
+        row.corrections.push({ player: seasonPlayer.name, reg, ...correction });
+        row.evidence.push(correction.evidence);
+      }
+
       checked.add(`${seasonPlayer.reg}:${tournament.no}`);
       row.validMemberScorecards += 1;
     }
 
-    row.categories = [...categories].sort((a, b) => a - b);
+    row.observedImportCategories = [...observedCategories].sort((a, b) => a - b);
+    row.relevantMemberCategories = [...relevantMemberCategories].sort((a, b) => a - b);
+    row.almanacConflict = row.corrections.length > 0;
+    row.evidence = [...new Set(row.evidence)];
     for (const player of season.players) {
       const result = player.results.find(value => value.no === tournament.no);
       if (result?.played) assert.ok(checked.has(`${player.reg}:${tournament.no}`), `${year} #${tournament.no} ${player.name}: played result has no matched member scorecard`);

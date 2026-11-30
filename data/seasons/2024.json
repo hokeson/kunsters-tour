@@ -8,19 +8,25 @@
       "no": 1,
       "name": "Beroun 19.4.2024",
       "coef": 1,
-      "date": "2024-04-19"
+      "date": "2024-04-19",
+      "cgfId": 1300134690,
+      "cgfCategory": 31445
     },
     {
       "no": 2,
       "name": "Konopiště - Radecký 3.5.2024",
       "coef": 1,
-      "date": "2024-05-03"
+      "date": "2024-05-03",
+      "cgfId": 1300134832,
+      "cgfCategory": 31046
     },
     {
       "no": 3,
       "name": "Terasy Ústí nad Labem 17.5.2024",
       "coef": 1,
-      "date": "2024-05-17"
+      "date": "2024-05-17",
+      "cgfId": 1300135732,
+      "cgfCategory": 28608
     },
     {
       "no": 4,
@@ -32,18 +38,20 @@
       "no": 5,
       "name": "Konopiště - d'Este 21.6.2024",
       "coef": 1,
-      "date": "2024-06-21"
+      "date": "2024-06-21",
+      "cgfId": 1300136613,
+      "cgfCategory": 26100
     },
     {
       "no": 7,
       "name": "Finále 1. den Německo - BONUS 1,25 21.9.2024",
-      "coef": 1,
+      "coef": 1.25,
       "date": "2024-09-21"
     },
     {
       "no": 8,
       "name": "Finále 2.den Německo - BONUS 1,50 22.9.2024",
-      "coef": 1,
+      "coef": 1.5,
       "date": "2024-09-22"
     }
   ],
@@ -118,6 +126,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 56,
+          "bonus": 70,
           "place": 1
         },
         {
@@ -129,17 +138,18 @@
           "pars": 0,
           "birdies": 1,
           "total": 30,
+          "bonus": 45,
           "place": 3
         }
       ],
-      "totalAll": 236,
-      "best": 193,
+      "totalAll": 265,
+      "best": 222,
       "bestRank": 1,
       "bestPicked": [
-        56,
+        70,
+        45,
         44,
         39,
-        30,
         24
       ],
       "hcpBefore": 22.2,
@@ -208,6 +218,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 20,
+          "bonus": 25,
           "place": 5
         },
         {
@@ -219,17 +230,18 @@
           "pars": 4,
           "birdies": 1,
           "total": 63,
+          "bonus": 94.5,
           "place": 1
         }
       ],
-      "totalAll": 145,
-      "best": 143,
+      "totalAll": 181.5,
+      "best": 179.5,
       "bestRank": 2,
       "bestPicked": [
-        63,
+        94.5,
         32,
+        25,
         21,
-        20,
         7
       ],
       "hcpBefore": 14.8,
@@ -305,6 +317,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 23,
+          "bonus": 28.75,
           "place": 4
         },
         {
@@ -316,17 +329,18 @@
           "pars": 4,
           "birdies": 0,
           "total": 43,
+          "bonus": 64.5,
           "place": 2
         }
       ],
-      "totalAll": 171,
-      "best": 152,
+      "totalAll": 198.25,
+      "best": 179.25,
       "bestRank": 3,
       "bestPicked": [
-        43,
+        64.5,
         35,
         33,
-        23,
+        28.75,
         18
       ],
       "hcpBefore": 12.6,
@@ -402,6 +416,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 6.25,
           "place": 7
         },
         {
@@ -413,18 +428,19 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 4.5,
           "place": 8
         }
       ],
-      "totalAll": 175,
-      "best": 169,
+      "totalAll": 177.75,
+      "best": 170.25,
       "bestRank": 4,
       "bestPicked": [
         58,
         54,
         27,
         25,
-        5
+        6.25
       ],
       "hcpBefore": 41.3,
       "hcpAfter": 41.3
@@ -499,6 +515,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 39,
+          "bonus": 48.75,
           "place": 2
         },
         {
@@ -510,16 +527,17 @@
           "pars": 3,
           "birdies": 0,
           "total": 26,
+          "bonus": 39,
           "place": 4
         }
       ],
-      "totalAll": 141,
-      "best": 137,
+      "totalAll": 163.75,
+      "best": 159.75,
       "bestRank": 5,
       "bestPicked": [
+        48.75,
         39,
         39,
-        26,
         21,
         12
       ],
@@ -679,6 +697,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 10,
+          "bonus": 12.5,
           "place": 6
         },
         {
@@ -690,18 +709,19 @@
           "pars": 0,
           "birdies": 0,
           "total": 5,
+          "bonus": 7.5,
           "place": 7
         }
       ],
-      "totalAll": 144,
-      "best": 135,
+      "totalAll": 149,
+      "best": 137.5,
       "bestRank": 7,
       "bestPicked": [
         52,
         39,
         22,
-        12,
-        10
+        12.5,
+        12
       ],
       "hcpBefore": 33.2,
       "hcpAfter": 33.2
@@ -845,6 +865,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 27,
+          "bonus": 33.75,
           "place": 3
         },
         {
@@ -856,16 +877,17 @@
           "pars": 0,
           "birdies": 0,
           "total": 10,
+          "bonus": 15,
           "place": 6
         }
       ],
-      "totalAll": 86,
-      "best": 86,
+      "totalAll": 97.75,
+      "best": 97.75,
       "bestRank": 9,
       "bestPicked": [
         35,
-        27,
-        10,
+        33.75,
+        15,
         7,
         7
       ],
@@ -942,6 +964,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 3.75,
           "place": 8
         },
         {
@@ -953,14 +976,15 @@
           "pars": 0,
           "birdies": 1,
           "total": 20,
+          "bonus": 30,
           "place": 5
         }
       ],
-      "totalAll": 66,
-      "best": 61,
+      "totalAll": 76.75,
+      "best": 71,
       "bestRank": 10,
       "bestPicked": [
-        20,
+        30,
         18,
         12,
         7,
@@ -1039,6 +1063,7 @@
         3,
         0,
         0,
+        0,
         0
       ],
       "hcpBefore": 35.4,
@@ -1047,28 +1072,28 @@
   ],
   "deductions": {
     "Hruška Petr": {
-      "all": 236,
-      "best": 193,
+      "all": 265,
+      "best": 222,
       "deduct": 43
     },
     "Polák Tomáš": {
-      "all": 145,
-      "best": 143,
+      "all": 181.5,
+      "best": 179.5,
       "deduct": 2
     },
     "Opatrný Tomáš": {
-      "all": 171,
-      "best": 152,
+      "all": 198.25,
+      "best": 179.25,
       "deduct": 19
     },
     "Bareš Roman": {
-      "all": 175,
-      "best": 169,
-      "deduct": 6
+      "all": 177.75,
+      "best": 170.25,
+      "deduct": 7.5
     },
     "Majer Josef": {
-      "all": 141,
-      "best": 137,
+      "all": 163.75,
+      "best": 159.75,
       "deduct": 4
     },
     "Bauer Michal": {
@@ -1077,9 +1102,9 @@
       "deduct": 0
     },
     "Šíp Jan": {
-      "all": 144,
-      "best": 135,
-      "deduct": 9
+      "all": 149,
+      "best": 137.5,
+      "deduct": 11.5
     },
     "Janeček Karel": {
       "all": 100,
@@ -1087,14 +1112,14 @@
       "deduct": 0
     },
     "Kracík Marek": {
-      "all": 86,
-      "best": 86,
+      "all": 97.75,
+      "best": 97.75,
       "deduct": 0
     },
     "Kerzel Jan": {
-      "all": 66,
-      "best": 61,
-      "deduct": 5
+      "all": 76.75,
+      "best": 71,
+      "deduct": 5.75
     },
     "Čermák Jan": {
       "all": 3,

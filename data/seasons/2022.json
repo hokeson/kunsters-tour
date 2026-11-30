@@ -8,25 +8,33 @@
       "no": 1,
       "name": "SLAPY 22.4.2022",
       "coef": 1,
-      "date": "2022-04-22"
+      "date": "2022-04-22",
+      "cgfId": 1300120765,
+      "cgfCategory": 68447
     },
     {
       "no": 2,
       "name": "ALBATROS 13.5.2022",
       "coef": 1,
-      "date": "2022-05-13"
+      "date": "2022-05-13",
+      "cgfId": 1300122768,
+      "cgfCategory": 62998
     },
     {
       "no": 3,
       "name": "MLADÁ BOLESLAV 27.5.2022",
       "coef": 1,
-      "date": "2022-05-27"
+      "date": "2022-05-27",
+      "cgfId": 1300123038,
+      "cgfCategory": 62266
     },
     {
       "no": 4,
       "name": "MAJKL CUP 10. 6. 2022, BONUS 1,5",
       "coef": 1.5,
-      "date": "2022-06-10"
+      "date": "2022-06-10",
+      "cgfId": 1300122440,
+      "cgfCategory": 63848
     },
     {
       "no": 5,
@@ -43,12 +51,16 @@
     {
       "no": 7,
       "name": "1. finálový turnaj - Haugschlag BONUS 1,75",
-      "coef": 1
+      "coef": 1.75,
+      "cgfId": 1300125598,
+      "cgfCategory": 55169
     },
     {
       "no": 8,
       "name": "2. finálový turnaj - Haugschlag BONUS 2",
-      "coef": 1
+      "coef": 2,
+      "cgfId": 1300125599,
+      "cgfCategory": 55167
     }
   ],
   "players": [
@@ -93,6 +105,7 @@
           "pars": 8,
           "birdies": 0,
           "total": 59,
+          "bonus": 88.5,
           "place": 2
         },
         {
@@ -126,6 +139,7 @@
           "pars": 7,
           "birdies": 0,
           "total": 56,
+          "bonus": 98,
           "place": 2
         },
         {
@@ -137,17 +151,18 @@
           "pars": 6,
           "birdies": 0,
           "total": 53,
+          "bonus": 106,
           "place": 2
         }
       ],
-      "totalAll": 329,
-      "best": 265,
+      "totalAll": 453.5,
+      "best": 389.5,
       "bestRank": 1,
       "bestPicked": [
+        106,
+        98,
+        88.5,
         59,
-        59,
-        56,
-        53,
         38
       ],
       "hcpBefore": 16.3,
@@ -201,6 +216,7 @@
           "pars": 3,
           "birdies": 0,
           "total": 24,
+          "bonus": 36,
           "place": 5
         },
         {
@@ -234,6 +250,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 62,
+          "bonus": 108.5,
           "place": 1
         },
         {
@@ -245,17 +262,18 @@
           "pars": 2,
           "birdies": 0,
           "total": -4,
+          "bonus": -8,
           "place": 11
         }
       ],
-      "totalAll": 215,
-      "best": 204,
+      "totalAll": 269.5,
+      "best": 262.5,
       "bestRank": 2,
       "bestPicked": [
-        62,
+        108.5,
         59,
         41,
-        24,
+        36,
         18
       ],
       "hcpBefore": 20.3,
@@ -309,6 +327,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 32,
+          "bonus": 48,
           "place": 4
         },
         {
@@ -342,6 +361,7 @@
           "pars": 0,
           "birdies": null,
           "total": -10,
+          "bonus": -17.5,
           "place": 11
         },
         {
@@ -353,17 +373,18 @@
           "pars": 1,
           "birdies": 0,
           "total": 18,
+          "bonus": 36,
           "place": 5
         }
       ],
-      "totalAll": 135,
-      "best": 139,
+      "totalAll": 161.5,
+      "best": 173,
       "bestRank": 3,
       "bestPicked": [
+        48,
         44,
         37,
-        32,
-        18,
+        36,
         8
       ],
       "hcpBefore": 25.3,
@@ -417,6 +438,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 31,
+          "bonus": 46.5,
           "place": 3
         },
         {
@@ -450,12 +472,12 @@
           "played": false
         }
       ],
-      "totalAll": 144,
-      "best": 136,
+      "totalAll": 159.5,
+      "best": 151.5,
       "bestRank": 4,
       "bestPicked": [
+        46.5,
         35,
-        31,
         25,
         24,
         21
@@ -511,6 +533,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 4.5,
           "place": 8
         },
         {
@@ -537,6 +560,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 25,
+          "bonus": 43.75,
           "place": 3
         },
         {
@@ -548,18 +572,19 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 6,
           "place": 9
         }
       ],
-      "totalAll": 176,
-      "best": 170,
+      "totalAll": 199.25,
+      "best": 191.75,
       "bestRank": 5,
       "bestPicked": [
         66,
         56,
-        25,
+        43.75,
         20,
-        3
+        6
       ],
       "hcpBefore": 35.9,
       "hcpAfter": 35.9
@@ -605,6 +630,7 @@
           "pars": 1,
           "birdies": 1,
           "total": 63,
+          "bonus": 94.5,
           "place": 1
         },
         {
@@ -638,6 +664,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 10
         },
         {
@@ -649,15 +676,16 @@
           "pars": 2,
           "birdies": 0,
           "total": 56,
+          "bonus": 112,
           "place": 1
         }
       ],
-      "totalAll": 163,
-      "best": 163,
+      "totalAll": 250.5,
+      "best": 250.5,
       "bestRank": 6,
       "bestPicked": [
-        63,
-        56,
+        112,
+        94.5,
         23,
         11,
         10
@@ -725,6 +753,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 9
         },
         {
@@ -736,18 +765,19 @@
           "pars": 2,
           "birdies": 0,
           "total": 11,
+          "bonus": 22,
           "place": 7
         }
       ],
-      "totalAll": 161,
-      "best": 161,
+      "totalAll": 174.25,
+      "best": 174.25,
       "bestRank": 7,
       "bestPicked": [
         65,
         41,
         41,
-        11,
-        3
+        22,
+        5.25
       ],
       "hcpBefore": 29.9,
       "hcpAfter": 29.9
@@ -800,6 +830,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 11,
+          "bonus": 16.5,
           "place": 7
         },
         {
@@ -826,6 +857,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 18,
+          "bonus": 31.5,
           "place": 5
         },
         {
@@ -837,18 +869,19 @@
           "pars": 1,
           "birdies": 0,
           "total": -2,
+          "bonus": -4,
           "place": 10
         }
       ],
-      "totalAll": 139,
-      "best": 130,
+      "totalAll": 156,
+      "best": 145,
       "bestRank": 8,
       "bestPicked": [
         56,
+        31.5,
         25,
-        18,
-        16,
-        15
+        16.5,
+        16
       ],
       "hcpBefore": 33.8,
       "hcpAfter": 33.8
@@ -901,6 +934,7 @@
           "pars": 2,
           "birdies": 0,
           "total": 6,
+          "bonus": 9,
           "place": 10
         },
         {
@@ -934,6 +968,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 22,
+          "bonus": 38.5,
           "place": 6
         },
         {
@@ -945,15 +980,16 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 6,
           "place": 8
         }
       ],
-      "totalAll": 121,
-      "best": 104,
+      "totalAll": 143.5,
+      "best": 120.5,
       "bestRank": 9,
       "bestPicked": [
+        38.5,
         37,
-        22,
         18,
         16,
         11
@@ -1009,6 +1045,7 @@
           "pars": 4,
           "birdies": 0,
           "total": 12,
+          "bonus": 18,
           "place": 9
         },
         {
@@ -1035,6 +1072,7 @@
           "pars": 1,
           "birdies": 0,
           "total": 23,
+          "bonus": 40.25,
           "place": 4
         },
         {
@@ -1046,17 +1084,18 @@
           "pars": 0,
           "birdies": 0,
           "total": 25,
+          "bonus": 50,
           "place": 3
         }
       ],
-      "totalAll": 133,
-      "best": 118,
+      "totalAll": 181.25,
+      "best": 166.25,
       "bestRank": 10,
       "bestPicked": [
+        50,
         48,
-        25,
-        23,
-        12,
+        40.25,
+        18,
         10
       ],
       "hcpBefore": 27.4,
@@ -1096,6 +1135,7 @@
           "pars": 6,
           "birdies": 0,
           "total": 28,
+          "bonus": 42,
           "place": 6
         },
         {
@@ -1129,6 +1169,7 @@
           "pars": 1,
           "birdies": 1,
           "total": 18,
+          "bonus": 31.5,
           "place": 7
         },
         {
@@ -1140,16 +1181,17 @@
           "pars": 3,
           "birdies": 0,
           "total": 19,
+          "bonus": 38,
           "place": 6
         }
       ],
-      "totalAll": 99,
-      "best": 90,
+      "totalAll": 145.5,
+      "best": 136.5,
       "bestRank": 11,
       "bestPicked": [
-        28,
-        19,
-        18,
+        42,
+        38,
+        31.5,
         16,
         9
       ],
@@ -1197,6 +1239,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 0,
+          "bonus": 0,
           "place": 11
         },
         {
@@ -1216,6 +1259,7 @@
           "pars": 0,
           "birdies": 0,
           "total": 3,
+          "bonus": 5.25,
           "place": 8
         },
         {
@@ -1227,142 +1271,83 @@
           "pars": 0,
           "birdies": 0,
           "total": 20,
+          "bonus": 40,
           "place": 4
         }
       ],
-      "totalAll": 26,
-      "best": 26,
+      "totalAll": 48.25,
+      "best": 48.25,
       "bestRank": 12,
       "bestPicked": [
-        20,
-        3,
+        40,
+        5.25,
         3,
         0,
         0
       ],
       "hcpBefore": 36.9,
       "hcpAfter": 36.9
-    },
-    {
-      "name": "Kliment Tomáš",
-      "rank": 13,
-      "reg": "18002455",
-      "hcp": 45.3,
-      "results": [
-        {
-          "no": 1,
-          "played": true,
-          "strokes": null,
-          "strokesNote": "x",
-          "stb": 45,
-          "pars": null,
-          "birdies": null,
-          "total": 0,
-          "place": 2
-        },
-        {
-          "no": 2,
-          "played": false
-        },
-        {
-          "no": 3,
-          "played": false
-        },
-        {
-          "no": 4,
-          "played": false
-        },
-        {
-          "no": 5,
-          "played": false
-        },
-        {
-          "no": 6,
-          "played": false
-        },
-        {
-          "no": 7,
-          "played": false
-        },
-        {
-          "no": 8,
-          "played": false
-        }
-      ],
-      "totalAll": 0,
-      "best": 0,
-      "bestRank": 13,
-      "bestPicked": [
-        0
-      ],
-      "hcpBefore": 45.3,
-      "hcpAfter": 45.3
     }
   ],
   "deductions": {
     "Opatrný Tomáš": {
-      "all": 329,
-      "best": 265,
+      "all": 453.5,
+      "best": 389.5,
       "deduct": 64
     },
     "Hruška Petr": {
-      "all": 215,
-      "best": 204,
-      "deduct": 11
+      "all": 269.5,
+      "best": 262.5,
+      "deduct": 7
     },
     "Majer Josef": {
-      "all": 135,
-      "best": 139,
-      "deduct": -4
+      "all": 161.5,
+      "best": 173,
+      "deduct": -11.5
     },
     "Čermák Jan": {
-      "all": 144,
-      "best": 136,
+      "all": 159.5,
+      "best": 151.5,
       "deduct": 8
     },
     "Janeček Karel": {
-      "all": 176,
-      "best": 170,
-      "deduct": 6
+      "all": 199.25,
+      "best": 191.75,
+      "deduct": 7.5
     },
     "Bareš Roman": {
-      "all": 163,
-      "best": 163,
+      "all": 250.5,
+      "best": 250.5,
       "deduct": 0
     },
     "Kracík Marek": {
-      "all": 161,
-      "best": 161,
+      "all": 174.25,
+      "best": 174.25,
       "deduct": 0
     },
     "Šíp Jan": {
-      "all": 139,
-      "best": 130,
-      "deduct": 9
+      "all": 156,
+      "best": 145,
+      "deduct": 11
     },
     "Bauer Michal": {
-      "all": 121,
-      "best": 104,
-      "deduct": 17
+      "all": 143.5,
+      "best": 120.5,
+      "deduct": 23
     },
     "Kerzel Jan": {
-      "all": 133,
-      "best": 118,
+      "all": 181.25,
+      "best": 166.25,
       "deduct": 15
     },
     "Polák Tomáš": {
-      "all": 99,
-      "best": 90,
+      "all": 145.5,
+      "best": 136.5,
       "deduct": 9
     },
     "Plaček Michal": {
-      "all": 26,
-      "best": 26,
-      "deduct": 0
-    },
-    "Kliment Tomáš": {
-      "all": 0,
-      "best": 0,
+      "all": 48.25,
+      "best": 48.25,
       "deduct": 0
     }
   }

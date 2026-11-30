@@ -16,7 +16,7 @@
     },
     {
       "label": "Hráčské výsledky",
-      "value": 785
+      "value": 783
     },
     {
       "label": "Celkem birdie",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Celkem parů",
-      "value": 1356
+      "value": 1354
     }
   ],
   "top10": [
@@ -53,8 +53,8 @@
       "player": "Čermák Jan",
       "titles": 1,
       "wins": 1,
-      "podiums": 12,
-      "tournaments": 37
+      "podiums": 11,
+      "tournaments": 36
     },
     {
       "player": "Kerzel Jan",
@@ -201,17 +201,17 @@
       "reg": "18001546",
       "firstYear": 2017,
       "lastYear": 2026,
-      "seasons": 8,
-      "tournaments": 37,
+      "seasons": 7,
+      "tournaments": 36,
       "wins": 1,
-      "podiums": 12,
+      "podiums": 11,
       "titles": 1,
       "top3Seasons": 1,
-      "avgStb": 28.68,
+      "avgStb": 28.44,
       "bestStb": 40,
-      "avgStrokes": 122.74,
+      "avgStrokes": 123.1,
       "bestStrokes": 107,
-      "pars": 31,
+      "pars": 29,
       "birdies": 2
     },
     {
@@ -363,13 +363,13 @@
       "reg": "18002455",
       "firstYear": 2017,
       "lastYear": 2023,
-      "seasons": 6,
-      "tournaments": 25,
+      "seasons": 5,
+      "tournaments": 24,
       "wins": 2,
-      "podiums": 8,
+      "podiums": 7,
       "titles": 0,
       "top3Seasons": 1,
-      "avgStb": 29.62,
+      "avgStb": 28.96,
       "bestStb": 45,
       "avgStrokes": 129,
       "bestStrokes": 114,
@@ -947,13 +947,6 @@
       "hcp": 19.1
     },
     {
-      "year": 2021,
-      "rank": 12,
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": null
-    },
-    {
       "year": 2022,
       "rank": 1,
       "player": "Opatrný Tomáš",
@@ -1036,13 +1029,6 @@
       "player": "Plaček Michal",
       "reg": "18002663",
       "hcp": 36.9
-    },
-    {
-      "year": 2022,
-      "rank": 13,
-      "player": "Kliment Tomáš",
-      "reg": "18002455",
-      "hcp": 45.3
     },
     {
       "year": 2023,
@@ -1756,11 +1742,11 @@
       "year": 2021,
       "no": 5,
       "name": "Beroun 17.9.2021",
-      "participants": 11,
+      "participants": 10,
       "winner": "Janeček Karel",
       "bestStb": 39,
-      "avgStb": 26.64,
-      "bestStrokes": 112
+      "avgStb": 25.6,
+      "bestStrokes": 114
     },
     {
       "year": 2021,
@@ -1786,10 +1772,10 @@
       "year": 2022,
       "no": 1,
       "name": "SLAPY 22.4.2022",
-      "participants": 13,
+      "participants": 12,
       "winner": "Janeček Karel",
       "bestStb": 48,
-      "avgStb": 34.31,
+      "avgStb": 33.42,
       "bestStrokes": 85
     },
     {
@@ -2935,19 +2921,6 @@
     },
     {
       "player": "Kliment Tomáš",
-      "year": 2022,
-      "tournaments": 1,
-      "avgStb": 45,
-      "bestStb": 45,
-      "avgStrokes": null,
-      "bestStrokes": null,
-      "wins": 0,
-      "podiums": 1,
-      "pars": 0,
-      "birdies": 0
-    },
-    {
-      "player": "Kliment Tomáš",
       "year": 2023,
       "tournaments": 4,
       "avgStb": 29.75,
@@ -3737,19 +3710,6 @@
       "wins": 0,
       "podiums": 3,
       "pars": 8,
-      "birdies": 0
-    },
-    {
-      "player": "Čermák Jan",
-      "year": 2021,
-      "tournaments": 1,
-      "avgStb": 37,
-      "bestStb": 37,
-      "avgStrokes": 112,
-      "bestStrokes": 112,
-      "wins": 0,
-      "podiums": 1,
-      "pars": 2,
       "birdies": 0
     },
     {
@@ -8238,20 +8198,6 @@
       "year": 2021,
       "no": 5,
       "tournament": "Beroun 17.9.2021",
-      "player": "Čermák Jan",
-      "reg": "18001546",
-      "hcp": null,
-      "strokes": 112,
-      "stb": 37,
-      "pars": 2,
-      "birdies": 0,
-      "points": 6,
-      "rank": 2
-    },
-    {
-      "year": 2021,
-      "no": 5,
-      "tournament": "Beroun 17.9.2021",
       "player": "Šíp Jan",
       "reg": "18002809",
       "hcp": 33.7,
@@ -8625,20 +8571,6 @@
       "birdies": 1,
       "points": 48,
       "rank": 4
-    },
-    {
-      "year": 2022,
-      "no": 1,
-      "tournament": "SLAPY 22.4.2022",
-      "player": "Kliment Tomáš",
-      "reg": "18002455",
-      "hcp": 45.3,
-      "strokes": null,
-      "stb": 45,
-      "pars": null,
-      "birdies": null,
-      "points": 0,
-      "rank": 2
     },
     {
       "year": 2022,
@@ -15247,11 +15179,11 @@
     },
     {
       "year": 2021,
-      "summary": "12 hráčů, 7 turnajů, 71 výsledků"
+      "summary": "11 hráčů, 7 turnajů, 70 výsledků"
     },
     {
       "year": 2022,
-      "summary": "13 hráčů, 8 turnajů, 82 výsledků"
+      "summary": "12 hráčů, 8 turnajů, 81 výsledků"
     },
     {
       "year": 2023,

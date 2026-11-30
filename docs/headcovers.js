@@ -35,9 +35,15 @@ async function members(){
   return {resolve:player=>{
     if(!player)return null;
     const rawId=player.golferId??player.playerId??player.cgfGolferId;
-    if(rawId!=null){const key=String(rawId);if(ignored.has(key))return null;const id=aliases.get(key)||key;return byId.get(id)||null;}
+    if(rawId!=null){
+      const key=String(rawId);
+      if(ignored.has(key))return null;
+      const id=aliases.get(key)||key;
+      const member=byId.get(id);
+      if(member)return member;
+    }
     const registration=regKey(player.reg??player.memberNumber??player.registrationNumber??player.cgfNumber);
-    if(registration)return byReg.get(registration)||null;
+    if(registration){const member=byReg.get(registration);if(member)return member;}
     const matches=byName.get(memberNameKey(player.player??player.name))||[];
     return matches.length===1?matches[0]:null;
   }};
@@ -106,6 +112,6 @@ function holder(x){
   return '<div class="hc-holder"><strong>'+person(x.player)+'</strong><span>'+x.stb+' STB'+(x.hcp!=null?' · HCP '+String(x.hcp).replace('.',','):'')+(x.override?' · ručně potvrzeno':'')+'</span></div>';
 }
 function ranking(title,rows,emoji){return '<section class="hc-rank"><h2>'+emoji+' '+title+'</h2>'+(rows.length?'<ol>'+rows.map(x=>'<li><span>'+person(x.player)+'</span><b>'+x.count+'×</b></li>').join('')+'</ol>':'<p class="muted">Zatím bez potvrzených držitelů.</p>')+'</section>';}
-function render({events}){return '<div class="hc-page"><div class="hc-hero"><div><div class="hc-kicker">KUNSTERS TRADICE · OD 2023</div><h1>Putovní headcovery</h1><p>Po každém turnaji putuje <b>tygřík</b> k vítězi a <b>prasátko</b> k hráči s nejnižším Stablefordem. Při shodě se použije pravidlo platné pro daný headcover a sezonu.</p></div><div class="hc-icons" aria-hidden="true"><span>🐯</span><span>🐷</span></div></div><div class="hc-summary">'+ranking('Nejvíce tygříků',aggregate(events,'tiger'),'🐯')+ranking('Nejvíce prasátek',aggregate(events,'pig'),'🐷')+'</div><h2>Historie po turnajích</h2><div class="hc-scroll"><table class="hc-table"><thead><tr><th>Sezóna</th><th>Turnaj</th><th>🐯 Tygřík</th><th>🐷 Prasátko</th></tr></thead><tbody>'+events.map(e=>'<tr><td><a href="#/sezona/'+e.year+'">'+e.year+'</a></td><td><a href="#/turnaj/'+e.year+'/'+e.no+'">'+esc(e.name)+'</a></td><td>'+holder(e.tiger)+'</td><td>'+holder(e.pig)+'</td></tr>').join('')+'</tbody></table></div><div class="hc-note"><b>Historická pravidla:</b> Tygřík: v roce 2023 při shodě nejprve Kunratice a potom horší HCP; od roku 2024 nižší HCP. Prasátko: v roce 2023 při shodě nejnižšího STB lepší HCP; od roku 2024 horší HCP. Pokud dostupná historická data shodu bezpečně nerozhodnou, zobrazí se všichni zbývající kandidáti a headcover se do souhrnného počtu nezapočítá.</div></div>';}
+function render({events}){return '<div class="hc-page"><div class="hc-hero"><div><div class="hc-kicker">KUNSTERS TRADICE · OD 2023</div><h1>Putovní headcovery</h1><p>Po každém turnaji putuje <b>tygřík</b> k vítězi a <b>prasátko</b> k hráči s nejnižším Stablefordem. Při shodě se použije pravidlo platné pro daný headcover a sezonu.</p></div><div class="hc-icons" aria-hidden="true"><span>42f</span><span>437</span></div></div><div class="hc-summary">'+ranking('Nejvíce tygříků',aggregate(events,'tiger'),'42f')+ranking('Nejvíce prasátek',aggregate(events,'pig'),'437')+'</div><h2>Historie po turnajích</h2><div class="hc-scroll"><table class="hc-table"><thead><tr><th>Sezóna</th><th>Turnaj</th><th>42f Tygřík</th><th>437 Prasátko</th></tr></thead><tbody>'+events.map(e=>'<tr><td><a href="#/sezona/'+e.year+'">'+e.year+'</a></td><td><a href="#/turnaj/'+e.year+'/'+e.no+'">'+esc(e.name)+'</a></td><td>'+holder(e.tiger)+'</td><td>'+holder(e.pig)+'</td></tr>').join('')+'</tbody></table></div><div class="hc-note"><b>Historická pravidla:</b> Tygřík: v roce 2023 při shodě nejprve Kunratice a potom horší HCP; od roku 2024 nižší HCP. Prasátko: v roce 2023 při shodě nejnižšího STB lepší HCP; od roku 2024 horší HCP. Pokud dostupná historická data shodu bezpečně nerozhodnou, zobrazí se všichni zbývající kandidáti a headcover se do souhrnného počtu nezapočítá.</div></div>';}
 window.KunstersHeadcovers={build,render,async page(){return render(await build());}};
 })();

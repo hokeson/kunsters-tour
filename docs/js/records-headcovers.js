@@ -17,7 +17,7 @@ function section(events,deps){
 function inject(app,html){
   if(app.querySelector('.records-headcovers'))return;
   const wrap=document.createElement('section');wrap.className='records-headcovers';wrap.innerHTML=html;
-  const first=app.querySelector('h2');if(first)first.insertAdjacentElement('beforebegin',wrap);else app.appendChild(wrap);
+  const target=app.querySelector('#skrtle');if(target)target.insertAdjacentElement('beforebegin',wrap);else app.appendChild(wrap);
 }
 const originalInstall=base.install.bind(base);
 global.KunstersRecords=Object.freeze({install(deps){

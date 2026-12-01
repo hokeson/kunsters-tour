@@ -166,3 +166,5 @@ td,th{overflow-wrap:anywhere}
 @media(max-width:1050px){.two{grid-template-columns:1fr}main{width:min(100% - 24px,900px)}}
 @media(max-width:650px){main{width:calc(100% - 12px);padding-left:14px;padding-right:14px}}
 .course-map{height:360px;max-width:720px;margin:14px 0 4px;border-radius:10px;overflow:hidden;z-index:0}
+.course-map.wide{max-width:none;height:520px}
+.map-legend .map-key{white-space:nowrap;margin-right:6px}.map-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;border:1px solid #1d2b24;margin-right:4px;vertical-align:-1px}

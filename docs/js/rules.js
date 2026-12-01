@@ -11,7 +11,8 @@ const RULES=[
  {year:2023,planned:8,counted:5,drop:3,place:'50/35/25/20/15/10/5/3',par:3,birdie:10,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Majkl Cup ×1,5; Finále 1 ×1,75; Finále 2 ×2',fee:'3 000 Kč',tie:'Kunratice, pak horší HCP vyhrává'},
  {year:2024,planned:8,counted:5,drop:3,place:'50/35/25/20/15/10/5/3',par:2,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Finále 1 ×1,25; Finále 2 ×1,5',fee:'3 000 Kč',tie:'nižší HCP vyhrává',note:'Turnaj na Slapech byl zrušen – odehráno 7 turnajů.'},
  {year:2025,planned:9,counted:6,drop:3,place:'50/35/25/20/15/10/5/3',par:2,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Finále 1 ×1,25; Finále 2 ×1,5',fee:'3 500 Kč',tie:'nižší HCP vyhrává'},
- {year:2026,planned:9,counted:5,drop:4,place:'50/35/25/20/15/10/5/3',par:2,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Finále 1 ×1,25; Finále 2 ×1,5',fee:'3 500 Kč',tie:'nižší HCP vyhrává'}];
+ {year:2026,planned:9,counted:5,drop:4,place:'50/35/25/20/15/10/5/3',par:2,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Finále 1 ×1,25; Finále 2 ×1,5',fee:'3 500 Kč',tie:'nižší HCP vyhrává'},
+ {year:2027,planned:9,counted:null,drop:null,place:'50/35/25/20/15/10/5/3',par:1.5,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Karlovy Vary ×1,25; Finále 1 ×1,25; Finále 2 ×1,5',fee:null,tie:'nižší HCP vyhrává',note:'Předběžně podle Majkla (1. 12. 2026).'}];
 
 const CHANGES=[
  [2017,'První ročník: 6 turnajů (finále 13. 10. s přespáním a přesahem do soboty), počítají se 4 nejlepší výsledky. Body za 1.–5. místo (40/30/15/10/5), za par 2, birdie 10, eagle 30, hole-in-one 40. Majkl Cup ×1,5 a finále ×2. Účast zdarma.'],
@@ -23,7 +24,8 @@ const CHANGES=[
  [2023,'Startovné 3 000 Kč. Putovní kokarda hrdosti pro vítěze a prasátko potupy pro posledního. Rozdělování 10 bodů vítězem už v propozicích není.'],
  [2024,'Turnaj na Slapech byl zrušen, odehráno 7 z 8 turnajů. Méně bodů za hru: par 2, birdie 5. Majkl Cup už bez koeficientu, finále jen ×1,25 a ×1,5. Pravidlo pro rovnost se otočilo: lepší umístění má hráč s nižším HCP a kritérium Kunratic zmizelo.'],
  [2025,'9 turnajů, počítá se 6 nejlepších. Startovné 3 500 Kč.'],
- [2026,'Jubilejní 10. ročník: 9 turnajů, ale počítá se jen 5 nejlepších (škrtají se 4).']];
+ [2026,'Jubilejní 10. ročník: 9 turnajů, ale počítá se jen 5 nejlepších (škrtají se 4).'],
+ [2027,'Předběžně: par jen za 1,5 bodu (místo 2) a turnaj v Karlových Varech ×1,25.']];
 
 function install(deps){
   const {app, ALM, esc, table, getJSON} = deps;

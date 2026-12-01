@@ -41,7 +41,7 @@ let _season=null;
 function seasonFilter(){
   return _season||(_season=(async()=>{
     const M=await MEM();const by=new Map();
-    const seasons=await Promise.all(Array.from({length:10},(_,i)=>getJSON('data/seasons/'+(2017+i)+'.json').catch(()=>null)));
+    const seasons=await Promise.all(Array.from({length:11},(_,i)=>getJSON('data/seasons/'+(2017+i)+'.json').catch(()=>null)));
     for(const s of seasons){
       for(const t of (s?.tournaments||[])){
         const id=t.cgfId??t.cgfTournamentId;if(!id)continue;

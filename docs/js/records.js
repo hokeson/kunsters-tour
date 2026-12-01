@@ -2,7 +2,7 @@
 'use strict';
 
 function install(deps){
-    const {app, ALM, IDX, getJSON, tUrl, MEM, cgfStats, parseDate, recKey, table, esc, fmt, pLink, kpi, crumbs} = deps;
+    const {app, ALM, IDX, getJSON, tUrl, MEM, cgfStats, seasonFilter, parseDate, recKey, table, esc, fmt, pLink, kpi, crumbs} = deps;
 
 
 async function records(){
@@ -12,11 +12,11 @@ async function records(){
   const resCols=k=>[{k:'player',label:'Hráč',f:r=>pLink(r.player)},{k,label:k==='stb'?'STB':'Rány',n:1},{k:'tournament',label:'Turnaj',f:r=>'<a href="#/turnaj/'+r.year+'/'+r.no+'">'+esc(r.tournament)+'</a>'},{k:'year',label:'Rok',n:1}];
   // hole records from ČGF scorecards
   const holes=[];
-  const M=await MEM();const cs=await cgfStats();
-  for(const t of idx.tournaments){try{const d=await getJSON(tUrl(t.tournamentId));d.players.filter(M.is).forEach(p=>p.holes.forEach(h=>holes.push({p,h,d})));}catch(e){}}
+  const M=await MEM();const cs=await cgfStats();const inSeason=await seasonFilter();
+  for(const t of idx.tournaments){try{const d=await getJSON(tUrl(t.tournamentId));d.players.filter(p=>inSeason(t.tournamentId,p)).forEach(p=>p.holes.forEach(h=>holes.push({p,h,d})));}catch(e){}}
   const worst=holes.filter(x=>x.h.relativeToPar!=null).sort((x,y)=>y.h.relativeToPar-x.h.relativeToPar).slice(0,5);
   const best=holes.filter(x=>x.h.relativeToPar!=null&&x.h.relativeToPar<0).sort((x,y)=>x.h.relativeToPar-y.h.relativeToPar).slice(0,5);
-  const hcpDrop=[];for(const t of idx.tournaments){try{const d=await getJSON(tUrl(t.tournamentId));d.players.filter(M.is).forEach(p=>{if(p.hcpBefore!=null&&p.hcpAfter!=null)hcpDrop.push({p,d,v:p.hcpAfter-p.hcpBefore});});}catch(e){}}
+  const hcpDrop=[];for(const t of idx.tournaments){try{const d=await getJSON(tUrl(t.tournamentId));d.players.filter(p=>inSeason(t.tournamentId,p)).forEach(p=>{if(p.hcpBefore!=null&&p.hcpAfter!=null)hcpDrop.push({p,d,v:p.hcpAfter-p.hcpBefore});});}catch(e){}}
   hcpDrop.sort((x,y)=>x.v-y.v);
   const holeRow=x=>'<tr><td>'+pLink(M.name(x.p))+'</td><td class="n">'+(x.h.relativeToPar>0?'+':'')+x.h.relativeToPar+'</td><td class="n">'+x.h.hole+' (par '+x.h.par+', '+(x.h.strokes??'–')+' ran)</td><td>'+esc(x.d.tournament.name)+'</td><td><a href="#/t/'+x.d.tournamentId+'/p/'+x.p.golferId+'">skórkarta</a> · <a href="'+esc(x.p.source)+'" target="_blank" rel="noopener">ČGF ↗</a></td></tr>';
   const holeTable=arr=>'<div class="scroll"><table><thead><tr><th>Hráč</th><th class="n">Vůči par</th><th class="n">Jamka</th><th>Turnaj</th><th>Odkaz</th></tr></thead><tbody>'+arr.map(holeRow).join('')+'</tbody></table></div>';
@@ -27,7 +27,7 @@ async function records(){
    (holes.length?'<h2>Rekordy jamek (ze skórkaret ČGF)</h2><p class="muted small">Počítá se ze všech turnajů naimportovaných z ČGF, s odkazem na konkrétní skórkartu.</p>'+
    (best.length?'<h3>Nejlepší jamky</h3>'+holeTable(best):'')+'<h3>Nejvíc ran nad par na jedné jamce</h3>'+holeTable(worst)+
    (hcpDrop.length?'<h3>Největší snížení HCP v turnaji</h3><div class="scroll"><table><thead><tr><th>Hráč</th><th class="n">Změna</th><th class="n">HCP</th><th>Turnaj</th><th>Odkaz</th></tr></thead><tbody>'+hcpDrop.slice(0,5).map(x=>'<tr><td>'+pLink(M.name(x.p))+'</td><td class="n">'+fmt(+x.v.toFixed(1))+'</td><td class="n">'+fmt(x.p.hcpBefore)+' → '+fmt(x.p.hcpAfter)+'</td><td>'+esc(x.d.tournament.name)+'</td><td><a href="#/t/'+x.d.tournamentId+'/p/'+x.p.golferId+'">skórkarta</a></td></tr>').join('')+'</tbody></table></div>':''):'')+
-   (()=>{const S=[...new Set(Object.values(cs))].filter(s=>s.rounds).map(s=>Object.assign({per:+(s.picked/s.rounds).toFixed(2)},s)).sort((x,y)=>y.picked-x.picked||y.per-x.per);return S.length?'<h2 id="skrtle">Nejvíce škrtlých jamek</h2><p class="muted small">Kolikrát hráč jamku nedohrál (zvedl míček) – ze skórkaret ČGF, jen hráči tour.</p>'+table([{k:'name',label:'Hráč',f:r=>pLink(r.name)},{k:'picked',label:'Škrtnuté jamky',n:1},{k:'rounds',label:'Kol se skórkartou',n:1},{k:'per',label:'Na kolo',n:1},{k:'holes',label:'Odehraných jamek',n:1,hs:1}],S,{rowNum:1}):'';})();
+   (()=>{const S=[...new Set(Object.values(cs))].filter(s=>s.rounds).map(s=>Object.assign({per:+(s.picked/s.rounds).toFixed(2)},s)).sort((x,y)=>y.picked-x.picked||y.per-x.per);return S.length?'<h2 id="skrtle">Nejvíce škrtlých jamek</h2><p class="muted small">Kolikrát hráč jamku nedohrál (zvedl míček) – ze skórkaret ČGF, jen hráči přihlášení do sezóny (bez hostů).</p>'+table([{k:'name',label:'Hráč',f:r=>pLink(r.name)},{k:'picked',label:'Škrtnuté jamky',n:1},{k:'rounds',label:'Kol se skórkartou',n:1},{k:'per',label:'Na kolo',n:1},{k:'holes',label:'Odehraných jamek',n:1,hs:1}],S,{rowNum:1}):'';})();
 }
 
 async function recordDetail(key){
@@ -47,7 +47,7 @@ async function recordDetail(key){
     const section=(title,k)=>{const list=S.flatMap(s=>s[k]).sort((x,y)=>parseDate(y.d.tournament.date)-parseDate(x.d.tournament.date));
      return '<h2>'+title+' ('+list.length+')</h2>'+(list.length?'<div class="scroll"><table><thead><tr><th>Datum</th><th>Hráč</th><th>Turnaj</th><th class="n">Jamka</th><th class="n">Par</th><th class="n">Rány</th><th>Odkaz</th></tr></thead><tbody>'+
      list.map(x=>'<tr><td>'+esc(x.d.tournament.date)+'</td><td>'+esc(x.p.name)+'</td><td>'+esc(x.d.tournament.name)+'</td><td class="n">'+x.h.hole+'</td><td class="n">'+x.h.par+'</td><td class="n">'+x.h.strokes+'</td><td><a href="#/t/'+x.d.tournamentId+'/p/'+x.p.golferId+'">skórkarta</a></td></tr>').join('')+'</tbody></table></div>':'<p class="muted">Zatím žádný.</p>');};
-    html=head('Eagle, albatros a hole-in-one','Eagle = 2 rány pod par, albatros = 3 rány pod par, hole-in-one = jamka na 1 ránu (počítá se jen jako HIO, ne zároveň jako eagle nebo albatros). Zdroj: skórkarty naimportované z ČGF, jen hráči tour.')+
+    html=head('Eagle, albatros a hole-in-one','Eagle = 2 rány pod par, albatros = 3 rány pod par, hole-in-one = jamka na 1 ránu (počítá se jen jako HIO, ne zároveň jako eagle nebo albatros). Zdroj: skórkarty naimportované z ČGF, jen hráči přihlášení do sezóny (bez hostů).')+
      section('Hole-in-one','hioList')+section('Albatros','albatrosList')+section('Eagle','eagleList')+
      '<p class="muted small">Známe je jen z turnajů naimportovaných z ČGF ('+idx.tournaments.length+').</p>';
   } else if(key==='birdie'||key==='par'){

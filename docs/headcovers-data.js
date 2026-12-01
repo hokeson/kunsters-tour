@@ -5,7 +5,7 @@
 // Key: "YEAR-TOURNAMENT". All other headcovers are calculated automatically.
 window.KUNSTERS_HEADCOVERS_OVERRIDES = {
   tiger: {
-    "2023-6": "Opatrný Tomáš",
+    "2023-6": "Kerzel Jan",
     "2025-5": "Opatrný Tomáš"
   },
   pig: {

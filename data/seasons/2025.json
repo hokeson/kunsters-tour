@@ -32,7 +32,8 @@
       "date": "2025-06-13",
       "name": "Most – Rotary charitativní/opatrný turnaj 2×9",
       "coef": 1,
-      "cgfId": 1300140869
+      "cgfId": 1300140869,
+      "cgfCategory": 8419
     },
     {
       "no": 5,
@@ -63,7 +64,8 @@
       "date": "2025-09-27",
       "name": "Haugschlag, finále 1. den",
       "coef": 1.25,
-      "cgfId": 1300145196
+      "cgfId": 1300145196,
+      "cgfCategory": 3254
     },
     {
       "no": 9,

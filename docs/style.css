@@ -94,7 +94,7 @@ td.warn{background:#fff2b3;font-weight:700}
 .tl{display:grid;grid-template-columns:70px 1fr;gap:12px;background:#fffdf8;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
 .tl .y{font-family:Dosis,sans-serif;font-weight:800;font-size:22px;color:var(--g)}
 /* pozadí: tráva přes celou šířku a míček-jahoda na týčku vpravo (fixně, za obsahem) */
-.bgball{position:fixed;left:max(28px,calc(50% - 760px));bottom:34px;width:118px;height:222px;background:url(img/balltee.png?v=18) no-repeat center bottom/contain;z-index:0;pointer-events:none}
+.bgball{position:fixed;left:12px;bottom:34px;width:118px;height:222px;background:url(img/balltee.png?v=18) no-repeat center bottom/contain;z-index:0;pointer-events:none}
 .bggrass{position:fixed;left:0;right:0;bottom:0;height:72px;background:url(img/grass.png?v=18) repeat-x left bottom/auto 72px;z-index:0;pointer-events:none}
 .foot{position:relative;z-index:1;max-width:none;margin:28px 0 0;padding:0 16px 84px;color:#fff;background:transparent}
 .foot .fin{max-width:1140px;margin:0 auto;background:rgba(0,94,67,.94);border-radius:14px;padding:14px 22px 16px;box-shadow:0 6px 24px rgba(0,0,0,.12)}

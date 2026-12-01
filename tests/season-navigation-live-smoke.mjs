@@ -1,9 +1,7 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 
-const githubPagesHost = ['hokeson', 'github', 'io'].join('.');
-const scheme = ['h','t','t','p','s',':','/','/'].join('');
-const origin = process.env.KUNSTERS_LIVE_URL || scheme + githubPagesHost + '/kunsters-tour';
+const origin = process.env.KUNSTERS_LIVE_URL || 'https://kunsters.cz';
 const seasons={2017:[1,2,3,4,5,6],2018:[1,2,3,4,5,6],2019:[1,2,3,4,5,6,7],2020:[1,2,3,4,5,6,7],2021:[1,2,3,4,5,6,7],2022:[1,2,3,4,5,6,7,8],2023:[1,2,3,4,5,6,7,8],2024:[1,2,3,4,5,7,8],2025:[1,2,3,4,5,6,7,8,9],2026:[1,2,3,4,5,6,7,8,9]};
 const tournaments=Object.entries(seasons).flatMap(([year,nos])=>nos.map(no=>({year:+year,no})));
 const url=hash=>origin.replace(/\/+$/,'')+'/'+hash;

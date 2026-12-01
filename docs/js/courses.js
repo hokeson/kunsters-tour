@@ -24,7 +24,7 @@ async function map(id,rs,label){
   const el=document.getElementById(id);if(!el||!pts.length)return;
   try{
     const L=await loadLeaflet();
-    const m=L.map(el,{scrollWheelZoom:false});
+    const m=L.map(el,{scrollWheelZoom:false,zoomSnap:.25});
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(m);
     const max=Math.max(...pts.map(r=>r.n));
     pts.forEach(r=>L.circleMarker([r.lat,r.lon],{radius:6+10*r.n/max,color:'#005e43',fillColor:'#2e9b5f',fillOpacity:.7,weight:2}).bindTooltip(label(r)).addTo(m));
@@ -37,7 +37,7 @@ function install(deps){
   async function page(){
     const [a,crs]=await Promise.all([ALM(),load()]);
     const rs=rows(a?.results,crs?.courses);
-    app.innerHTML='<h1>Hřiště</h1><p class="muted">'+rs.length+' hřišť, na kterých se hrála KUNSTERS tour 2017–2026. Kliknutím na záhlaví sloupce seřadíte.</p>'+table([{k:'course',label:'Hřiště'},{k:'n',label:'Turnajů',n:1},{k:'starts',label:'Startů',n:1,hs:1},{k:'firstYear',label:'Ročníky',n:1,hs:1,f:r=>r.firstYear===r.lastYear?r.firstYear:r.firstYear+'–'+r.lastYear},{k:'bestStb',label:'Nejlepší STB',n:1},{k:'bestStbBy',label:'Zahrál',hs:1,f:r=>r.bestStbBy.map(pLink).join(', ')},{k:'avgStb',label:'Průměr STB',n:1},{k:'bestStrokes',label:'Nejméně ran',n:1,hs:1},{k:'bestStrokesBy',label:'Zahrál',hs:1,f:r=>r.bestStrokesBy.map(pLink).join(', ')||'–'},{k:'avgStrokes',label:'Průměr ran',n:1,hs:1}],rs,{rowNum:1})+'<div id="course-map" class="course-map" role="img" aria-label="Mapa hřišť KUNSTERS tour"></div><p class="muted small">Velikost kolečka odpovídá počtu turnajů. Souřadnice jsou přibližné (areál hřiště).</p>';
+    app.innerHTML='<h1>Hřiště</h1><p class="muted">'+rs.length+' hřišť, na kterých se hrála KUNSTERS tour 2017–2026. Kliknutím na záhlaví sloupce seřadíte.</p><div id="course-map" class="course-map wide" role="img" aria-label="Mapa hřišť KUNSTERS tour"></div><p class="muted small">Velikost kolečka odpovídá počtu turnajů. Souřadnice jsou přibližné (areál hřiště).</p>'+table([{k:'course',label:'Hřiště'},{k:'n',label:'Turnajů',n:1},{k:'starts',label:'Startů',n:1,hs:1},{k:'firstYear',label:'Ročníky',n:1,hs:1,f:r=>r.firstYear===r.lastYear?r.firstYear:r.firstYear+'–'+r.lastYear},{k:'bestStb',label:'Nejlepší STB',n:1},{k:'bestStbBy',label:'Zahrál',hs:1,f:r=>r.bestStbBy.map(pLink).join(', ')},{k:'avgStb',label:'Průměr STB',n:1},{k:'bestStrokes',label:'Nejméně ran',n:1,hs:1},{k:'bestStrokesBy',label:'Zahrál',hs:1,f:r=>r.bestStrokesBy.map(pLink).join(', ')||'–'},{k:'avgStrokes',label:'Průměr ran',n:1,hs:1}],rs,{rowNum:1});
     map('course-map',rs,r=>esc(r.course)+' · '+r.n+' turnajů · průměr '+fmt(r.avgStb)+' STB');
   }
   return Object.freeze({page,load});

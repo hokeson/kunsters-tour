@@ -9,7 +9,7 @@ async function records(){
   const [a,idx]=await Promise.all([ALM(),IDX()]);
   const res=a.results;
   const top=(arr,k,n,asc)=>arr.filter(r=>r[k]!=null&&(k!=='strokes'||r[k]>50)).sort((x,y)=>asc?x[k]-y[k]:y[k]-x[k]).slice(0,n);
-  const resCols=k=>[{k:'player',label:'Hráč',f:r=>pLink(r.player)},{k,label:k==='stb'?'STB':'Rány',n:1},{k:'tournament',label:'Turnaj',f:r=>'<a href="#/turnaj/'+r.year+'/'+r.no+'">'+esc(r.tournament)+'</a>'},{k:'year',label:'Rok',n:1}];
+  const resCols=k=>[{k:'player',label:'Hráč',f:r=>pLink(r.player)},{k,label:k==='stb'?'STB':'Rány',n:1},{k:'tournament',label:'Turnaj',f:r=>'<a href="#/turnaj/'+r.year+'/'+r.no+'">'+esc(window.KunstersCore.TN(r.year,r.no,r.tournament))+'</a>'},{k:'year',label:'Rok',n:1}];
   // hole records from ČGF scorecards
   const holes=[];
   const M=await MEM();const cs=await cgfStats();const inSeason=await seasonFilter();
@@ -34,7 +34,7 @@ async function recordDetail(key){
   const [a,idx,cs]=await Promise.all([ALM(),IDX(),cgfStats()]);
   const res=a.results;
   const cgfOf=r=>{const td=parseDate(r.tournament);return +td>0?idx.tournaments.find(x=>+parseDate(x.date)===+td):null;};
-  const tLink=r=>'<a href="#/turnaj/'+r.year+'/'+r.no+'">'+esc(r.tournament)+'</a>';
+  const tLink=r=>'<a href="#/turnaj/'+r.year+'/'+r.no+'">'+esc(window.KunstersCore.TN(r.year,r.no,r.tournament))+'</a>';
   const scLink=r=>{const c=cgfOf(r);return c?'<a href="#/t/'+c.tournamentId+'">skórkarty ČGF</a>':'';};
   const rec=a.records.find(r=>recKey(r)===key);
   const head=(t,sub)=>crumbs('<a href="#/rekordy">Rekordy</a>',esc(t))+'<h1>'+esc(t)+'</h1>'+(sub?'<p class="muted">'+sub+'</p>':'');

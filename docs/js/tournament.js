@@ -79,7 +79,7 @@ function install(deps){
     rows.sort((p,q)=>(p.place??99)-(q.place??99)||(q.stb??-1)-(p.stb??-1));
     const coef=num(st?.coef)||1,hasCoef=coef!==1&&rows.some(r=>r.bonus!=null);
     const hasEagle=rows.some(r=>r.eagles>0),hasEaglePts=hasEagle&&rows.some(r=>r.eaglePts),hasLow=rows.some(r=>r.lowPts),hasPicked=rows.some(r=>r.picked!=null),hasHcpAfter=rows.some(r=>r.hcpAfter!=null),anyDerived=rows.some(r=>r.ptsDerived);
-    const name=st?.name||at?.name||'Turnaj',date=dateText(st);
+    const name=window.KunstersCore.TN(year,no,st?.name||at?.name||'Turnaj'),date=dateText(st);
     const stbs=rows.map(r=>r.stb).filter(v=>v!=null),strokes=rows.filter(r=>r.strokes!=null&&r.strokes>50);
     const minS=strokes.length?Math.min(...strokes.map(r=>r.strokes)):null,maxS=strokes.length?Math.max(...strokes.map(r=>r.strokes)):null;
     const who=(rs,v,k)=>rs.filter(r=>r[k]===v).map(r=>pLink(r.player)).join(', ');

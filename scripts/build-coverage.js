@@ -1,6 +1,8 @@
 // Pokrytí dat z ČGF pro stránku Metodika: kolik turnajů, skórkaret a jamek KUNSTERS
 // je doloženo importem z ČGF, kolik chybí a kolik je celkem (podle data/seasons),
 // a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení).
+// totals: souhrn pro úvodní stránku – výsledky, pary, birdie, eagle… ze sezón KUNSTERS
+// a rozložení jamek ze skórkaret ČGF (jen hráči sezóny, bez hostů).
 //   node scripts/build-coverage.js _site/data/cgf-coverage.json
 import fs from 'node:fs/promises';
 import { tournamentEntries } from './kunsters-tournament.js';
@@ -12,12 +14,16 @@ const membership = await readJson('data/members.json');
 const years = (await fs.readdir('data/seasons')).map(f => /^(\d{4})\.json$/.exec(f)?.[1]).filter(Boolean).map(Number).sort();
 
 const rows = [];
+const totals = { results: 0, pars: 0, birdies: 0, eagles: 0, albatrosses: 0, holesInOne: 0, holesCgf: 0, bogeys: 0, doubles: 0, worse: 0, pickedUp: 0 };
 for (const year of years) {
   const season = await readJson(`data/seasons/${year}.json`);
   const row = { year, tournaments: 0, tournamentsCgf: 0, scorecards: 0, scorecardsCgf: 0, holesPickedUpCgf: 0 };
   for (const t of season.tournaments) {
-    const played = season.players.filter(p => p.results.some(r => r.no === t.no && r.played)).length;
+    const results = season.players.flatMap(p => p.results.filter(r => r.no === t.no && r.played));
+    const played = results.length;
     if (!played) continue;
+    totals.results += played;
+    for (const r of results) for (const k of ['pars', 'birdies', 'eagles', 'albatrosses', 'holesInOne']) totals[k] += r[k] ?? 0;
     row.tournaments++;
     row.scorecards += played;
     const cgfId = t.cgfId ?? t.cgfTournamentId;
@@ -26,8 +32,15 @@ for (const year of years) {
     if (cards.length) row.tournamentsCgf++;
     row.scorecardsCgf += cards.length;
     row.holesPickedUpCgf += cards.reduce((a, c) => a + c.pickedUpHoles, 0);
+    for (const h of cards.flatMap(c => c.holes)) {
+      totals.holesCgf++;
+      if (h.pickedUp) totals.pickedUp++;
+      else if (h.relativeToPar === 1) totals.bogeys++;
+      else if (h.relativeToPar === 2) totals.doubles++;
+      else if (h.relativeToPar >= 3) totals.worse++;
+    }
   }
   rows.push(row);
 }
-await fs.writeFile(out, JSON.stringify({ generatedAt: new Date().toISOString(), years: rows }, null, 1));
+await fs.writeFile(out, JSON.stringify({ generatedAt: new Date().toISOString(), years: rows, totals }, null, 1));
 console.log('cgf-coverage.json:', rows.length, 'sezón');

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T23:37:14.373Z",
+  "generatedAt": "2026-12-01T14:00:27.784Z",
   "tournamentId": 1300152021,
   "categoryId": 377390,
   "tournament": {
@@ -29,6 +29,10 @@
       "playingHcp": 10,
       "tournamentHcp": 0,
       "officialScore": 27,
+      "leaderboardScore": 27,
+      "roundScorePrimary": 27,
+      "roundScoreSecondary": 37,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -240,6 +244,10 @@
       "playingHcp": 17,
       "tournamentHcp": 0,
       "officialScore": 19,
+      "leaderboardScore": 19,
+      "roundScorePrimary": 19,
+      "roundScoreSecondary": 32,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -451,6 +459,10 @@
       "playingHcp": 12,
       "tournamentHcp": 0,
       "officialScore": 16,
+      "leaderboardScore": 16,
+      "roundScorePrimary": 16,
+      "roundScoreSecondary": 26,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -662,6 +674,10 @@
       "playingHcp": 15,
       "tournamentHcp": 0,
       "officialScore": 14,
+      "leaderboardScore": 14,
+      "roundScorePrimary": 14,
+      "roundScoreSecondary": 27,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -873,6 +889,10 @@
       "playingHcp": 18,
       "tournamentHcp": 0,
       "officialScore": 13,
+      "leaderboardScore": 13,
+      "roundScorePrimary": 13,
+      "roundScoreSecondary": 30,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -1084,6 +1104,10 @@
       "playingHcp": 21,
       "tournamentHcp": 0,
       "officialScore": 12,
+      "leaderboardScore": 12,
+      "roundScorePrimary": 12,
+      "roundScoreSecondary": 30,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -1295,6 +1319,10 @@
       "playingHcp": 21,
       "tournamentHcp": 0,
       "officialScore": 11,
+      "leaderboardScore": 11,
+      "roundScorePrimary": 11,
+      "roundScoreSecondary": 27,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -1506,6 +1534,10 @@
       "playingHcp": 24,
       "tournamentHcp": 0,
       "officialScore": 10,
+      "leaderboardScore": 10,
+      "roundScorePrimary": 10,
+      "roundScoreSecondary": 33,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -1717,6 +1749,10 @@
       "playingHcp": 36,
       "tournamentHcp": 0,
       "officialScore": 10,
+      "leaderboardScore": 10,
+      "roundScorePrimary": 10,
+      "roundScoreSecondary": 34,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -1928,6 +1964,10 @@
       "playingHcp": 24,
       "tournamentHcp": 0,
       "officialScore": 8,
+      "leaderboardScore": 8,
+      "roundScorePrimary": 8,
+      "roundScoreSecondary": 25,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -2139,6 +2179,10 @@
       "playingHcp": 27,
       "tournamentHcp": 0,
       "officialScore": 8,
+      "leaderboardScore": 8,
+      "roundScorePrimary": 8,
+      "roundScoreSecondary": 28,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -2350,6 +2394,10 @@
       "playingHcp": 21,
       "tournamentHcp": 0,
       "officialScore": 5,
+      "leaderboardScore": 5,
+      "roundScorePrimary": 5,
+      "roundScoreSecondary": 14,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -2561,6 +2609,10 @@
       "playingHcp": 40,
       "tournamentHcp": 0,
       "officialScore": 2,
+      "leaderboardScore": 2,
+      "roundScorePrimary": 2,
+      "roundScoreSecondary": 16,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -2772,6 +2824,10 @@
       "playingHcp": 40,
       "tournamentHcp": 0,
       "officialScore": 1,
+      "leaderboardScore": 1,
+      "roundScorePrimary": 1,
+      "roundScoreSecondary": 24,
+      "isKunstersMember": true,
       "round": {
         "round": 1,
         "date": "04. 10. 2026",
@@ -2966,78 +3022,6 @@
           "type": "DOUBLE BOGEY"
         }
       ]
-    }
-  ],
-  "warnings": [
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "součet bodů z jamek (37) nesedí s oficiálním skóre (27)"
-    },
-    {
-      "golferId": 170678,
-      "name": "TEMR Jan",
-      "problem": "součet bodů z jamek (32) nesedí s oficiálním skóre (19)"
-    },
-    {
-      "golferId": 158187,
-      "name": "SUDÍK Jan",
-      "problem": "součet bodů z jamek (26) nesedí s oficiálním skóre (16)"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "součet bodů z jamek (27) nesedí s oficiálním skóre (14)"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "součet bodů z jamek (30) nesedí s oficiálním skóre (13)"
-    },
-    {
-      "golferId": 225111,
-      "name": "ROZÍNEK Martin",
-      "problem": "součet bodů z jamek (30) nesedí s oficiálním skóre (12)"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "součet bodů z jamek (27) nesedí s oficiálním skóre (11)"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "součet bodů z jamek (33) nesedí s oficiálním skóre (10)"
-    },
-    {
-      "golferId": 165216,
-      "name": "ŠÍP Jan",
-      "problem": "součet bodů z jamek (34) nesedí s oficiálním skóre (10)"
-    },
-    {
-      "golferId": 8713,
-      "name": "HLAVATÝ Jan",
-      "problem": "součet bodů z jamek (25) nesedí s oficiálním skóre (8)"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "součet bodů z jamek (28) nesedí s oficiálním skóre (8)"
-    },
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "součet bodů z jamek (14) nesedí s oficiálním skóre (5)"
-    },
-    {
-      "golferId": 214190,
-      "name": "BAREŠ Roman",
-      "problem": "součet bodů z jamek (16) nesedí s oficiálním skóre (2)"
-    },
-    {
-      "golferId": 50743,
-      "name": "SCHREIBER Pavel",
-      "problem": "součet bodů z jamek (24) nesedí s oficiálním skóre (1)"
     }
   ]
 }

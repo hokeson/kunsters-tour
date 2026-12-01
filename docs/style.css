@@ -174,3 +174,4 @@ td,th{overflow-wrap:anywhere}
 .next-t{margin:12px 0;border-left:4px solid var(--g)}
 .next-t .cd{margin-top:8px;font-size:20px;font-weight:700;color:var(--g)}
 tr.next-row td{background:var(--g2);font-weight:600}
+table.kunsters-ranking th{overflow-wrap:normal;word-break:normal;hyphens:none}

@@ -6,7 +6,7 @@ function showStartupError(error){
   console.error(error);
 }
 try{
-  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersTournament','KunstersHeadcovers'];
+  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersTournament','KunstersHeadcovers','KunstersCourses'];
   const missing=required.filter(name=>!window[name]);
   if(missing.length)throw new Error('Chybí moduly: '+missing.join(', '));
 
@@ -23,9 +23,10 @@ try{
   const E=window.KunstersRecords.install(deps);
   const T=window.KunstersTournaments.install(deps);
   const TT=window.KunstersTournament.install(deps);
+  const K=window.KunstersCourses.install(deps);
   const {app,esc,IDX}=C;
 
-  const NAV=[['','Almanach'],['sezony','Sezóny'],['turnaje','Turnaje'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
+  const NAV=[['','Almanach'],['sezony','Sezóny'],['turnaje','Turnaje'],['hriste','Hřiště'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
   const YC={2017:'#e3d5b9',2018:'#738e1e',2019:'#9fb185',2020:'#8f9f86',2021:'#87998c',2022:'#9cb1bc',2023:'#64968d',2024:'#98975c',2025:'#efd6c2',2026:'#d8dbc5'};
   const SC={'':2021,sezony:2019,turnaje:2022,hraci:2023,rekordy:2024,pravidla:2018,metodika:2026,t:2025,headcovery:2025};
   function paint(sec,h){const y=(h[0]==='sezona'||h[0]==='turnaj')&&YC[h[1]]?+h[1]:SC[sec]??2021;if(document.body)document.body.style.setProperty('--bg',YC[y]);}
@@ -43,6 +44,7 @@ try{
       else if(h[0]==='sezona'&&h[2]==='turnaj')await TT.page(h[1],h[3]);
       else if(h[0]==='sezona')await S.season(h[1]);
       else if(h[0]==='turnaje')await T.tournamentsAll();
+      else if(h[0]==='hriste')await K.page();
       else if(h[0]==='hraci')await P.players();
       else if(h[0]==='hrac')await P.playerProfile(h[1]);
       else if(h[0]==='rekordy')await E.records();

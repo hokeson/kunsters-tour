@@ -25,7 +25,7 @@
     {"name": "Dýšina", "lat": 49.778, "lon": 13.494, "tournaments": ["2023/3"]},
     {"name": "Terasy Ústí nad Labem", "lat": 50.661, "lon": 14.006, "tournaments": ["2024/3"]},
     {"name": "Ypsilon Liberec", "lat": 50.772, "lon": 15.067, "tournaments": ["2024/4"]},
-    {"name": "Německo (hřiště neuvedeno)", "tournaments": ["2024/7", "2024/8"]},
+    {"name": "Bad Griesbach – Brunnwies", "lat": 48.430, "lon": 13.190, "tournaments": ["2024/7", "2024/8"]},
     {"name": "Mstětice", "lat": 50.135, "lon": 14.676, "tournaments": ["2025/1"]},
     {"name": "Most", "lat": 50.519, "lon": 13.648, "tournaments": ["2025/4"]},
     {"name": "Mariánské Lázně", "lat": 49.977, "lon": 12.729, "tournaments": ["2025/6"]},

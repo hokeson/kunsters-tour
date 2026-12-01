@@ -112,6 +112,7 @@ table.rules td.small{font-size:13px;min-width:150px}
 @media (max-width:1100px){.fit{overflow-x:auto}}
 @media (max-width:640px){.brand .bt{font-size:24px}.brand .logo{width:48px;height:48px}.brand .bs{display:none}main{padding:16px 14px;width:calc(100% - 16px)}.foot .motto{font-size:18px}.bgball{width:70px;height:132px;left:12px;bottom:26px}.bggrass{height:50px;background-size:auto 50px}.foot{padding-bottom:60px}body::before{width:320px;height:320px;right:-90px}}
 
+table.tlist th{overflow-wrap:normal;word-break:normal;hyphens:none}
 /* oficiální výsledky sezóny */
 table.season th,table.season td{padding:6px 7px;font-size:14px}
 table.season th.tcol{min-width:64px;max-width:110px;white-space:normal}

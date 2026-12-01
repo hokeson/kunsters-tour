@@ -44,6 +44,7 @@ export function tournamentEntries(season, imp, membership) {
       name: found.player.name, stb: c.stbTotal, hcp: c.hcpBefore,
       strokes: pickedUp ? null : holes.reduce((a, h) => a + h.strokes, 0), strokesNote: pickedUp ? 'x' : null,
       ...countHoles(holes),
+      pickedUpHoles: holes.filter(h => h.pickedUp).length,
     });
   }
   return { entries, skipped, problems };

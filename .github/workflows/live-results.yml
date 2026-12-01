@@ -1,0 +1,77 @@
+name: Live results
+
+# V den turnaje KUNSTERS (data/seasons/<rok>.json: date, start, cgfId, cgfCategory) každých 5 minut
+# stáhne výsledkovou listinu z ČGF, a když přibyly výsledky, uloží import a nasadí web.
+# GitHub plánované běhy občas zpozdí o několik minut. Body KUNSTERS do sezóny se zapisují až po turnaji
+# běžným importem (data/import-request.json).
+on:
+  schedule:
+    - cron: '*/5 8-21 * 4-10 *'
+  workflow_dispatch:
+    inputs:
+      year:
+        description: Rok sezóny (bez kontroly času)
+        required: true
+      no:
+        description: Číslo turnaje v sezóně
+        required: true
+
+concurrency:
+  group: import-cgf
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select tournament
+        id: pick
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            node scripts/live-tournament.js --year "${{ inputs.year }}" --no "${{ inputs.no }}" >> "$GITHUB_OUTPUT"
+          else
+            node scripts/live-tournament.js >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.pick.outputs.id
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - if: steps.pick.outputs.id
+        run: npm install && npx playwright install --with-deps chromium
+
+      - name: Import from ČGF
+        if: steps.pick.outputs.id
+        shell: bash
+        run: |
+          for C in ${{ steps.pick.outputs.categories }}; do
+            node scripts/import-cgf.js --tournament "${{ steps.pick.outputs.id }}" --category "$C"
+          done
+
+      - name: Commit and deploy when results changed
+        if: steps.pick.outputs.id
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          F="data/imports/${{ steps.pick.outputs.id }}.json"
+          # Změna jen v generatedAt se nepočítá.
+          if git cat-file -e "HEAD:$F" 2>/dev/null && [ "$(git show "HEAD:$F" | jq -S 'del(.generatedAt)')" = "$(jq -S 'del(.generatedAt)' "$F")" ]; then
+            echo "Žádné nové výsledky."
+            exit 0
+          fi
+          git config user.name "kunsters-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add "$F"
+          git commit -m "Živé výsledky z ČGF ${{ steps.pick.outputs.id }}"
+          git pull --rebase
+          git push
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/pages.yml/dispatches" -f ref=main

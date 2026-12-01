@@ -35,8 +35,25 @@ async function MEM(){
   _mem={members,resolve,is:p=>Boolean(resolve(p)),name:p=>resolve(p)?.name||p?.name||'',canonicalGolferId:p=>resolve(p)?.golferId??null};
   return _mem;
 }
+// Hráči sezóny KUNSTERS v jednotlivých turnajích ČGF: tournamentId -> golferId členů, kteří v sezóně
+// turnaj odehráli. Hosté (člen tour bez přihlášky do sezóny) a hráči mimo pořadí se nepočítají.
+let _season=null;
+function seasonFilter(){
+  return _season||(_season=(async()=>{
+    const M=await MEM();const by=new Map();
+    for(let y=2017;y<=2026;y++){
+      const s=await getJSON('data/seasons/'+y+'.json').catch(()=>null);
+      for(const t of (s?.tournaments||[])){
+        const id=t.cgfId??t.cgfTournamentId;if(!id)continue;
+        const set=by.get(String(id))||new Set();by.set(String(id),set);
+        (s.players||[]).forEach(p=>{if(!(p.results||[]).some(r=>r&&+r.no===+t.no&&r.played))return;const m=M.resolve({reg:p.reg,name:p.name})||M.resolve({name:p.name});if(m)set.add(m.golferId);});
+      }
+    }
+    return (tournamentId,p)=>{const m=M.resolve(p);return Boolean(m)&&Boolean(by.get(String(tournamentId))?.has(m.golferId));};
+  })());
+}
 async function cgfStats(){
-  const idx=await IDX();const m={};const M=await MEM();
+  const idx=await IDX();const m={};const M=await MEM();const inSeason=await seasonFilter();
   const tournaments=Array.isArray(idx?.tournaments)?idx.tournaments:[];
   for(const t of tournaments){
     try{
@@ -45,7 +62,7 @@ async function cgfStats(){
       if(!Array.isArray(d?.players)){console.warn('KunstersMembers: import nemá pole players',t.tournamentId);continue;}
       d.players.forEach(p=>{
         const holes=Array.isArray(p?.holes)?p.holes:[];
-        if(!M.is(p)||!holes.some(h=>h&&h.strokes!=null))return;
+        if(!inSeason(t.tournamentId,p)||!holes.some(h=>h&&h.strokes!=null))return;
         const k=regKey(p.memberNumber);
         const s=m[k]||(m[k]={rounds:0,eagles:0,birdies:0,pars:0,bogeys:0,doubles:0,worse:0,picked:0,holes:0,hio:0,albatros:0,eagleList:[],albatrosList:[],hioList:[]});
         m['n:'+slug(p.name)]=s;s.rounds++;s.name=s.name||M.name(p);
@@ -55,7 +72,7 @@ async function cgfStats(){
   }
   return m;
 }
-return Object.freeze({MEM,cgfStats});
+return Object.freeze({MEM,cgfStats,seasonFilter});
 }
 window.KunstersMembers=Object.freeze({install});
 })();

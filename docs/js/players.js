@@ -6,7 +6,7 @@ function install(deps){
   const missing=required.filter(k=>typeof deps?.[k]!=='function');
   if(!deps?.app||!('innerHTML' in deps.app))missing.push('app');
   if(missing.length)throw new Error('KunstersPlayers: chybí závislosti '+missing.join(', '));
-  const {app,ALM,IDX,getJSON,tUrl,cgfStats,MEM,regKey,slug,table,esc,fmt,pLink,kpi,kpiA,crumbs}=deps;
+  const {app,ALM,IDX,getJSON,tUrl,cgfStats,seasonFilter,MEM,regKey,slug,table,esc,fmt,pLink,kpi,kpiA,crumbs}=deps;
   const A=v=>Array.isArray(v)?v:[];
   const nk=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,]/g,' ').replace(/\s+/g,' ').trim().toUpperCase();
   async function headcovers(){try{return await window.KunstersHeadcovers.build();}catch(e){console.error('KunstersPlayers: headcovery se nepodařilo načíst',e);return {events:[]};}}
@@ -31,7 +31,7 @@ async function playerProfile(s){
   const res=A(a?.results).filter(x=>x?.player===p.player).slice().sort((x,y)=>y.year-x.year||y.no-x.no);
   const titles=A(a?.champions).filter(c=>c?.player===p.player).map(c=>c.year);
   const css=await cgfStats(),cs=css[regKey(p.reg)]||css['n:'+s]||{eagles:0,albatros:0,hio:0,eagleList:[],albatrosList:[],hioList:[]};
-  const canonical=M.resolve({reg:p.reg,name:p.player});
+  const canonical=M.resolve({reg:p.reg,name:p.player}),inSeason=await seasonFilter();
   const cgf=[];
   for(const t of A(idx?.tournaments)){
     try{
@@ -41,7 +41,7 @@ async function playerProfile(s){
       if(canonical)pl=importPlayers.find(x=>M.resolve(x)?.golferId===canonical.golferId);
       if(!pl&&p.reg)pl=importPlayers.find(x=>regKey(x?.memberNumber)===regKey(p.reg));
       if(!pl&&!canonical)pl=importPlayers.find(x=>slug(x?.name)===s);
-      if(pl)cgf.push({d,pl});
+      if(pl&&inSeason(t.tournamentId,pl))cgf.push({d,pl});
     }catch(e){console.error('KunstersPlayers: skórkartu se nepodařilo načíst',t?.tournamentId,e);}
   }
   const strokes=res.map(x=>x.strokes).filter(Number.isFinite),worstStrokes=strokes.length?Math.max(...strokes):null;

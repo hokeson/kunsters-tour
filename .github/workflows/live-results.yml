@@ -12,7 +12,7 @@ on:
       year:
         description: Rok sezóny (bez kontroly času)
         required: true
-      no:
+      number:
         description: Číslo turnaje v sezóně
         required: true
 
@@ -35,7 +35,7 @@ jobs:
         shell: bash
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            node scripts/live-tournament.js --year "${{ inputs.year }}" --no "${{ inputs.no }}" >> "$GITHUB_OUTPUT"
+            node scripts/live-tournament.js --year "${{ inputs.year }}" --no "${{ inputs.number }}" >> "$GITHUB_OUTPUT"
           else
             node scripts/live-tournament.js >> "$GITHUB_OUTPUT"
           fi

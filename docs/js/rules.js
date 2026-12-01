@@ -56,11 +56,13 @@ async function coverage(){
   const sum=(xs,k)=>xs.reduce((a,x)=>a+x[k],0);
   const kinds=[['Turnaje','tournaments',1],['Skórkarty','scorecards',1],['Jamky','scorecards',18]];
   const total=kinds.map(([label,k,m])=>{const all=sum(c.years,k)*m,cgf=sum(c.years,k+'Cgf')*m;return {label,cgf,miss:all-cgf,all,pct:Math.round(100*cgf/all)+' %'};});
+  const picked=sum(c.years,'holesPickedUpCgf'),cgfHoles=sum(c.years,'scorecardsCgf')*18;
+  total.push({label:'– zahrané',cgf:cgfHoles-picked,miss:null,all:null,pct:null},{label:'– škrtnuté',cgf:picked,miss:null,all:null,pct:null});
   const of=(x,k,m)=>(x[k+'Cgf']*m)+' z '+(x[k]*m);
-  return '<h2>Pokrytí daty z ČGF</h2><p class="muted">Kolik KUNSTERS turnajů, skórkaret členů a jejich jamek je doloženo importem z ČGF. Celkem = odehrané výsledky v datech sezón; chybějící vycházejí jen z historických Excel tabulek. Turnaj je z ČGF, když má aspoň jednu skórkartu člena.</p>'+
+  return '<h2>Pokrytí daty z ČGF</h2><p class="muted">Kolik KUNSTERS turnajů, skórkaret členů a jejich jamek je doloženo importem z ČGF. Celkem = odehrané výsledky v datech sezón; chybějící vycházejí jen z historických Excel tabulek. Turnaj je z ČGF, když má aspoň jednu skórkartu člena. Jamky z ČGF se dělí na zahrané a škrtnuté (škrtnutá je i jamka po odstoupení); u výsledků jen z Excelu rozdělení neznáme.</p>'+
    table([{k:'label',label:''},{k:'cgf',label:'Z ČGF',n:1},{k:'miss',label:'Chybí',n:1},{k:'all',label:'Celkem',n:1},{k:'pct',label:'Pokryto'}],total)+
    '<h3>Podle sezón (z ČGF z celkem)</h3>'+
-   table([{k:'year',label:'Rok',n:1},{k:'t',label:'Turnaje'},{k:'s',label:'Skórkarty'},{k:'h',label:'Jamky'}],c.years.map(x=>({year:x.year,t:of(x,'tournaments',1),s:of(x,'scorecards',1),h:of(x,'scorecards',18)})));
+   table([{k:'year',label:'Rok',n:1},{k:'t',label:'Turnaje'},{k:'s',label:'Skórkarty'},{k:'h',label:'Jamky'},{k:'p',label:'Škrtnuté',n:1}],c.years.map(x=>({year:x.year,t:of(x,'tournaments',1),s:of(x,'scorecards',1),h:of(x,'scorecards',18),p:x.holesPickedUpCgf})));
 }
 
 

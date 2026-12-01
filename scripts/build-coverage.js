@@ -14,7 +14,7 @@ const membership = await readJson('data/members.json');
 const years = (await fs.readdir('data/seasons')).map(f => /^(\d{4})\.json$/.exec(f)?.[1]).filter(Boolean).map(Number).sort();
 
 const rows = [];
-const totals = { results: 0, pars: 0, birdies: 0, eagles: 0, albatrosses: 0, holesInOne: 0, holesCgf: 0, bogeys: 0, doubles: 0, worse: 0, pickedUp: 0 };
+const totals = { results: 0, pars: 0, birdies: 0, eagles: 0, albatrosses: 0, holesInOne: 0, holesCgf: 0, bogeys: 0, doubles: 0, worse: 0, pickedUp: 0, eagleNames: [] };
 for (const year of years) {
   const season = await readJson(`data/seasons/${year}.json`);
   const row = { year, tournaments: 0, tournamentsCgf: 0, scorecards: 0, scorecardsCgf: 0, holesPickedUpCgf: 0 };
@@ -24,6 +24,11 @@ for (const year of years) {
     if (!played) continue;
     totals.results += played;
     for (const r of results) for (const k of ['pars', 'birdies', 'eagles', 'albatrosses', 'holesInOne']) totals[k] += r[k] ?? 0;
+    // Jména hráčů s eaglem pro úvodní stránku (jméno z members.json, aby se nemuselo stahovat ~50 importů).
+    for (const p of season.players) if (p.results.some(r => r.no === t.no && r.played && r.eagles)) {
+      const name = membership.members.find(m => (m.cgfNumbers ?? []).includes(p.reg))?.name ?? p.name;
+      if (!totals.eagleNames.includes(name)) totals.eagleNames.push(name);
+    }
     row.tournaments++;
     row.scorecards += played;
     const cgfId = t.cgfId ?? t.cgfTournamentId;

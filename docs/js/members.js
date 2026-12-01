@@ -41,8 +41,8 @@ let _season=null;
 function seasonFilter(){
   return _season||(_season=(async()=>{
     const M=await MEM();const by=new Map();
-    for(let y=2017;y<=2026;y++){
-      const s=await getJSON('data/seasons/'+y+'.json').catch(()=>null);
+    const seasons=await Promise.all(Array.from({length:10},(_,i)=>getJSON('data/seasons/'+(2017+i)+'.json').catch(()=>null)));
+    for(const s of seasons){
       for(const t of (s?.tournaments||[])){
         const id=t.cgfId??t.cgfTournamentId;if(!id)continue;
         const set=by.get(String(id))||new Set();by.set(String(id),set);
@@ -55,10 +55,12 @@ function seasonFilter(){
 async function cgfStats(){
   const idx=await IDX();const m={};const M=await MEM();const inSeason=await seasonFilter();
   const tournaments=Array.isArray(idx?.tournaments)?idx.tournaments:[];
-  for(const t of tournaments){
+  // Importy se stahují souběžně (dřív jeden po druhém), zpracují se ve stejném pořadí.
+  const loaded=await Promise.all(tournaments.map(t=>t?.tournamentId?getJSON(tUrl(t.tournamentId)).catch(e=>e):null));
+  for(const [i,t] of tournaments.entries()){
     try{
       if(!t?.tournamentId){console.warn('KunstersMembers: turnaj bez tournamentId byl přeskočen',t);continue;}
-      const d=await getJSON(tUrl(t.tournamentId));
+      const d=loaded[i];if(d instanceof Error)throw d;
       if(!Array.isArray(d?.players)){console.warn('KunstersMembers: import nemá pole players',t.tournamentId);continue;}
       d.players.forEach(p=>{
         const holes=Array.isArray(p?.holes)?p.holes:[];

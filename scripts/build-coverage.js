@@ -45,6 +45,7 @@ for (const year of years) {
       else if (h.relativeToPar >= 3) totals.worse++;
     }
   }
+  if (!row.tournaments) continue; // sezóna, která se ještě nehrála (kalendář)
   rows.push(row);
 }
 await fs.writeFile(out, JSON.stringify({ generatedAt: new Date().toISOString(), years: rows, totals }, null, 1));

@@ -1,0 +1,18 @@
+{
+ "year": 2027,
+ "source": "Předběžný kalendář od Majkla (1. 12. 2026): data platí, hřiště se ještě mohou změnit.",
+ "note": "Čas startu (start) uprav u turnaje podle aktuální situace. Hřiště s tentative: true se na webu ukáže s otazníkem. Přihlášení do tour = players: { \"name\": \"Příjmení Jméno\", \"reg\": \"členské číslo ČGF\", \"paid\": true/false, \"results\": [] }.",
+ "reserveCourses": ["Loreta", "Slapy", "Oaks"],
+ "tournaments": [
+  {"no": 1, "date": "2027-04-23", "start": "13:00", "name": "Konopiště", "coef": 1},
+  {"no": 2, "date": "2027-05-14", "start": "13:00", "name": "Kácov", "coef": 1},
+  {"no": 3, "date": "2027-05-28", "start": "13:00", "name": "Casa Serena", "coef": 1},
+  {"no": 4, "date": "2027-06-11", "start": "13:00", "name": "Karlštejn", "coef": 1},
+  {"no": 5, "date": "2027-06-25", "start": "13:00", "name": "Karlovy Vary", "coef": 1.25},
+  {"no": 6, "date": "2027-08-27", "start": "13:00", "name": "Bohdaneč (případně Kuňka)", "coef": 1, "tentative": true},
+  {"no": 7, "date": "2027-09-17", "start": "13:00", "name": "Oaks", "coef": 1, "tentative": true},
+  {"no": 8, "date": "2027-10-02", "start": "13:00", "name": "Finále 1. den Haugschlag", "coef": 1.25},
+  {"no": 9, "date": "2027-10-03", "start": "13:00", "name": "Finále 2. den Haugschlag", "coef": 1.5}
+ ],
+ "players": []
+}

@@ -15,15 +15,15 @@ const RULES=[
  {year:2027,planned:9,counted:null,drop:null,place:'50/35/25/20/15/10/5/3',par:1.5,birdie:5,eagle:30,alb:35,hio:50,low:'−5 / −10 / −20',coef:'Karlovy Vary ×1,25; Finále 1 ×1,25; Finále 2 ×1,5',fee:null,tie:'nižší HCP vyhrává',note:'Předběžně podle Majkla (1. 12. 2026).'}];
 
 const CHANGES=[
- [2017,'První ročník: 6 turnajů (finále 13. 10. s přespáním a přesahem do soboty), počítají se 4 nejlepší výsledky. Body za 1.–5. místo (40/30/15/10/5), za par 2, birdie 10, eagle 30, hole-in-one 40. Majkl Cup ×1,5 a finále ×2. Účast zdarma.'],
+ [2017,'První ročník: 6 turnajů (finále 13. 10. s přespáním a přesahem do soboty), počítají se 4 nejlepší výsledky. Body za 1.–5. místo (40/30/15/10/5), za par 2, birdie 10, eagle 30, hole-in-one 40. Majkl Cup ×1,5 a finále ×2.'],
  [2018,'Finále je dvoudenní: první den ×1,75, druhý den ×2. Body se dávají za 1.–6. místo (45/30/20/15/10/5).'],
  [2019,'Body za 1.–8. místo (50/35/25/20/15/10/5/3). Par nově za 3 body, přibyl albatros (35) a hole-in-one stoupl na 50. Pravidlo pro rovnost: nejdřív trvalé bydliště v Kunraticích, pak vyhrává hráč s horším HCP.'],
- [2020,'7 turnajů (plus INDOOR), počítá se 5 nejlepších – škrtají se 2. Nově srážky za mizernou hru: 19–15 STB −5 bodů, 14–10 STB −10, 9 STB a méně −20. Vítěz turnaje dočasně získává zelené sako Kunsters, musí v něm přijet na další turnaj, a rozděluje 10 bodů ostatním. Startovné 2 000 Kč. Říjnové finále dvoudenní s přespáním.'],
- [2021,'Stejný formát jako 2020: 7 turnajů plus INDOOR, počítá se 5 nejlepších, srážky za slabé STB a 10 bodů k rozdělení od vítěze. Startovné 2 000 Kč.'],
- [2022,'8 turnajů, počítá se 5 nejlepších (škrtají se 3). Startovné 2 500 Kč. Buggy jen ze zdravotních důvodů.'],
- [2023,'Startovné 3 000 Kč. Putovní kokarda hrdosti pro vítěze a prasátko potupy pro posledního. Rozdělování 10 bodů vítězem už v propozicích není.'],
+ [2020,'7 turnajů (plus INDOOR), počítá se 5 nejlepších – škrtají se 2. Nově srážky za mizernou hru: 19–15 STB −5 bodů, 14–10 STB −10, 9 STB a méně −20. Vítěz turnaje dočasně získává zelené sako Kunsters, musí v něm přijet na další turnaj, a rozděluje 10 bodů ostatním. Říjnové finále dvoudenní s přespáním.'],
+ [2021,'Stejný formát jako 2020: 7 turnajů plus INDOOR, počítá se 5 nejlepších, srážky za slabé STB a 10 bodů k rozdělení od vítěze.'],
+ [2022,'8 turnajů, počítá se 5 nejlepších (škrtají se 3). Buggy jen ze zdravotních důvodů.'],
+ [2023,'Putovní kokarda hrdosti pro vítěze a prasátko potupy pro posledního. Rozdělování 10 bodů vítězem už v propozicích není.'],
  [2024,'Turnaj na Slapech byl zrušen, odehráno 7 z 8 turnajů. Méně bodů za hru: par 2, birdie 5. Majkl Cup už bez koeficientu, finále jen ×1,25 a ×1,5. Pravidlo pro rovnost se otočilo: lepší umístění má hráč s nižším HCP a kritérium Kunratic zmizelo.'],
- [2025,'9 turnajů, počítá se 6 nejlepších. Startovné 3 500 Kč.'],
+ [2025,'9 turnajů, počítá se 6 nejlepších.'],
  [2026,'Jubilejní 10. ročník: 9 turnajů, ale počítá se jen 5 nejlepších (škrtají se 4).'],
  [2027,'Předběžně: par jen za 1,5 bodu (místo 2) a turnaj v Karlových Varech ×1,25.']];
 

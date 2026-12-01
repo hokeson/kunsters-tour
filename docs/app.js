@@ -6,7 +6,7 @@ function showStartupError(error){
   console.error(error);
 }
 try{
-  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersTournament','KunstersHeadcovers','KunstersCourses','KunstersCalendar'];
+  const required=['KunstersCore','KunstersMembers','KunstersRules','KunstersSeasons','KunstersSeasonHeadcovers','KunstersHome','KunstersPlayers','KunstersRecords','KunstersTournaments','KunstersTournament','KunstersHeadcovers','KunstersCourses','KunstersCalendar','KunstersFame'];
   const missing=required.filter(name=>!window[name]);
   if(missing.length)throw new Error('Chybí moduly: '+missing.join(', '));
 
@@ -25,11 +25,12 @@ try{
   const T=window.KunstersTournaments.install(deps);
   const TT=window.KunstersTournament.install(deps);
   const K=window.KunstersCourses.install(deps);
+  const F=window.KunstersFame.install(deps);
   const {app,esc,IDX}=C;
 
-  const NAV=[['','Almanach'],['kalendar','Kalendář'],['sezony','Sezóny'],['turnaje','Turnaje'],['hriste','Hřiště'],['hraci','Hráči'],['rekordy','Rekordy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
+  const NAV=[['','Almanach'],['kalendar','Kalendář'],['sezony','Sezóny'],['turnaje','Turnaje'],['hriste','Hřiště'],['hraci','Hráči'],['rekordy','Rekordy'],['sin-slavy','Síň slávy'],['pravidla','Pravidla'],['metodika','Metodika'],['headcovery','Headcovery']];
   const YC={2017:'#e3d5b9',2018:'#738e1e',2019:'#9fb185',2020:'#8f9f86',2021:'#87998c',2022:'#9cb1bc',2023:'#64968d',2024:'#98975c',2025:'#efd6c2',2026:'#d8dbc5'};
-  const SC={'':2021,sezony:2019,turnaje:2022,hraci:2023,rekordy:2024,pravidla:2018,metodika:2026,kalendar:2026,t:2025,headcovery:2025};
+  const SC={'':2021,sezony:2019,turnaje:2022,hraci:2023,rekordy:2024,pravidla:2018,metodika:2026,kalendar:2026,'sin-slavy':2017,t:2025,headcovery:2025};
   function paint(sec,h){const y=(h[0]==='sezona'||h[0]==='turnaj')&&YC[h[1]]?+h[1]:SC[sec]??2021;if(document.body)document.body.style.setProperty('--bg',YC[y]);}
   function nav(cur){const n=document.getElementById('nav');if(n)n.innerHTML=NAV.map(([k,l])=>'<a href="#/'+k+'"'+(cur===k?' class="on"':'')+'>'+l+'</a>').join('');}
   async function route(){
@@ -51,6 +52,7 @@ try{
       else if(h[0]==='hrac')await P.playerProfile(h[1]);
       else if(h[0]==='rekordy')await E.records();
       else if(h[0]==='rekord')await E.recordDetail(h[1]);
+      else if(h[0]==='sin-slavy')await F.page();
       else if(h[0]==='metodika')await R.methodology();
       else if(h[0]==='pravidla')await R.rulesPage();
       else if(h[0]==='headcovery')app.innerHTML=await window.KunstersHeadcovers.page();

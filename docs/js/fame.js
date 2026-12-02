@@ -7,7 +7,7 @@ const PLAQUE={
   2019:['3. ročník','KUNSTERS 2019','zase Tomík Opatrný zvaný','Braník, letos o parník'],
   2020:['4. ročník','KUNSTERS CUP 2020','Petr Hruša Hruška zvaný','PETER PAR - PEAR'],
   2021:['5. ročník','KUNSTERS 2021','Karel Karlos Janeček','ACDC, letos o parník'],
-  2022:['6. ročník','KUNSTERS 2022','Tomáš Opatrňák Opatrný','Už zase!!!!']
+  2022:['6. ročník','KUNSTERS 2022','Tomáš Opatrnák Opatrný','Už zase!!!!!']
 };
 function install(deps){
 const {app,ALM,esc,pLink}=deps;

@@ -187,3 +187,9 @@ table.plist td:nth-child(-n+2){position:sticky;background:#fffdf8;z-index:1}
 table.plist th:nth-child(-n+2){z-index:3}
 table.plist th:first-child,table.plist td:first-child{left:0;box-sizing:border-box;width:40px;min-width:40px;max-width:40px}
 table.plist th:nth-child(2),table.plist td:nth-child(2){left:40px;border-right:1px solid var(--line)}
+/* turnaj, Jamky hráčů KUNSTERS: zamrzlé záhlaví (jamky + par) a sloupec Hráč, posouvají se jen jamky */
+.scroll:has(>table.hfreeze){max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);overflow:auto}
+table.hfreeze{overflow:visible;border-collapse:separate;border-spacing:0}
+table.hfreeze thead{position:sticky;top:0;z-index:2}
+table.hfreeze th:first-child,table.hfreeze td:first-child{position:sticky;left:0;z-index:1;background:#fffdf8;border-right:1px solid var(--line)}
+table.hfreeze th:first-child{background:#f6ead0}

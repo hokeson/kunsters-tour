@@ -3,18 +3,16 @@
 // Fotky z turnajů: [rok, číslo turnaje (null = mimo turnaj), popisek (jen mimo turnaj), [[soubor, šířka, výška], …]].
 // Velké fotky v img/galerie/ (max 1600 px), náhledy v img/galerie/m/ (max 480 px). Bez EXIF (GPS).
 const GAL=[
-  [2019,null,"Indoor simulátor 22. 3. 2019",[["2019-indoor-a.jpg",1600,1200]]],
   [2019,1,null,[["2019-1-a.jpg",1600,1200],["2019-1-b.jpg",1200,1600]]],
   [2019,2,null,[["2019-2-a.jpg",1600,1200]]],
   [2019,4,null,[["2019-4-a.jpg",1600,1200]]],
-  [2020,null,"Indoor 28. 2. 2020",[["2020-indoor-a.jpg",1600,777]]],
   [2020,1,null,[["2020-1-a.jpg",1600,1200]]],
   [2020,2,null,[["2020-2-a.jpg",1600,1200]]],
   [2020,4,null,[["2020-4-a.jpg",1600,1200]]],
   [2020,5,null,[["2020-5-a.jpg",1600,900],["2020-5-b.jpg",1600,1200]]],
   [2020,6,null,[["2020-6-a.jpg",1600,900]]],
   [2020,7,null,[["2020-7-a.jpg",1600,900],["2020-7-b.jpg",1600,1200],["2020-7-c.jpg",1200,1600]]],
-  [2021,1,null,[["2021-1-a.jpg",900,1600],["2021-1-b.jpg",1600,900],["2021-1-c.jpg",1600,1200]]],
+  [2020,null,"Vyhlášení sezóny 2020, 23. 4. 2021",[["2020-vyhlaseni-a.jpg",900,1600],["2020-vyhlaseni-b.jpg",1600,900],["2020-vyhlaseni-c.jpg",1600,1200]]],
   [2021,2,null,[["2021-2-a.jpg",1600,1200]]],
   [2021,4,null,[["2021-4-a.jpg",1600,1200]]],
   [2021,5,null,[["2021-5-a.jpg",1296,972]]],
@@ -23,8 +21,7 @@ const GAL=[
   [2023,2,null,[["2023-2-a.jpg",1600,1200]]],
   [2023,3,null,[["2023-3-a.jpg",1600,900],["2023-3-b.jpg",1600,900]]],
   [2023,4,null,[["2023-4-a.jpg",1080,813]]],
-  [2023,6,null,[["2023-6-a.jpg",900,1600]]],
-  [2023,null,"Karlštejn 26. 9. 2023",[["2023-karlstejn-a.jpg",1600,1200]]]
+  [2023,6,null,[["2023-6-a.jpg",900,1600]]]
 ];
 function install(deps){
 const {app,ALM,esc,TND}=deps;

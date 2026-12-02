@@ -1,0 +1,50 @@
+(function(){
+'use strict';
+// Fotky z turnajů: [rok, číslo turnaje (null = mimo turnaj), popisek (jen mimo turnaj), [[soubor, šířka, výška], …]].
+// Velké fotky v img/galerie/ (max 1600 px), náhledy v img/galerie/m/ (max 480 px). Bez EXIF (GPS).
+const GAL=[
+  [2019,null,"Indoor simulátor 22. 3. 2019",[["2019-indoor-a.jpg",1600,1200]]],
+  [2019,1,null,[["2019-1-a.jpg",1600,1200],["2019-1-b.jpg",1200,1600]]],
+  [2019,2,null,[["2019-2-a.jpg",1600,1200]]],
+  [2019,4,null,[["2019-4-a.jpg",1600,1200]]],
+  [2020,null,"Indoor 28. 2. 2020",[["2020-indoor-a.jpg",1600,777]]],
+  [2020,1,null,[["2020-1-a.jpg",1600,1200]]],
+  [2020,2,null,[["2020-2-a.jpg",1600,1200]]],
+  [2020,4,null,[["2020-4-a.jpg",1600,1200]]],
+  [2020,5,null,[["2020-5-a.jpg",1600,900],["2020-5-b.jpg",1600,1200]]],
+  [2020,6,null,[["2020-6-a.jpg",1600,900]]],
+  [2020,7,null,[["2020-7-a.jpg",1600,900],["2020-7-b.jpg",1600,1200],["2020-7-c.jpg",1200,1600]]],
+  [2021,1,null,[["2021-1-a.jpg",900,1600],["2021-1-b.jpg",1600,900],["2021-1-c.jpg",1600,1200]]],
+  [2021,2,null,[["2021-2-a.jpg",1600,1200]]],
+  [2021,4,null,[["2021-4-a.jpg",1600,1200]]],
+  [2021,5,null,[["2021-5-a.jpg",1296,972]]],
+  [2021,7,null,[["2021-7-a.jpg",1600,900]]],
+  [2021,null,"Vyhlášení sezóny 2021, 7. 11. 2021",[["2021-vyhlaseni-a.jpg",768,1024],["2021-vyhlaseni-b.jpg",1024,768]]],
+  [2023,2,null,[["2023-2-a.jpg",1600,1200]]],
+  [2023,3,null,[["2023-3-a.jpg",1600,900],["2023-3-b.jpg",1600,900]]],
+  [2023,4,null,[["2023-4-a.jpg",1080,813]]],
+  [2023,6,null,[["2023-6-a.jpg",900,1600]]],
+  [2023,null,"Karlštejn 26. 9. 2023",[["2023-karlstejn-a.jpg",1600,1200]]]
+];
+function install(deps){
+const {app,ALM,esc,TND}=deps;
+async function page(){
+  const a=await ALM(),all=[];
+  const years=[...new Set(GAL.map(g=>g[0]))].sort((x,y)=>y-x);
+  const html=years.map(y=>'<h2><a href="#/sezona/'+y+'">Sezóna '+y+'</a></h2>'+GAL.filter(g=>g[0]===y).map(([,no,lab,fs])=>{
+    const t=no&&a.tournaments.find(x=>x.year===y&&x.no===no);
+    const head=no?'<a href="#/sezona/'+y+'/turnaj/'+no+'">'+no+'. '+esc(TND(y,no,t?t.name:''))+'</a>':esc(lab);
+    return '<h3>'+head+'</h3><div class="gal">'+fs.map(([f,w,h])=>{all.push(f);return '<a href="img/galerie/'+f+'" data-i="'+(all.length-1)+'"><img src="img/galerie/m/'+f+'" width="'+w+'" height="'+h+'" loading="lazy" alt="'+(no?'Turnaj ':'')+head.replace(/<[^>]+>/g,'')+'"></a>';}).join('')+'</div>';
+  }).join('')).join('');
+  app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení. Klikni na fotku pro zvětšení.</p>'+html+'<dialog class="lb"><img alt=""><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';
+  const d=app.querySelector('dialog.lb'),im=d.querySelector('img');let cur=0;
+  const show=i=>{cur=(i+all.length)%all.length;im.src='img/galerie/'+all[cur];};
+  app.querySelectorAll('.gal a').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();show(+el.dataset.i);d.showModal();}));
+  d.querySelector('.x').onclick=()=>d.close();d.querySelector('.p').onclick=()=>show(cur-1);d.querySelector('.n').onclick=()=>show(cur+1);
+  d.addEventListener('click',e=>{if(e.target===d||e.target===im)d.close();});
+  d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+}
+return Object.freeze({page});
+}
+window.KunstersGallery=Object.freeze({install});
+})();

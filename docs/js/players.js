@@ -12,11 +12,15 @@ function install(deps){
   async function headcovers(){try{return await window.KunstersHeadcovers.build();}catch(e){console.error('KunstersPlayers: headcovery se nepodařilo načíst',e);return {events:[]};}}
   function awards(events,name){const key=nk(name);const out={tiger:0,pig:0};A(events).forEach(e=>['tiger','pig'].forEach(type=>{const x=e[type];if(x&&!x.unresolved&&x.player&&nk(x.player)===key)out[type]++;}));return out;}
 
+// Tabulka hráčů je vysoká přesně do spodního okraje okna, aby se stránka nescrollovala dvakrát.
+let fitOn=0;
+function fitTable(){const s=document.querySelector('.scroll:has(>table.plist)');if(s)document.documentElement.style.setProperty('--plist-h',Math.max(240,innerHeight-(s.getBoundingClientRect().top+scrollY)-12)+'px');}
 async function players(){
   const [a0,cs,hc]=await Promise.all([ALM(),cgfStats(),headcovers()]);
   const source=A(a0?.players);
   const a=Object.assign({},a0,{players:source.map(p=>{const aw=awards(hc.events,p.player);return Object.assign({},p,{...(c=>({eagles:c.eagles||0,albatros:c.albatros||0,hio:c.hio||0}))(cs[regKey(p?.reg)]||cs['n:'+slug(p?.player)]||{}),tigers:aw.tiger,pigs:aw.pig});})});
   app.innerHTML='<h1>Hráči</h1><p class="muted">'+a.players.length+' evidovaných hráčů. Kliknutím na záhlaví sloupce seřadíte.</p>'+table([{k:'player',label:'Hráč',f:r=>pLink(r.player)},{k:'seasons',label:'Sezóny',n:1},{k:'tournaments',label:'Turnaje',n:1},{k:'titles',label:'Tituly',n:1},{k:'wins',label:'Vítězství',n:1},{k:'podiums',label:'Pódia',n:1},{k:'tigers',label:'🐯',n:1},{k:'pigs',label:'🐷',n:1},{k:'avgStb',label:'Průměr STB',n:1},{k:'bestStb',label:'Nejlepší STB',n:1},{k:'avgStrokes',label:'Průměr ran',n:1,hs:1},{k:'bestStrokes',label:'Nejméně ran',n:1,hs:1},{k:'pars',label:'Par',n:1,hs:1},{k:'birdies',label:'Birdie',n:1,hs:1},{k:'eagles',label:'Eagle*',n:1},{k:'albatros',label:'Albatros*',n:1,hs:1},{k:'hio',label:'HIO*',n:1,hs:1}],a.players,{rowNum:1,cls:'plist'})+'<p class="muted small">🐯 vítěz turnaje · 🐷 nejnižší STB, podle historických pravidel platných v dané sezóně. * Eagle, albatros a HIO se počítají ze skórkaret naimportovaných z ČGF.</p>';
+  fitTable();if(!fitOn){fitOn=1;addEventListener('resize',fitTable);}
 }
 
 async function playerProfile(s){

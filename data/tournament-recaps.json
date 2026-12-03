@@ -1,4 +1,502 @@
 {
+  "2017": {
+    "1": {
+      "date": "2017-05-31",
+      "title": "KUNSTERS – výsledky 1. turnaje v Poděbradech",
+      "signature": "Michal a Hruša, nezištní pořadatelé",
+      "blocks": [
+        "Nikomu se moc nedařilo, nikdo si nezlepšil HCP, ale bylo to příjemné odpoledne.",
+        [
+          "Přezdívce PETER PAR dostál Hruša – 4 PARY.",
+          "Birdie zatím nikdo, Majklovi chyběly asi 2 cm.",
+          "Johnny Šíp – „Pán větru“ – se šestkrát netrefil do míčku a na první devítce udělal 1 STB, pak se ale zlepšil."
+        ]
+      ]
+    },
+    "2": {
+      "date": "2017-06-13",
+      "title": "KUNSTERS – výsledky po MAJKL CUPu na Loretě",
+      "signature": "Majkl a Hruša, za pořadatele",
+      "blocks": [
+        "MAJKL CUP na Loretě se vydařil.",
+        [
+          "Mára zahrál první birdie naší TOUR – 10 × 1,5 = 15 bodů.",
+          "Kuriozita: Mára a Majkl uhráli oba 34 STB a oba mají HCP 25,5 – body si tedy dělí."
+        ]
+      ]
+    },
+    "4": {
+      "date": "2017-09-23",
+      "title": "KUNSTERS – výsledky po Malevilu",
+      "signature": "Majkl a Hruša",
+      "blocks": [
+        "Malevil byl dobrý, těžké hřiště, kopce, hráli jsme do tmy.",
+        "Pláča nás rozsekal, pak už to bylo čut čut."
+      ]
+    }
+  },
+  "2018": {
+    "2": {
+      "date": "2018-05-13",
+      "title": "Nejnovější výsledky KUNSTERS TOUR – Barbora",
+      "signature": "Michal/Majkl a Peter Par",
+      "blocks": [
+        "Nakonec nás na Barboře bylo 10 hráčů, omluveni jen po zeměkouli rozesetí cestovatelé Honza K. a Tomík P. HoKe má nahráno a Tomík jako správný skokan vynechává tyhle základní výšky a naskočí až do MAJKL CUPu!",
+        "Doufáme, že jste si těžké, ale krásné hřiště užili a že jste rádi, že objevujeme nové lokality. Počasí ideální, fairwaye čistě střižené, pivo studené. Jen greeny trošku poskakovaly…",
+        [
+          "Na bedně MEN TOUR – Tomáš O., Pláča a Čermoň. Gratulujeme!",
+          "Máme první birdie – Tomáš O. – gratulujeme.",
+          "Dva borci si v pátek zlepšili HCP – Tomáš O. a Čermoň – klobouček!"
+        ]
+      ]
+    },
+    "3": {
+      "date": "2018-06-05",
+      "title": "KUNSTERS výsledky po třetím turnaji – do čela se prodral PEPINO!",
+      "signature": "Majkl a Hruša, za turnajový direktoriát",
+      "blocks": [
+        "Po snad celkem vydařeném MAJKL CUPu (koeficient 1,5), který vynechal jen Tomáš O., se skvělým výkonem dostal na čelo průběžného pořadí Pepino!",
+        "Vynikající hru předvedl i Pláča, Tomík Polák a Hruša. Tomík Polák (fantastických 5 parů!) hned na svém prvním turnaji zabodoval!"
+      ]
+    },
+    "4": {
+      "date": "2018-06-23",
+      "title": "JE TO TADY – KUNSTERS po 4. turnaji na Čertově Břemenu",
+      "signature": "Majkl a Peter Par, za organizační výbor KUNSTERS TOUR",
+      "blocks": [
+        "Bylo to včera pestré – slunce, déšť, vítr, zima, dramatická obloha, dva hosté, svatba, dorty a taky řada pěkných i veselých ran.",
+        [
+          "HoKe si zlepšil HCP (38 STB, nový HCP 39).",
+          "Nejlepší životní výkon Tomina – 35 STB a druhé místo.",
+          "Skvělé 4 pary Tomáše O.",
+          "Majklovo chip-in birdie na jamce č. 16.",
+          "Pepinův míček odplavený vodou z nepohyblivé (proč nepohyblivé? voda tekla 😊) závady do rybníka.",
+          "Šrotový výkon PETERA PEARA PARA bez jediného PARu.",
+          "I Čermoň si vrchol formy jako loni šetří na velké finále s bonifikovanými turnaji!"
+        ],
+        "Do čela TOUR jde Honza Kerzel, sesadil Pepina. Ten díky svému paru na jamce č. 18 uhájil druhé místo o půl bodu před Majklem. Tabulkou vzhůru letí Tomino!"
+      ]
+    }
+  },
+  "2019": {
+    "1": {
+      "date": "2019-04-29",
+      "title": "JE TO TADY – výsledky KUNSTERS po prvním turnaji 2019",
+      "signature": "Michal a Hruša, KUNSTERS CUP TOUR 2019 manažírci 😊",
+      "blocks": [
+        "Pláča vede a jde do trháku!",
+        [
+          "Pláčovi a Tominovi gratulujeme ke snížení HCP, Šípák byl blízko.",
+          "Hrušovi děkujeme za skvělý doprovod.",
+          "Karlosovi gratulujeme k absolvování prvního turnaje se ctí.",
+          "Někteří výtečníci jako např. Čermoň, Majer, Polák a Bauer musí na sobě hodně zapracovat 😊",
+          "Trika skvělá!"
+        ]
+      ]
+    },
+    "2": {
+      "date": "2019-05-25",
+      "title": "Nejnovější výsledky KUNSTERS – Béřovice",
+      "signature": "Majkl, za pořadatele KUNSTERS CUP TOUR",
+      "blocks": [
+        "Včera teplo, až 22 stupňů, 8 hráčů, 5 omluvených, kopce, milá slečna recepční, žádné birdie, celkem jen 4 pary. HoKe a Šípák si zlepšili HCP.",
+        "Do čela jde nečekaně Šípák Johnny Arrow, s konstantními kvalitními výkony, i přes rýmičku to seká s grácií, a to ještě zbastlil osmnáctou jamku. Kdeže jsou časy, kdy na jedničce v Poděbradech zaznamenal sedm luftschlagů?! 😊"
+      ]
+    },
+    "3": {
+      "date": "2019-06-11",
+      "title": "KUNSTERS TOUR – nové pořadí po MAJKL CUPu",
+      "signature": "Michal / Majkl, za organizační štáb KUNSTERS CUP TOUR 2019",
+      "blocks": [
+        "Tak MAJKL CUP je za námi, myslím, že docela se ctí. Skvělé hřiště i počasí a dál se chválit nebudu 😊. Jak víte, bonifikace MAJKL CUPu je × 1,5!",
+        "Nejvíc bodů za MAJKL CUP: 1. Janeček 79,5, 2. Kliment 61,5, 3. Majer 61,5.",
+        [
+          "Obrovská gratulace všem, co zlepšovali – ZASE! Šípák, Karlos (pěkný!), Tomino a Pepino (neskutečné, začínají prodávat formu z Rakouska!).",
+          "A konečně zase BIRDIE, v Béřovicích nebylo žádné. Tady zahrál BIRDIE Pepino, klobouček, je to teprve třetí BIRDIE letošní KUNSTERS TOUR."
+        ]
+      ]
+    },
+    "4": {
+      "date": "2019-06-23",
+      "title": "KUNSTERS – výsledky po České Lípě",
+      "signature": "MAJKL a PETER P(E)AR, KUNSTERS SUPERVISORY BOARD",
+      "blocks": [
+        "Pátek odpoledne, ideální počasí, hřiště v perfektním stavu, doufáme, že jste si hřiště, golf i okolní panoramata užili.",
+        "A do čela naší tour jde PEPINO! Je to prostě jeho vítězné hřiště…, psychika funguje.",
+        [
+          "Fantastický výkon předvedl pan UPATRNÝ – 89 ran, 9 parů a jedno birdie, je třeba smeknout!",
+          "Vzhůru stoupá Čermoň i Tomáš Polák.",
+          "Čtyři hráči zlepšili HCP!",
+          "Šrot zahrál Pláča, Majkl a Tomino 😊"
+        ]
+      ]
+    },
+    "5": {
+      "date": "2019-09-20",
+      "title": "Výsledky po dnešním turnaji v Mladé Boleslavi",
+      "signature": "Michal Majklů Bauer a Peter Pe-ar Hruška, KUNSTERS BOARD",
+      "blocks": [
+        "Hrálo nás 10. Byli jsme vesměs mizerní. Já se Šípákem přímo ukrutní!",
+        "Nikdo nedal birdie, parů bylo (ze 180 odehraných jamek) jen bídných 9! Do čela jde pan Upatrný, stačilo mu k tomu 33 STB."
+      ]
+    }
+  },
+  "2020": {
+    "1": {
+      "date": "2020-04-25",
+      "title": "Výsledky po prvním turnaji KUNSTERS 2020 – SLAPY",
+      "signature": "Michal a Peter Par, PROFI KUNSTERS TOUR",
+      "blocks": [
+        "Jediný BIRDIE MAN – Šípák!",
+        "Do čela jde suverénně Karlos, stíhán Tominem a Šípákem. Všichni vcelku solidní čísla!"
+      ]
+    },
+    "2": {
+      "date": "2020-05-23",
+      "title": "Výsledky po 2. KUNSTERS turnaji v Lázních Bohdaneč",
+      "signature": "Michal Majkl a Peter Pear Par, KUNSTERS manažírci",
+      "blocks": [
+        "Tak ceny za první dva turnaje předány, už to jede, KUNSTERS TOUR je rozjetá naplno!",
+        "Vyhrál Pláča, druhý Tomík Pulák a třetí Hruša, výborně zahrál i Pepino, velmi slušně Kráca.",
+        "Celkově po prvních dvou turnajích vede Tomík Pulák, náš nejkonzistentnější hráč – gratulujeme!"
+      ]
+    },
+    "3": {
+      "date": "2020-06-06",
+      "title": "KUNSTERS – výsledky po 3. turnaji MAJKL CUP",
+      "signature": "Majkl + Peter Par, KUNSTERS kulišáci",
+      "blocks": [
+        "MAJKL CUP měl bonifikaci – koeficient 1,5!",
+        "Pořadí na MAJKL CUPu: 1. Majer, 2. Hruška, 3. HoKe (po malé opravě od výpočetního centra – se stejnými body jako Tomík Polák, ale s horším HCP). Pepino si svou zlatou plaketu odvezl hned 😊",
+        "Celkové KUNSTERS pořadí po 3 turnajích je přesně opačné: 1. Polák, 2. Hruška, 3. Majer. Je to zajímavě rozehrané!"
+      ]
+    },
+    "4": {
+      "date": "2020-06-22",
+      "title": "Tabulka KUNSTERS po 4. turnaji – Darovanský dvůr",
+      "signature": "Majkl a Peter, KUNSTERS kluci",
+      "blocks": [
+        "Pořadí na Darovanském dvoře: 1. Majer, 2. Hruška, 3. Kerzel, 4. Janeček, 5. Polák, 6. Opatrný, 7. Šíp, 8. Bauer, 9. Kliment – nedohrál a popařil.",
+        "Celkově trojice na čele s minimálními odstupy – Polák, Majer, Hruška – a pak ostatní s velkým odskokem."
+      ]
+    }
+  },
+  "2021": {
+    "1": {
+      "date": "2021-04-26",
+      "title": "Čerstvé výsledky po Slapech",
+      "signature": "Majkl a Peter, Páni z KUNSTERSLANDU",
+      "blocks": [
+        "První turnaj sezóny vyhrál Karlos – a jako vítěz turnaje rozdělí svých 10 bodů ostatním hráčům. Rok 2020 je definitivně ukončen!"
+      ]
+    },
+    "3": {
+      "date": "2021-06-17",
+      "title": "Výsledky KUNSTERS po MAJKL CUPu",
+      "signature": "Majkl a Peter, KUNSTERS MANAGEROS GENERALOS",
+      "blocks": [
+        "V podstatě všichni jsme zahráli na Loretě výborné výsledky, co bych vypíchnul:",
+        [
+          "Zejména Románo se pochlapil a pěkně si zlepšil HCP, ten mladej golfista!",
+          "Majkl si odnesl asi poprvé nějakou KUNSTERS cenu, ale na vítězství už ani 45 STB nestačí 😊",
+          "Opatrňák neskutečných 83 ran! A držte se – 9 parů! Klobouček!",
+          "Karlos si drží vysoký standard, je stále na bedně a suverénně vede celou TOUR!"
+        ]
+      ]
+    },
+    "4": {
+      "date": "2021-06-26",
+      "title": "KUNSTERS tabulka po včerejším 4. turnaji Lázně Bohdaneč",
+      "signature": "Majkl i za Petera Para, KUNSTERS BOARD of DIRECTORS",
+      "blocks": [
+        "Všechno šlape, včera se to hodně vydařilo, pohoda v Bohdanči, atmosféra, grilíček, obsluha… (že?) Hřiště nás solidně vytrestalo, lesy, vody, celkem jsme zahráli jen 13 parů a žádné birdie, nejlepší hráč měl jen 35 STB, míčků jsme v součtu určitě ztratili a utopili několik desítek 😊",
+        "Včera první HoKe, druhý Mára a třetí Opatrňák!",
+        "Zajímavosti ze včerejška:",
+        [
+          "Nikdo nedal BIRDIE!",
+          "Opatrňák 5 parů.",
+          "Šípák žádný par a šrot.",
+          "Hruša vydřel 3 body za 8. místo, prý výborně puttoval!",
+          "Mára poprvé na bedně!",
+          "3 hráči se stejným počtem STB na bedně, i na 4.–5. místě rozhodoval HCP."
+        ]
+      ]
+    },
+    "5": {
+      "date": "2021-09-20",
+      "title": "KUNSTERS výsledky po 5. turnaji v Berouně",
+      "signature": "Michal Bauer",
+      "blocks": [
+        "Hřiště nás docela prověřilo 😊! Dali jsme jen 9 parů a Čermoň 2. Birdie žádné! I tak doufám, že jste si to užili.",
+        "Čermoň letos hraje mimo soutěž – zahrál skvělý výsledek, ale do výsledků KUNSTERS se nezapočítává. V Berouně je tedy pořadí 1. Karlos, 2. HoKe, 3. Pláča – gratulujeme, ceny předáme na Haugschlagu!"
+      ]
+    }
+  },
+  "2022": {
+    "1": {
+      "date": "2022-04-24",
+      "title": "KUNSTERS – nejnovější výsledky ze Slap",
+      "signature": "Miguel + Pedro, KUNSTERS caballeros",
+      "blocks": [
+        "První letošní turnaj na Slapech přinesl sice mrholení/déšť na druhých 9 jamkách, ale taky:",
+        [
+          "návrat Čermoně na náš KUNSTERS „okruh“ i s jeho hláškami a pohyby,",
+          "prvního hosta se skvělým výsledkem 45 STB a zlepšením HCP,",
+          "8 parů Opatrňáka a 2. místo,",
+          "1 birdie a 6 parů HoKeho a 4. místo,",
+          "skvělou druhou devítku T. Poláka,",
+          "Hruša se oproti loňsku přehoupnul hned na prvním turnaji přes 25 STB!",
+          "fantastický výkon Máry, který v bagu nevozí nic než železa (ale zato páková železa 😊!), a 3. místo,",
+          "a zejména neskutečný výkon Karlose, s prstem v nose 48 STB, 1 birdie a 2 pary – gratulujeme!"
+        ],
+        "Karlos udělil svých 10 bodů od vítěze Pláčovi."
+      ]
+    },
+    "2": {
+      "date": "2022-05-17",
+      "title": "Výsledky KUNSTERS po 2. turnaji na Albatrossu",
+      "signature": "Majkl a Petr, z KUNSTERS oficíny",
+      "blocks": [
+        "Karel dal 10 bodů od vítěze Románovi! Co napsat:",
+        [
+          "Karel jede!",
+          "Hruša se probudil ze zimního spánku.",
+          "Pepino ještě nechytil svoji jarní/letní formu.",
+          "Tomáš Pulák by asi zazářil, ale nechal si to až na O2 turnaj druhý den.",
+          "Moc birdie jsme nezaznamenali, hřiště nás prověřilo."
+        ]
+      ]
+    },
+    "3": {
+      "date": "2022-05-30",
+      "title": "KUNSTERS výsledky po 3. turnaji v Mladé Boleslavi",
+      "signature": "Majkl + Peter, KUNSTERS MEN IN RAIN",
+      "blocks": [
+        "Byl to hustý outdoor a souboj s živlem, nakonec chvíli sluníčko, ale pro první flight asi 14 jamek v dešti/lijáku a pro třetí flight asi 10 jamek v dešti/lijáku…",
+        [
+          "V Bolce vyhrál živou vodou letos politý Hruša (stačilo mu na to 34 STB), druhý Čermoň, třetí Šípák.",
+          "V lijáku bylo jen 5 parů (3 Hruša, jeden Pepino, jeden Majkl), birdie nepadlo žádné.",
+          "Rozmáhá se nám takový nešvar – vysoká neúčast, jen 7 hráčů z 12.",
+          "10 bodů od vítěze Hruši dostal tentokrát Pepino."
+        ]
+      ]
+    },
+    "4": {
+      "date": "2022-06-16",
+      "title": "Výsledky KUNSTERS po MAJKL CUPu",
+      "signature": "Majkl + Petr, KUNSTERS vyfikundátoři",
+      "blocks": [
+        "KUNSTERS pořadí správně bylo: 1. Románo, 2. Opatrňák, 3. Čermoň! V podstatě skoro všichni hráli velmi dobře, mnoho z vás nad 36 a mnoho z vás zlepšovalo. Díky koeficientu 1,5 získali všichni úspěšní plné vozíky KUNSTERS bodů!",
+        "Samozřejmě ještě jednou omluva za chybu při vyhlašování – koukali jsme do výsledkové listiny turnaje odshora dolů a v té chvíli nikoho nenapadlo, že turnaj byl hrán s přepočtem HCP na 36, a tudíž Románo byl v celkovém pořadí vzadu, ale v reálu zahrál 40 STB! Takže Románovi ještě jednou velká gratulace. Taková situace může nastat maximálně jednou za 10 let 😊",
+        "10 bodů od vítěze Romána dostal, zřejmě jako cenu útěchy za pád z pódia na bramborovou medaili (to je tedy jen naše domněnka), Pepino."
+      ]
+    },
+    "5": {
+      "date": "2022-06-27",
+      "title": "KUNSTERS výsledky po CASA SERENA",
+      "signature": "Majkl + Petr, KUNSTERS MELODY MAKERS",
+      "blocks": [
+        "Doufáme, že jste si golf a celý balíček na Casa Serena užili! Zjevně nás bavilo i jezdit na buggynách 😊 A je skvělé, že nám dovolili po bouřce to dohrát!",
+        "BIRDIE jsme nikdo nedali… Jinak fantastický výkon Máry – 48 STB! Klobouček a gratulace! Druhý Pepino, třetí Majkl.",
+        "Mára dal 10 bodů od vítěze Šípákovi, protože chyběl 😊"
+      ]
+    },
+    "6": {
+      "date": "2022-09-19",
+      "title": "KUNSTERS – nejnovější výsledky před finálovým turnajem",
+      "signature": "Majkl BOGEY + Peter PAR, THE GOLF CHEMICAL BROTHERS 😊",
+      "blocks": [
+        "Po skvělých výkonech všech zúčastněných v České Lípě tu máme čerstvé výsledky! 10 bodů dal vítěz Šípák Pláčovi.",
+        "S velkým náskokem vede skvěle hrající Opatrňák, od 2. do 8. místa je to neobyčejně vyrovnané!"
+      ]
+    }
+  },
+  "2023": {
+    "1": {
+      "date": "2023-04-24",
+      "title": "KUNSTERS po 1. turnaji v Písku – Kestřanech",
+      "signature": "Majkl + Peter, KUNSTERS výlov z bahna",
+      "blocks": [
+        "Mokré a vodní těžké hřiště nás dost prověřilo na začátku sezóny. Ani jedno BIRDIE. Celkem 11 KUNSTERS hráčů jenom 12 parů!",
+        "Majkl pod 15 STB, Čermoň pod 20 STB, tedy dokonce minus body 😊",
+        "Kokarda hrdosti TYGR – Pláča, prasátko postupu PRASE – Majkl.",
+        "1. Pláča, 2. Karlos, 3. Kráca."
+      ]
+    },
+    "2": {
+      "date": "2023-05-14",
+      "title": "Výsledky po druhém turnaji v Kácově",
+      "signature": "Majkl a Peter Par, KUNSTERS držitelé prasátka",
+      "blocks": [
+        "Kácov nás prověřil, River + Meadows, bylo nás jen 8 + 2 hosté, dali jsme jen 10 parů a žádné birdie, jediný, kdo dohrál číslo a neproškrtnul jamku, byl Majkl (99 ran).",
+        "Románo získal skvělých 42 STB a Pláča 36 STB! Pořadí: 1. Románo, 2. Pláča, 3. Majkl.",
+        "Tygra na příštím turnaji ponese Románo, prasátko první devítku Majkl (fakt omluva, že jsem si ho na poslední chvíli zapomněl naložit do auta) a na druhé devítce Hruša."
+      ]
+    },
+    "3": {
+      "date": "2023-05-27",
+      "title": "Výsledky po Dýšině",
+      "signature": "Majkl + Peter Par (včera dal 3), KUNSTERS CREW",
+      "blocks": [
+        "Ideální počasí, fantasticky připravené, ale pekelně těžké hřiště, číslo donesl jedině Hruša, ostatní něco škrtli, nejčastěji ostrovní jamku č. 11 😊",
+        "Birdie Opatrňák a Kráca, nejvíc ale zářil HoKe, velká gratulace! Druhý Románo, 3. Pláča.",
+        "Tygra na MAJKL CUPu má HoKe, prase zase Majkl 😊"
+      ]
+    },
+    "4": {
+      "date": "2023-06-11",
+      "title": "Výsledky KUNSTERS 2023 po MAJKL CUPu na Loretě",
+      "signature": "Majkl, za realizační KUNSTERS TEAM",
+      "blocks": [
+        [
+          "Ve velkém stylu naskočil do hry Tomino, suverénně vyhrál a bere od HoKeho tygra! Druhý Karlos a třetí HoKe – gratulujeme!",
+          "Prase předal Majkl Márovi.",
+          "Prostě každý turnaj a hřiště je jiné – 29 STB stačilo Márovi v Kestřanech na 3. místo, na Loretě byl s 29 STB poslední – 13.",
+          "Vítáme zpátky v KUNSTERS TOUR Šípáka – skvělé birdie a prvních 15 KUNSTERS bodů!",
+          "Birdie si střihnul ještě Pepino a HoKe, klobouček!",
+          "MAJKL CUP se násobí koeficientem 1,5!"
+        ],
+        "Díky za účast v plném složení 13 playerů!"
+      ]
+    },
+    "5": {
+      "date": "2023-06-26",
+      "title": "KUNSTERS čerstvé výsledky po CASA SERENě",
+      "signature": "Majkl + Peter Pear, KUNSTERS DÉMONI",
+      "blocks": [
+        "Myslím, že jsme si CASA SERENU opět užili. Nepršelo, milí lidé, hřiště jen pro nás! Všichni jsme se provezli na buggy. Je třeba přiznat, že golf na buggy je výrazně méně náročný než s tlačením vozíku… 😊",
+        "Hřiště, roughy, bunkery nám daly pokouřit. Ani jedno birdie, jen 12 parů, jen 3 hráči neškrtli žádnou jamku, míčů jsme tam ztratili asi desítky dohromady a bylo to velmi těsné, rozhodovalo se asi hodně až na 18. jamce, kde jsme své šance pohřbili já a Hruša…",
+        "Vítěz Mára, druhý Románo, třetí Hruša – gratulujeme!"
+      ]
+    },
+    "6": {
+      "date": "2023-09-18",
+      "title": "KUNSTERS výsledky po 6. turnaji před BIG FINALE na HAUGSCHLAGU",
+      "signature": "Majkl + Peter, KUNSTERS MAGICIANS",
+      "blocks": [
+        "Lípa se, myslíme, vydařila – počasí, hřiště… Škoda, že vyhrál HoKe, protože má velký náskok před finále… ☹ Ale gratulujeme mu samozřejmě, bylo to o jeden Opatrňákův put.",
+        "Prasátko má Tomáš P., který nezopakoval svůj výsledek snů z Lorety – za ten mu ještě jednou gratulujeme – klobouček!",
+        "HoKe má našlápnuto na titul, ale nesmí se na Haugschlagu rozšroubovat 😊"
+      ]
+    }
+  },
+  "2024": {
+    "1": {
+      "date": "2024-04-22",
+      "title": "Výsledky 1. turnaje v Berouně",
+      "signature": "Majkl + Peter Par, KUNSTERS štáb",
+      "blocks": [
+        "Ani déšť ani pláč ani mráz ani vítr… na Fešáky neplatí 😊 Hrálo nás 9 + host, který zahrál kvalitně 35 STB.",
+        "Vyhrál Šípák, 37 STB, hrál fakt dobře a konzistentně železy, minimum chyb. Druhý Hruša – 36 STB – loňský vítěz hned vycenil zoubky… Třetí Karlos 33 STB. Gratulace vítězům!",
+        "O pořadí na 4.–6. místě rozhodlo letošní nové pravidlo, že hráč s nižším HCP je před hráčem s vyšším HCP – takže všichni 30 STB – 4. Upatrňák, 5. Majkl, 6. Pepino. Jediné birdie dne dal Upatrňák.",
+        "Ještě pro pobavení hláška, kterou jsem si zapsal na mokrý papírek během odpoledne – Hruša: „Co je tahle hnusná mokrá věc v mém bagu? Ahaaa – moje rukavice!“"
+      ]
+    },
+    "4": {
+      "date": "2024-06-10",
+      "title": "KUNSTERS výsledky po Ypsilonce",
+      "signature": "Majkl + Peter Pear, KUNSTERS hitmakers",
+      "blocks": [
+        "Doufám, že jste si nádherné hřiště, přírodu, scenérie, počasí užili!",
+        [
+          "Suverénní vítěz je Románo, neskutečným výkonem 50 STB! Dal 3 pary za sebou!",
+          "Románo konečně snížil HCP ze 40,9 na 37,1!",
+          "Druhý Šípák, třetí Majkl.",
+          "Jediné birdie dal Majkl na jamce číslo 7."
+        ]
+      ]
+    },
+    "5": {
+      "date": "2024-06-24",
+      "title": "KUNSTERS výsledky po 5. turnaji na Konopišti d´Este",
+      "signature": "Majkl + Peter, KUNSTERS kulišáci",
+      "blocks": [
+        "Parné a pak bouřkové napínavé odpoledne na Konopišti.",
+        "Chci poděkovat Čermoňovi za fair play, objevil chybu – na jamce č. 12 nehrál 4 = BIRDIE, ale 11 ran, takže má správně o 5 STB méně.",
+        "Birdie nedal nikdo, nejvíc parů dal Tomáš Polák – skvělých 6! Turnaj vyhrál (asi poprvé za celou KUNSTERS historii) Majkl, druhý Mára, třetí Románo.",
+        "Tygra má tedy do září Majkl, prase HoKe. Stojí za zmínku, že jsme měli fantastických 5 hostů."
+      ]
+    }
+  },
+  "2025": {
+    "1": {
+      "date": "2025-05-01",
+      "title": "Výsledky po 1. turnaji KUNSTERS 2025 ve Mstěticích",
+      "signature": "Majkl + Peter, KUNSTERS OPTIMALIZÁTOŘI",
+      "blocks": [
+        "Byl to drsný outdoor, poklona všem jedenácti statečným, kdo se zúčastnili. Sice jsme směli stavět všude a bunkery se nehrály a Mstětice docela přidávají, ale i tak jsou výsledky hodně ovlivněny deštěm, zimou, vichrem atd.",
+        [
+          "Na vítězství stačilo 36 STB – gratulujeme Jardovi!",
+          "Celkově nám to ti nováčci docela vykousli (první, druhé a páté místo!), budeme je na dalším turnaji muset trochu umravnit…",
+          "Birdie nepadlo žádné, parů dohromady jen jedenáct!",
+          "Rád bych ocenil Hrušovu práci s našimi dodavateli cen, snad poprvé v historii se podařilo mít trofeje připravené již na první turnaj 😊 Nováčci také dostali uvítací golfové trofeje."
+        ]
+      ]
+    },
+    "2": {
+      "date": "2025-05-17",
+      "title": "Výsledky po 2. turnaji na Slapech",
+      "signature": "Majkl + Peter Par, KUNSTERS ŠLAPETO",
+      "blocks": [
+        "Golf je nevyzpytatelný, jednou se daří, za týden je všechno jinak… Jarda ve Mstěticích 1. a včera 12., Majkl 8. a včera 1., jen Pepino je konzistentně vyrovnaný…",
+        [
+          "Do KUNSTERS tabulky 1. Majkl 41 STB, 2. Karlos, 3. Hruša 36 STB. Nejlepší výkon předvedl host mimo turnaj (45 STB!).",
+          "Díky všem, kdo se nezalekli počasí, byli jsme nakonec docela odměněni, deště jen malinko, slunce trochu víc, dramatické barvy na obloze, hřiště po ligovém turnaji ve výborném stavu…",
+          "Jsme rádi, že do KUNSTERS Tour naskočil Karlos, a navíc v neuvěřitelné formě 😊",
+          "Díky hostům, zejména ženským ozdobám turnaje.",
+          "Jediné birdie dne zahrál HoKe na jamce č. 14!",
+          "Ještě jednou dík za trika Opatrňákovi."
+        ]
+      ]
+    },
+    "3": {
+      "date": "2025-06-02",
+      "title": "KUNSTERS výsledky po Barboře",
+      "signature": "Majkl + Peter Par, KUNSTERS snaživci",
+      "blocks": [
+        "Doufáme, že jste byli spokojeni s počasím 😊, nebylo to zadarmo… HCP zlepšovali Karlos, HoKe i Tomáš P. – gratulace! Karlos přebírá tygra.",
+        "Do čela jde Samuraj Karlos a má už i slušný náskok. Na 2. místě se zuby nehty drží Majkl (i když zahrál total šrot a jen tak přelezl hranici bídy).",
+        "Tomáš Polák – skvělý výkon, na rány nejlepší ze všech. Nedali jsme ale ani jedno birdie a celkově měli jen 23 parů – z toho Tomáš P. sám 8 parů!"
+      ]
+    },
+    "4": {
+      "date": "2025-06-16",
+      "title": "KUNSTERS výsledky po turnaji ROTARY v Mostě",
+      "signature": "Majkl + Peter Par (dostál svému jménu, v Mostě dal 7 parů), KUNSTERS REISELEITEŘI",
+      "blocks": [
+        "V Mostě počasí skvělé, vedro. Myslíme, že se ROTARY turnaj pro dobrou věc povedl. Děkujeme Opatrňákovi za zprostředkování.",
+        "Fantasticky zahrál Pláča, 49 STB, suverénní vítěz – gratulace! Druhý Hruša 39 STB, 3. Temřík – 37 STB. Padly i dvě birdie tentokrát – Temřík a Majkl.",
+        "Tygra od Karlose převzal Pláča, o prasátko se na Konopišti dělí 9 jamek Šípák, 9 jamek Románo."
+      ]
+    },
+    "5": {
+      "date": "2025-07-01",
+      "title": "Výsledky KUNSTERS po 5. turnaji na Konopišti",
+      "signature": "Majkl, i za Hrušu",
+      "blocks": [
+        "Bylo jen 8 hráčů, všichni bodovali. Sláva Opatrňákovi, Jardovi a Hrušovi.",
+        "Padlo úctyhodných 6 birdie, Opatrňák a Temřík dali každý dokonce dvě!"
+      ]
+    },
+    "6": {
+      "date": "2025-08-23",
+      "title": "Čerstvé výsledky KUNSTERS 2025 po včerejším 6. turnaji v Mariánských Lázních",
+      "signature": "KUNSTERS team, Majkl + Hruša",
+      "blocks": [
+        "Včera krásné 120 let staré hřiště, skoro ideální golfové počasí (ani kapka!), 10 KUNSTERS hráčů a 4 hosté. Celkově velmi příjemné odpoledne. Hosté hráli skvěle.",
+        "KUNSTERS ovládli zase letošní nováčci (to jsme si nasadili blechy do kožichu teda 😊) – na 3. místě Honza Temr, 35 STB, na 2. místě Jarda Soukup 37 STB a úplný sólozávod si jel Petr Fürst – neskutečných kosmických 49 STB (a také jediné birdie dne). GRATULUJEME vítězům!"
+      ]
+    },
+    "7": {
+      "date": "2025-09-13",
+      "title": "KUNSTERS 2025 výsledky po 7. turnaji v Lázních Bohdaneč",
+      "signature": "Majkl + Peter, KUNSTERS Generalos Manageros Secretaros",
+      "blocks": [
+        "Včerejší turnaj by se dal charakterizovat asi takto: rychlé tempo tříčlenných flightů (235 minut turnajová osmnáctka), kvalitní krkovičkové steaky na grilu, tradiční déšť (cca od 12.–14. jamky skoro do konce) a Pepinův démonický finiš se dvěma birdie na jamkách č. 17 a 18.",
+        "Včera tedy 1. Pepino, 38 STB, 2. Honza T. 36 STB, 3. Jarda S. 36 STB a 4. Karlos taky 36 STB."
+      ]
+    }
+  },
   "2026": {
     "1": {
       "date": "2026-04-26",

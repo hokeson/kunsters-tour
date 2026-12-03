@@ -13,7 +13,12 @@
       "no": 2,
       "name": "Lázně Bohdanec 22. května 2020",
       "coef": 1,
-      "cgfPageId": "1300109621"
+      "cgfPageId": "1300109621",
+      "cgfId": 1300109621,
+      "cgfCategory": 98070,
+      "resultsPdfs": [
+        "files/vysledky/2020-05-22-bohdanec-brutto.pdf"
+      ]
     },
     {
       "no": 3,

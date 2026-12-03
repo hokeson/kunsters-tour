@@ -1,293 +1,202 @@
 {
-  "generatedAt": "2026-11-22T23:16:39.212Z",
-  "tournamentId": 1300109621,
-  "categoryId": 98070,
-  "tournament": {
-    "name": "KUNSTERS CUP 2020",
-    "venue": "Golf Resort Lázně Bohdaneč",
-    "date": "22. 05. 2020",
-    "category": "Společná HCP 0 - 54",
-    "format": "Stableford",
-    "withHcp": "Ano",
-    "hcpAdjusted": "Ano"
+ "generatedAt": "2026-12-03T00:00:00.000Z",
+ "tournamentId": 1300109621,
+ "categoryId": 98070,
+ "tournament": {
+  "name": "KUNSTERS CUP 2020",
+  "venue": "Golf Resort Lázně Bohdaneč",
+  "date": "22. 05. 2020",
+  "category": "Společná HCP 0 - 54",
+  "format": "Stableford",
+  "withHcp": "Ano",
+  "hcpAdjusted": "Ano"
+ },
+ "source": "https://www.cgf.cz/cz/turnaje/turnaje-vyhledavani/turnaj/vysledkova-listina-kategorie?id=1300109621&categoryId=98070",
+ "sourcePdfs": [
+  "files/vysledky/2020-05-22-bohdanec-brutto.pdf"
+ ],
+ "note": "Výsledková listina z PDF od pořadatele (GC Pardubice), na webu ČGF skrytá. officialScore = brutto STB, stbTotal = netto STB, grossStrokes = rány (null = škrtnutá jamka). Skórkarty po jamkách nejsou k dispozici.",
+ "players": [
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 39830,
+   "name": "POLÁK Tomáš",
+   "rank": 1,
+   "rankLabel": "1",
+   "memberNumber": "18001262",
+   "clubCode": "LGCPY",
+   "hcpBefore": 19.5,
+   "hcpAfter": 19.5,
+   "officialScore": 15,
+   "grossStrokes": 94,
+   "stbTotal": 35,
+   "holes": []
   },
-  "source": "https://www.cgf.cz/cz/turnaje/turnaje-vyhledavani/turnaj/vysledkova-listina-kategorie?id=1300109621&categoryId=98070",
-  "players": [],
-  "warnings": [
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 611,
-      "name": "BAUER Michal",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 39830,
-      "name": "POLÁK Tomáš",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 48759,
-      "name": "HRUŠKA Petr",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 58652,
-      "name": "OPATRNÝ Tomáš",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 67223,
-      "name": "KRACÍK Marek",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 67223,
-      "name": "KRACÍK Marek",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 67223,
-      "name": "KRACÍK Marek",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 67223,
-      "name": "KRACÍK Marek",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 67223,
-      "name": "KRACÍK Marek",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 166389,
-      "name": "PLAČEK Michal",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 166389,
-      "name": "PLAČEK Michal",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 166389,
-      "name": "PLAČEK Michal",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 166389,
-      "name": "PLAČEK Michal",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 166389,
-      "name": "PLAČEK Michal",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174213,
-      "name": "KERZEL Jan",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 174857,
-      "name": "MAJER Josef",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 175098,
-      "name": "KLIMENT Tomáš",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 175098,
-      "name": "KLIMENT Tomáš",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 175098,
-      "name": "KLIMENT Tomáš",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 175098,
-      "name": "KLIMENT Tomáš",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 175098,
-      "name": "KLIMENT Tomáš",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 197634,
-      "name": "JANEČEK Karel",
-      "problem": "karta skóre nenalezena"
-    },
-    {
-      "golferId": 198677,
-      "name": "POŘÍZ Lukáš",
-      "problem": "hráč nenalezen ve výsledkové listině"
-    },
-    {
-      "golferId": 198677,
-      "name": "POŘÍZ Lukáš",
-      "problem": "údaj „club“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 198677,
-      "name": "POŘÍZ Lukáš",
-      "problem": "údaj „playingHcp“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 198677,
-      "name": "POŘÍZ Lukáš",
-      "problem": "údaj „tee“ nenalezen na kartě hráče"
-    },
-    {
-      "golferId": 198677,
-      "name": "POŘÍZ Lukáš",
-      "problem": "karta skóre nenalezena"
-    }
-  ]
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 48759,
+   "name": "HRUŠKA Petr",
+   "rank": 2,
+   "rankLabel": "2",
+   "memberNumber": "18001564",
+   "clubCode": "LGCPY",
+   "hcpBefore": 21.2,
+   "hcpAfter": 21.8,
+   "officialScore": 13,
+   "grossStrokes": 99,
+   "stbTotal": 32,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 58652,
+   "name": "OPATRNÝ Tomáš",
+   "rank": 3,
+   "rankLabel": "3",
+   "memberNumber": "18001251",
+   "clubCode": "LGCPY",
+   "hcpBefore": 17.3,
+   "hcpAfter": 17.3,
+   "officialScore": 12,
+   "grossStrokes": 100,
+   "stbTotal": 29,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 67223,
+   "name": "KRACÍK Marek",
+   "rank": 4,
+   "rankLabel": "4",
+   "memberNumber": "09805544",
+   "clubCode": "CESGK",
+   "hcpBefore": 28.0,
+   "hcpAfter": 28.0,
+   "officialScore": 7,
+   "grossStrokes": null,
+   "stbTotal": 30,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 166389,
+   "name": "PLAČEK Michal",
+   "rank": 5,
+   "rankLabel": "5",
+   "memberNumber": "18002663",
+   "clubCode": "LGCPY",
+   "hcpBefore": 37.6,
+   "hcpAfter": 37.3,
+   "officialScore": 7,
+   "grossStrokes": null,
+   "stbTotal": 35,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 611,
+   "name": "BAUER Michal",
+   "rank": 6,
+   "rankLabel": "6",
+   "memberNumber": "18001030",
+   "clubCode": "LGCPY",
+   "hcpBefore": 25.8,
+   "hcpAfter": 25.8,
+   "officialScore": 5,
+   "grossStrokes": 115,
+   "stbTotal": 25,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 174857,
+   "name": "MAJER Josef",
+   "rank": 7,
+   "rankLabel": "7",
+   "memberNumber": "18002444",
+   "clubCode": "LGCPY",
+   "hcpBefore": 36.1,
+   "hcpAfter": 35.8,
+   "officialScore": 5,
+   "grossStrokes": null,
+   "stbTotal": 33,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 175098,
+   "name": "KLIMENT Tomáš",
+   "rank": 8,
+   "rankLabel": "8",
+   "memberNumber": "18002455",
+   "clubCode": "LGCPY",
+   "hcpBefore": 44.9,
+   "hcpAfter": 45.6,
+   "officialScore": 3,
+   "grossStrokes": null,
+   "stbTotal": 27,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 174213,
+   "name": "KERZEL Jan",
+   "rank": 9,
+   "rankLabel": "9",
+   "memberNumber": "18002978",
+   "clubCode": "LGCPY",
+   "hcpBefore": 39.4,
+   "hcpAfter": 39.4,
+   "officialScore": 3,
+   "grossStrokes": 138,
+   "stbTotal": 21,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 197634,
+   "name": "JANEČEK Karel",
+   "rank": 10,
+   "rankLabel": "10",
+   "memberNumber": "18004287",
+   "clubCode": "LGCPY",
+   "hcpBefore": 40.8,
+   "hcpAfter": 40.8,
+   "officialScore": 2,
+   "grossStrokes": 127,
+   "stbTotal": 30,
+   "holes": []
+  },
+  {
+   "tournamentId": 1300109621,
+   "categoryId": 98070,
+   "golferId": 198677,
+   "name": "POŘÍZ Lukáš",
+   "rank": 11,
+   "rankLabel": "11",
+   "memberNumber": "07809311",
+   "clubCode": "GCHOS",
+   "hcpBefore": 54.0,
+   "hcpAfter": 54.0,
+   "officialScore": 0,
+   "grossStrokes": null,
+   "stbTotal": 18,
+   "holes": []
+  }
+ ],
+ "warnings": [
+  {
+   "problem": "skórkarty po jamkách nejsou k dispozici (jen výsledková listina PDF)"
+  }
+ ]
 }

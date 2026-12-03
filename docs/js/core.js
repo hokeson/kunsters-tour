@@ -41,5 +41,9 @@ const TDATES={'2017/1':'26.5.','2017/2':'10.6.','2017/3':'18.8.','2017/4':'22.9.
 const CND=(name,date)=>{const m=String(date||'').match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/);if(!m)return String(name||'');const d=(+m[1])+'.'+(+m[2])+'.';return String(name||'').replace(/\s/g,'').includes(d)?String(name||''):name+' '+d+m[3];};
 const TND=(y,no,f)=>{const k=y+'/'+no;return k in TNAMES&&TDATES[k]?TNAMES[k]+' '+TDATES[k]:TN(y,no,f);};
 const regKey=r=>String(r||'').replace(/^0+/,'');
-window.KunstersCore=Object.freeze({app, TN, TND, CND, TYPES, TEE, cls, esc, fmt, slug, getJSON, tUrl, ALM, IDX, parseDate, pLink, kpiA, kpi, REC, recKey, crumbs, table, regKey});
+// "Slovo pořadatelů" box: remember last open/closed state across pages (default closed).
+const RECAP_KEY='kunsters.recapOpen';
+const recapAttr=()=>{try{return localStorage.getItem(RECAP_KEY)==='1'?' open':''}catch(e){return''}};
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.matches&&d.matches('details.recap'))try{localStorage.setItem(RECAP_KEY,d.open?'1':'0')}catch(err){}},true);
+window.KunstersCore=Object.freeze({app, recapAttr, TN, TND, CND, TYPES, TEE, cls, esc, fmt, slug, getJSON, tUrl, ALM, IDX, parseDate, pLink, kpiA, kpi, REC, recKey, crumbs, table, regKey});
 })();

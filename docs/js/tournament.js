@@ -54,7 +54,7 @@ function install(deps){
 
   function recap(x){
     if(!x||!A(x.blocks).length)return'';
-    return'<details class="recap"><summary><b>Slovo pořadatelů</b> <span class="muted small">· e-mail '+esc(String(x.date||'').split('-').reverse().map(Number).join('. '))+' · '+esc(x.title||'')+'</span></summary>'+A(x.blocks).map(b=>Array.isArray(b)?'<ul>'+b.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'<p>'+esc(b)+'</p>').join('')+(x.signature?'<p class="muted">'+esc(x.signature)+'</p>':'')+'</details>';
+    return'<details class="recap"'+window.KunstersCore.recapAttr()+'><summary><b>Slovo pořadatelů</b> <span class="muted small">· e-mail '+esc(String(x.date||'').split('-').reverse().map(Number).join('. '))+' · '+esc(x.title||'')+'</span></summary>'+A(x.blocks).map(b=>Array.isArray(b)?'<ul>'+b.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'<p>'+esc(b)+'</p>').join('')+(x.signature?'<p class="muted">'+esc(x.signature)+'</p>':'')+'</details>';
   }
 
   async function page(yv,nv){

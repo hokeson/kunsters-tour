@@ -28,7 +28,12 @@
       "name": "Lázně Bohdaneč 25.6.2021",
       "coef": 1,
       "date": "2021-06-25",
-      "cgfPageId": "1300116959"
+      "cgfPageId": "1300116959",
+      "cgfId": 1300116959,
+      "resultsPdfs": [
+        "files/vysledky/2021-06-25-bohdanec-brutto.pdf",
+        "files/vysledky/2021-06-25-bohdanec-netto.pdf"
+      ]
     },
     {
       "no": 5,
@@ -910,7 +915,7 @@
           "played": true,
           "strokes": 133,
           "strokesNote": null,
-          "stb": 21,
+          "stb": 16,
           "pars": 0,
           "birdies": 0,
           "total": 0,

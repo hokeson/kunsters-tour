@@ -36,6 +36,7 @@ const excelExceptions = new Map(Object.entries({
   '2019:5:Majer Josef': 'Excel seřadil shodu STB 23 Kliment, Majer, Kerzel',
   '2019:7:Kracík Marek': 'překlep v Excelu: bonus 13 místo 6 × 2 = 12',
   '2021:4:Bareš Roman': NO_PENALTY + ' (celý rok 2021)',
+  '2021:4:Šíp Jan': NO_PENALTY + ' (celý rok 2021; STB 16 podle výsledkové listiny ČGF, Excel měl 21)',
   '2021:5:Hruška Petr': NO_PENALTY + ' (celý rok 2021)',
   '2021:5:Majer Josef': NO_PENALTY + ' (celý rok 2021)',
   '2021:6:Majer Josef': NO_PENALTY + ' (celý rok 2021)',
@@ -92,7 +93,8 @@ for (let year = 2017; year <= 2026; year++) {
       const expected = g.map(x => rules.placePoints[x.place - 1] ?? 0).sort((a, b) => a - b);
       check(key, JSON.stringify(stored) === JSON.stringify(expected), `shoda STB ${c.stb} (${g.map(x => x.name).join(', ')}) bez HCP: body za místa ${stored}, čekáno ${expected}`);
     }
-    if (imp) {
+    // Import jen s výsledkovou listinou (PDF od pořadatele, bez jamek) skórkarty nemá.
+    if (imp?.players.some(p => p.holes?.length)) {
       fromScorecards++;
       const fromCards = tournamentEntries(season, imp, membership);
       const { results: cards } = scoreTournament(rules, t.coef, fromCards.entries);

@@ -127,7 +127,7 @@ function install(deps){
       hasPicked?'Škrtlé = počet nedohraných jamek ze skórkarty ČGF.':''].filter(Boolean);
     app.innerHTML=crumbs('<a href="#/sezony">Sezóny</a>','<a href="#/sezona/'+year+'">'+year+'</a>',no+'. turnaj')+
       '<h1>'+no+'. '+esc(name)+'</h1>'+navHtml(list,year,no)+
-      '<p class="muted">'+[date,rows.length+' hráčů',imp?.tournamentId?'<a href="#/t/'+esc(imp.tournamentId)+'">Výsledky ČGF →</a>':''].filter(Boolean).join(' · ')+'</p>'+
+      '<p class="muted">'+[date,rows.length+' hráčů',imp?.tournamentId?'<a href="#/t/'+esc(imp.tournamentId)+'">Výsledky ČGF →</a>':'',...A(st?.resultsPdfs).map(f=>'<a href="'+esc(f)+'" target="_blank" rel="noopener">Výsledková listina PDF ('+(/netto/.test(f)?'netto':'brutto')+')</a>')].filter(Boolean).join(' · ')+'</p>'+
       '<div class="kpis tournament-kpis">'+cards+'</div>'+
       '<h2>Výsledky KUNSTERS</h2>'+table(cols,rows,{cls:'tournament-results'})+
       '<div class="muted small tournament-notes">'+notes.map(n=>'<p>'+n+'</p>').join('')+'</div>';

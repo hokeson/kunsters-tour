@@ -52,6 +52,11 @@ function install(deps){
     return round2(c.place+c.par+c.birdie+c.eagle+c.low)===round2(Number(r.total))?c:null;
   }
 
+  function recap(x){
+    if(!x||!A(x.blocks).length)return'';
+    return'<details class="recap"><summary><b>Slovo pořadatelů</b> <span class="muted small">· e-mail '+esc(String(x.date||'').split('-').reverse().map(Number).join('. '))+' · '+esc(x.title||'')+'</span></summary>'+A(x.blocks).map(b=>Array.isArray(b)?'<ul>'+b.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'<p>'+esc(b)+'</p>').join('')+(x.signature?'<p class="muted">'+esc(x.signature)+'</p>':'')+'</details>';
+  }
+
   async function page(yv,nv){
     const year=Number(yv),no=Number(nv);
     if(!Number.isInteger(year)||!Number.isInteger(no)||no<1){app.innerHTML='<p>Turnaj nebyl nalezen. <a href="#/turnaje">Všechny turnaje</a></p>';return;}
@@ -85,7 +90,7 @@ function install(deps){
     const who=(rs,v,k)=>rs.filter(r=>r[k]===v).map(r=>pLink(r.player)).join(', ');
     const maxP=hasPicked?Math.max(...rows.map(r=>r.picked??0)):null;
     const winner=rows.filter(r=>r.place===1);
-    const hc=await headcovers(year,no);
+    const hc=await headcovers(year,no),rc=(await getJSON('data/tournament-recaps.json').catch(()=>({})))?.[year]?.[no];
     const cards=[
       kpi(winner.length?winner.map(r=>pLink(r.player)).join(', '):(at?.winner?pLink(at.winner):'–'),'Vítěz'),
       hc?kpi('🐯 '+holderText(hc.tiger),'Tygřík'):'',
@@ -128,7 +133,7 @@ function install(deps){
     app.innerHTML=crumbs('<a href="#/sezony">Sezóny</a>','<a href="#/sezona/'+year+'">'+year+'</a>',no+'. turnaj')+
       '<h1>'+no+'. '+esc(name)+'</h1>'+navHtml(list,year,no)+
       '<p class="muted">'+[date,rows.length+' hráčů',imp?.tournamentId?'<a href="#/t/'+esc(imp.tournamentId)+'">Výsledky ČGF →</a>':'',...A(st?.resultsPdfs).map(f=>'<a href="'+esc(f)+'" target="_blank" rel="noopener">Výsledková listina PDF ('+(/netto/.test(f)?'netto':'brutto')+')</a>')].filter(Boolean).join(' · ')+'</p>'+
-      '<div class="kpis tournament-kpis">'+cards+'</div>'+
+      recap(rc)+'<div class="kpis tournament-kpis">'+cards+'</div>'+
       '<h2>Výsledky KUNSTERS</h2>'+table(cols,rows,{cls:'tournament-results'})+
       '<div class="muted small tournament-notes">'+notes.map(n=>'<p>'+n+'</p>').join('')+'</div>';
   }

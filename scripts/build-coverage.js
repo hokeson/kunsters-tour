@@ -1,6 +1,8 @@
 // Pokrytí dat z ČGF pro stránku Metodika: kolik turnajů, skórkaret a jamek KUNSTERS
 // je doloženo importem z ČGF, kolik chybí a kolik je celkem (podle data/seasons),
-// a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení).
+// a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení). „Cgf“ = doloženo skórkartou;
+// „Club“ = z toho skórkarty, které na ČGF nejsou veřejné a poslal je klub (import má sourcePdfs).
+// requests: turnaje vyžádané od klubů (data/club-requests.json) se stavem.
 // totals: souhrn pro úvodní stránku – výsledky, pary, birdie, eagle… ze sezón KUNSTERS
 // a rozložení jamek ze skórkaret ČGF (jen hráči sezóny, bez hostů).
 //   node scripts/build-coverage.js _site/data/cgf-coverage.json
@@ -17,7 +19,7 @@ const rows = [];
 const totals = { results: 0, pars: 0, birdies: 0, eagles: 0, albatrosses: 0, holesInOne: 0, holesCgf: 0, bogeys: 0, doubles: 0, worse: 0, pickedUp: 0, eagleNames: [] };
 for (const year of years) {
   const season = await readJson(`data/seasons/${year}.json`);
-  const row = { year, tournaments: 0, tournamentsCgf: 0, scorecards: 0, scorecardsCgf: 0, holesPickedUpCgf: 0 };
+  const row = { year, tournaments: 0, tournamentsCgf: 0, tournamentsClub: 0, scorecards: 0, scorecardsCgf: 0, scorecardsClub: 0, holesPickedUpCgf: 0 };
   for (const t of season.tournaments) {
     const results = season.players.flatMap(p => p.results.filter(r => r.no === t.no && r.played));
     const played = results.length;
@@ -36,6 +38,7 @@ for (const year of years) {
     const cards = imp ? tournamentEntries(season, imp, membership).entries : [];
     if (cards.length) row.tournamentsCgf++;
     row.scorecardsCgf += cards.length;
+    if (cards.length && imp.sourcePdfs) { row.tournamentsClub++; row.scorecardsClub += cards.length; }
     row.holesPickedUpCgf += cards.reduce((a, c) => a + c.pickedUpHoles, 0);
     for (const h of cards.flatMap(c => c.holes)) {
       totals.holesCgf++;
@@ -48,5 +51,10 @@ for (const year of years) {
   if (!row.tournaments) continue; // sezóna, která se ještě nehrála (kalendář)
   rows.push(row);
 }
-await fs.writeFile(out, JSON.stringify({ generatedAt: new Date().toISOString(), years: rows, totals }, null, 1));
+const requests = [];
+for (const r of (await readJson('data/club-requests.json')).requests) {
+  const t = (await readJson(`data/seasons/${r.year}.json`)).tournaments.find(x => x.no === r.no);
+  requests.push({ ...r, name: t?.name ?? '', date: t?.date ?? '' });
+}
+await fs.writeFile(out, JSON.stringify({ generatedAt: new Date().toISOString(), years: rows, totals, requests }, null, 1));
 console.log('cgf-coverage.json:', rows.length, 'sezón');

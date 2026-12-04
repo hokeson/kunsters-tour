@@ -30,17 +30,22 @@ const GAL=[
   [2025,null,"Vyhlášení sezóny 2025, 23. 11. 2025",[["2025-vyhlaseni-a.jpg",1205,1600],["2025-vyhlaseni-b.jpg",1205,1600]]],
   [2026,null,"Vyhlášení sezóny 2026, 17. 11. 2026",[["2026-vyhlaseni-a.jpg",1205,1600],["2026-vyhlaseni-b.jpg",1205,1600]]]
 ];
+const SHIRTS='<details class="recap"><summary><b>Trika KUNSTERS</b> <span class="muted small">· podle čeho poznáš rok na fotce</span></summary><ul>'+
+  '<li><b>2017:</b> na fotkách ještě bez klubových triček.</li>'+
+  '<li><b>Zelená trika s emblémem:</b> od 1. turnaje 2019 (Slapy 26. 4. 2019) do Lorety 18. 9. 2020.</li>'+
+  '<li><b>Světle modrá trika Under Armour s emblémem:</b> objednal je Tomáš Opatrný v červnu 2020, poprvé na finále 2.–3. 10. 2020, nosila se do roku 2024.</li>'+
+  '<li><b>Modrá strakatá trika s červeným límečkem:</b> od 1. turnaje 2025 (Mstětice 25. 4. 2025).</li></ul></details>';
 function install(deps){
 const {app,ALM,esc,TND}=deps;
 async function page(){
   const a=await ALM(),all=[];
-  const years=[...new Set(GAL.map(g=>g[0]))].sort((x,y)=>y-x);
+  const years=[...new Set(GAL.map(g=>g[0]))].sort((x,y)=>x-y);
   const html=years.map(y=>'<h2><a href="#/sezona/'+y+'">Sezóna '+y+'</a></h2>'+GAL.filter(g=>g[0]===y).map(([,no,lab,fs])=>{
     const t=no&&a.tournaments.find(x=>x.year===y&&x.no===no);
     const head=no?'<a href="#/sezona/'+y+'/turnaj/'+no+'">'+no+'. '+esc(TND(y,no,t?t.name:''))+'</a>':esc(lab);
     return '<h3>'+head+'</h3><div class="gal">'+fs.map(([f,w,h])=>{all.push(f);return '<a href="img/galerie/'+f+'" data-i="'+(all.length-1)+'"><img src="img/galerie/m/'+f+'" width="'+w+'" height="'+h+'" loading="lazy" alt="'+(no?'Turnaj ':'')+head.replace(/<[^>]+>/g,'')+'"></a>';}).join('')+'</div>';
   }).join('')).join('');
-  app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení. Klikni na fotku pro zvětšení.</p>'+html+'<dialog class="lb"><img alt=""><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';
+  app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení od nejstarších. Klikni na fotku pro zvětšení.</p>'+SHIRTS+html+'<dialog class="lb"><img alt=""><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';
   const d=app.querySelector('dialog.lb'),im=d.querySelector('img');let cur=0;
   const show=i=>{cur=(i+all.length)%all.length;im.src='img/galerie/'+all[cur];};
   app.querySelectorAll('.gal a').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();show(+el.dataset.i);d.showModal();}));

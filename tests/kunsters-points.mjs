@@ -98,6 +98,11 @@ for (let year = 2017; year <= 2026; year++) {
     if (imp?.players.some(p => p.holes?.length)) {
       fromScorecards++;
       const fromCards = tournamentEntries(season, imp, membership);
+      // Karty, které poslali sami hráči (screenshoty z aplikace TeeTime), má jen část hráčů: ověříme jejich STB, body z karet spočítat nejde.
+      if (imp.sourcePdfs?.some(p => p.includes('teetime'))) {
+        for (const c of fromCards.entries) check(`${year}:${t.no}:${c.name}`, entries.find(e => e.name === c.name)?.stb === c.stb, `ze skórkarty STB ${c.stb}, v datech jinak`);
+        continue;
+      }
       const { results: cards } = scoreTournament(rules, t.coef, fromCards.entries);
       check(`${year}:${t.no}`, fromCards.problems.length === 0, `skórkarty: ${fromCards.problems.join('; ')}`);
       for (const e of entries) {

@@ -32,7 +32,11 @@
       "no": 4,
       "name": "Čertovo Břemeno 22. 6. 2018",
       "coef": 1,
-      "date": "2018-06-22"
+      "date": "2018-06-22",
+      "cgfId": 920180622,
+      "resultsPdfs": [
+        "files/vysledky/2018-06-22-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 5,
@@ -49,7 +53,11 @@
       "name": "Finále II. 21. - 22. 9. 2018 BONUS",
       "coef": 2,
       "date": "2018-09-22",
-      "cgfPageId": "1300099272"
+      "cgfPageId": "1300099272",
+      "cgfId": 920180922,
+      "resultsPdfs": [
+        "files/vysledky/2018-09-22-teetime-skorkarty.pdf"
+      ]
     }
   ],
   "players": [

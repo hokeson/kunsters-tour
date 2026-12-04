@@ -9,6 +9,7 @@
     "test:audit-2025-2026": "node tests/season-audit-2025-2026.mjs",
     "test:points": "node tests/kunsters-points.mjs",
     "test:cgf-stats": "node tests/cgf-stats-per-player.mjs",
+    "test:single-winner": "node tests/single-winner.mjs",
     "import": "node scripts/import-cgf.js"
   },
   "dependencies": {"playwright": "^1.49.0"}

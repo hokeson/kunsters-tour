@@ -31,15 +31,15 @@
     {
       "player": "Opatrný Tomáš",
       "titles": 5,
-      "wins": 9,
+      "wins": 8,
       "podiums": 22,
       "tournaments": 63
     },
     {
       "player": "Hruška Petr",
       "titles": 3,
-      "wins": 6,
-      "podiums": 22,
+      "wins": 5,
+      "podiums": 20,
       "tournaments": 68
     },
     {
@@ -52,8 +52,8 @@
     {
       "player": "Čermák Jan",
       "titles": 1,
-      "wins": 1,
-      "podiums": 11,
+      "wins": 0,
+      "podiums": 9,
       "tournaments": 36
     },
     {
@@ -67,14 +67,14 @@
       "player": "Majer Josef",
       "titles": 0,
       "wins": 7,
-      "podiums": 21,
+      "podiums": 20,
       "tournaments": 68
     },
     {
       "player": "Plaček Michal",
       "titles": 0,
       "wins": 7,
-      "podiums": 18,
+      "podiums": 16,
       "tournaments": 44
     },
     {
@@ -88,7 +88,7 @@
       "player": "Šíp Jan",
       "titles": 0,
       "wins": 4,
-      "podiums": 14,
+      "podiums": 13,
       "tournaments": 59
     },
     {
@@ -149,7 +149,7 @@
       "lastYear": 2026,
       "seasons": 10,
       "tournaments": 63,
-      "wins": 9,
+      "wins": 8,
       "podiums": 22,
       "titles": 5,
       "top3Seasons": 7,
@@ -167,8 +167,8 @@
       "lastYear": 2026,
       "seasons": 10,
       "tournaments": 68,
-      "wins": 6,
-      "podiums": 22,
+      "wins": 5,
+      "podiums": 20,
       "titles": 3,
       "top3Seasons": 4,
       "avgStb": 29.84,
@@ -203,8 +203,8 @@
       "lastYear": 2026,
       "seasons": 7,
       "tournaments": 36,
-      "wins": 1,
-      "podiums": 11,
+      "wins": 0,
+      "podiums": 9,
       "titles": 1,
       "top3Seasons": 1,
       "avgStb": 28.44,
@@ -240,7 +240,7 @@
       "seasons": 10,
       "tournaments": 68,
       "wins": 7,
-      "podiums": 21,
+      "podiums": 20,
       "titles": 0,
       "top3Seasons": 1,
       "avgStb": 29.93,
@@ -258,7 +258,7 @@
       "seasons": 9,
       "tournaments": 44,
       "wins": 7,
-      "podiums": 18,
+      "podiums": 16,
       "titles": 0,
       "top3Seasons": 1,
       "avgStb": 31,
@@ -294,7 +294,7 @@
       "seasons": 10,
       "tournaments": 59,
       "wins": 4,
-      "podiums": 14,
+      "podiums": 13,
       "titles": 0,
       "top3Seasons": 0,
       "avgStb": 28.02,
@@ -348,7 +348,7 @@
       "seasons": 10,
       "tournaments": 57,
       "wins": 2,
-      "podiums": 12,
+      "podiums": 9,
       "titles": 0,
       "top3Seasons": 3,
       "avgStb": 28.74,
@@ -1443,7 +1443,7 @@
       "no": 1,
       "name": "Poděbrady 26.5.2017",
       "participants": 8,
-      "winner": "Hruška Petr, Kerzel Jan",
+      "winner": "Kerzel Jan",
       "bestStb": 28,
       "avgStb": 24.62,
       "bestStrokes": 100
@@ -1483,7 +1483,7 @@
       "no": 5,
       "name": "Slapy, HCP tour, 13.10.17",
       "participants": 12,
-      "winner": "Majer Josef, Čermák Jan",
+      "winner": "Majer Josef",
       "bestStb": 40,
       "avgStb": 31.5,
       "bestStrokes": 96
@@ -1593,7 +1593,7 @@
       "no": 4,
       "name": "Česká Lípa 21. června 2019",
       "participants": 9,
-      "winner": "Majer Josef, Opatrný Tomáš",
+      "winner": "Majer Josef",
       "bestStb": 40,
       "avgStb": 32.56,
       "bestStrokes": 89
@@ -2511,8 +2511,8 @@
       "bestStb": 37,
       "avgStrokes": 102,
       "bestStrokes": 94,
-      "wins": 2,
-      "podiums": 3,
+      "wins": 1,
+      "podiums": 2,
       "pars": 18,
       "birdies": 0
     },
@@ -2538,7 +2538,7 @@
       "avgStrokes": 107,
       "bestStrokes": 103,
       "wins": 0,
-      "podiums": 1,
+      "podiums": 0,
       "pars": 4,
       "birdies": 0
     },
@@ -3097,7 +3097,7 @@
       "avgStrokes": 124,
       "bestStrokes": 116,
       "wins": 1,
-      "podiums": 3,
+      "podiums": 2,
       "pars": 3,
       "birdies": 1
     },
@@ -3226,7 +3226,7 @@
       "bestStb": 40,
       "avgStrokes": 92.8,
       "bestStrokes": 89,
-      "wins": 4,
+      "wins": 3,
       "podiums": 4,
       "pars": 26,
       "birdies": 2
@@ -3357,7 +3357,7 @@
       "avgStrokes": 120,
       "bestStrokes": 120,
       "wins": 1,
-      "podiums": 3,
+      "podiums": 1,
       "pars": 5,
       "birdies": 0
     },
@@ -3448,7 +3448,7 @@
       "avgStrokes": 99.5,
       "bestStrokes": 96,
       "wins": 0,
-      "podiums": 2,
+      "podiums": 0,
       "pars": 5,
       "birdies": 2
     },
@@ -3474,7 +3474,7 @@
       "avgStrokes": 101.17,
       "bestStrokes": 95,
       "wins": 0,
-      "podiums": 3,
+      "podiums": 2,
       "pars": 10,
       "birdies": 0
     },
@@ -3681,8 +3681,8 @@
       "bestStb": 40,
       "avgStrokes": 122,
       "bestStrokes": 107,
-      "wins": 1,
-      "podiums": 3,
+      "wins": 0,
+      "podiums": 2,
       "pars": 1,
       "birdies": 2
     },
@@ -3708,7 +3708,7 @@
       "avgStrokes": 125.67,
       "bestStrokes": 110,
       "wins": 0,
-      "podiums": 3,
+      "podiums": 2,
       "pars": 8,
       "birdies": 0
     },
@@ -3799,7 +3799,7 @@
       "avgStrokes": 116.5,
       "bestStrokes": 105,
       "wins": 0,
-      "podiums": 3,
+      "podiums": 2,
       "pars": 4,
       "birdies": 1
     },
@@ -3908,7 +3908,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2017,
@@ -3922,7 +3922,7 @@
       "pars": 4,
       "birdies": 0,
       "points": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "year": 2017,
@@ -3950,7 +3950,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2017,
@@ -3964,7 +3964,7 @@
       "pars": 2,
       "birdies": 0,
       "points": null,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2017,
@@ -3978,7 +3978,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2017,
@@ -3992,7 +3992,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2017,
@@ -4006,7 +4006,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2017,
@@ -4020,7 +4020,7 @@
       "pars": 3,
       "birdies": 0,
       "points": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2017,
@@ -4034,7 +4034,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 6
+      "rank": 9
     },
     {
       "year": 2017,
@@ -4048,7 +4048,7 @@
       "pars": 4,
       "birdies": 0,
       "points": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2017,
@@ -4076,7 +4076,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 5
+      "rank": 8
     },
     {
       "year": 2017,
@@ -4104,7 +4104,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 7
     },
     {
       "year": 2017,
@@ -4118,7 +4118,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 3
+      "rank": 5
     },
     {
       "year": 2017,
@@ -4132,7 +4132,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 7
+      "rank": 10
     },
     {
       "year": 2017,
@@ -4146,7 +4146,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 6
     },
     {
       "year": 2017,
@@ -4286,7 +4286,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2017,
@@ -4300,7 +4300,7 @@
       "pars": 2,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 6
     },
     {
       "year": 2017,
@@ -4342,7 +4342,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2017,
@@ -4370,7 +4370,7 @@
       "pars": 3,
       "birdies": 0,
       "points": null,
-      "rank": 7
+      "rank": 10
     },
     {
       "year": 2017,
@@ -4384,7 +4384,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 9
+      "rank": 12
     },
     {
       "year": 2017,
@@ -4398,7 +4398,7 @@
       "pars": 3,
       "birdies": 0,
       "points": null,
-      "rank": 6
+      "rank": 9
     },
     {
       "year": 2017,
@@ -4412,7 +4412,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 8
+      "rank": 11
     },
     {
       "year": 2017,
@@ -4426,7 +4426,7 @@
       "pars": 1,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2017,
@@ -4440,7 +4440,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 5
+      "rank": 8
     },
     {
       "year": 2017,
@@ -4468,7 +4468,7 @@
       "pars": 5,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 7
     },
     {
       "year": 2017,
@@ -4482,7 +4482,7 @@
       "pars": 0,
       "birdies": 0,
       "points": null,
-      "rank": 4
+      "rank": 6
     },
     {
       "year": 2017,
@@ -4496,7 +4496,7 @@
       "pars": 3,
       "birdies": 2,
       "points": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2017,
@@ -4510,7 +4510,7 @@
       "pars": 0,
       "birdies": 2,
       "points": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "year": 2017,
@@ -4524,7 +4524,7 @@
       "pars": 3,
       "birdies": 0,
       "points": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2017,
@@ -4608,7 +4608,7 @@
       "pars": 4,
       "birdies": 0,
       "points": 38,
-      "rank": 1
+      "rank": 2
     },
     {
       "year": 2018,
@@ -4622,7 +4622,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 21,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2018,
@@ -4650,7 +4650,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 6,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2018,
@@ -4664,7 +4664,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 20,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2018,
@@ -4678,7 +4678,7 @@
       "pars": 5,
       "birdies": 0,
       "points": 10,
-      "rank": 6
+      "rank": 9
     },
     {
       "year": 2018,
@@ -4692,7 +4692,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2018,
@@ -4706,7 +4706,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 14,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2018,
@@ -4720,7 +4720,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2018,
@@ -4874,7 +4874,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 12,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2018,
@@ -4888,7 +4888,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2018,
@@ -4902,7 +4902,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 21,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2018,
@@ -4916,7 +4916,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2018,
@@ -4930,7 +4930,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2018,
@@ -4944,7 +4944,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 9
+      "rank": 11
     },
     {
       "year": 2018,
@@ -4986,7 +4986,7 @@
       "pars": 5,
       "birdies": 0,
       "points": 30,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2018,
@@ -5000,7 +5000,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 10
     },
     {
       "year": 2018,
@@ -5014,7 +5014,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2018,
@@ -5042,7 +5042,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2018,
@@ -5084,7 +5084,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2018,
@@ -5098,7 +5098,7 @@
       "pars": 4,
       "birdies": 0,
       "points": 8,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2018,
@@ -5112,7 +5112,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 9,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2018,
@@ -5126,7 +5126,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 12,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2018,
@@ -5154,7 +5154,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 12,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2018,
@@ -5168,7 +5168,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 17,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2018,
@@ -5182,7 +5182,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 22,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2018,
@@ -5210,7 +5210,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2018,
@@ -5224,7 +5224,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 10
     },
     {
       "year": 2018,
@@ -5238,7 +5238,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 36,
-      "rank": 1
+      "rank": 2
     },
     {
       "year": 2018,
@@ -5252,7 +5252,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 9,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2018,
@@ -5266,7 +5266,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 9
+      "rank": 11
     },
     {
       "year": 2018,
@@ -5280,7 +5280,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2018,
@@ -5294,7 +5294,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2018,
@@ -5308,7 +5308,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 24,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2018,
@@ -5322,7 +5322,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 21,
-      "rank": 2
+      "rank": 4
     },
     {
       "year": 2018,
@@ -5336,7 +5336,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 5
+      "rank": 8
     },
     {
       "year": 2018,
@@ -5364,7 +5364,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 6
+      "rank": 9
     },
     {
       "year": 2018,
@@ -5378,7 +5378,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 5
+      "rank": 7
     },
     {
       "year": 2018,
@@ -5406,7 +5406,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 4
+      "rank": 6
     },
     {
       "year": 2018,
@@ -5420,7 +5420,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 8
+      "rank": 11
     },
     {
       "year": 2018,
@@ -5434,7 +5434,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 14,
-      "rank": 3
+      "rank": 5
     },
     {
       "year": 2018,
@@ -5448,7 +5448,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 2,
-      "rank": 7
+      "rank": 10
     },
     {
       "year": 2019,
@@ -5462,7 +5462,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 6,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2019,
@@ -5476,7 +5476,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -5518,7 +5518,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 13,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2019,
@@ -5532,7 +5532,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 10
     },
     {
       "year": 2019,
@@ -5574,7 +5574,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 6,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2019,
@@ -5588,7 +5588,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 3,
-      "rank": 9
+      "rank": 11
     },
     {
       "year": 2019,
@@ -5616,7 +5616,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 13,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2019,
@@ -5658,7 +5658,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "year": 2019,
@@ -5672,7 +5672,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 20,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2019,
@@ -5686,7 +5686,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 18,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2019,
@@ -5700,7 +5700,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 8,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -5728,7 +5728,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 18,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2019,
@@ -5756,7 +5756,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 8,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -5798,7 +5798,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 9,
-      "rank": 6
+      "rank": 10
     },
     {
       "year": 2019,
@@ -5812,7 +5812,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 6,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2019,
@@ -5826,7 +5826,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 6
+      "rank": 9
     },
     {
       "year": 2019,
@@ -5840,7 +5840,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 16,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2019,
@@ -5854,7 +5854,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 26,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2019,
@@ -5868,7 +5868,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 6,
-      "rank": 7
+      "rank": 8
     },
     {
       "year": 2019,
@@ -5882,7 +5882,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 15,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2019,
@@ -5896,7 +5896,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 13,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2019,
@@ -5910,7 +5910,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 8,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -5938,7 +5938,7 @@
       "pars": 9,
       "birdies": 1,
       "points": 72,
-      "rank": 1
+      "rank": 2
     },
     {
       "year": 2019,
@@ -5952,7 +5952,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 9
     },
     {
       "year": 2019,
@@ -5966,7 +5966,7 @@
       "pars": 4,
       "birdies": 0,
       "points": 32,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2019,
@@ -5980,7 +5980,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 31,
-      "rank": 2
+      "rank": 3
     },
     {
       "year": 2019,
@@ -5994,7 +5994,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 3,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2019,
@@ -6022,7 +6022,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 3,
-      "rank": 6
+      "rank": 8
     },
     {
       "year": 2019,
@@ -6050,7 +6050,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -6120,7 +6120,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 10
     },
     {
       "year": 2019,
@@ -6134,7 +6134,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 7
+      "rank": 9
     },
     {
       "year": 2019,
@@ -6148,7 +6148,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 18,
-      "rank": 4
+      "rank": 5
     },
     {
       "year": 2019,
@@ -6176,7 +6176,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 8
+      "rank": 10
     },
     {
       "year": 2019,
@@ -6190,7 +6190,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "year": 2019,
@@ -6218,7 +6218,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 10
+      "rank": 12
     },
     {
       "year": 2019,
@@ -6246,7 +6246,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 23,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2019,
@@ -6260,7 +6260,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 10,
-      "rank": 5
+      "rank": 6
     },
     {
       "year": 2019,
@@ -6274,7 +6274,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 9
+      "rank": 11
     },
     {
       "year": 2019,
@@ -6288,7 +6288,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "year": 2019,
@@ -6302,7 +6302,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 8,
-      "rank": 4
+      "rank": 7
     },
     {
       "year": 2019,
@@ -6316,7 +6316,7 @@
       "pars": 3,
       "birdies": 0,
       "points": 19,
-      "rank": 3
+      "rank": 6
     },
     {
       "year": 2019,
@@ -6344,7 +6344,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 3,
-      "rank": 5
+      "rank": 8
     },
     {
       "year": 2019,
@@ -6358,7 +6358,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 3,
-      "rank": 6
+      "rank": 10
     },
     {
       "year": 2019,
@@ -6372,7 +6372,7 @@
       "pars": 2,
       "birdies": 0,
       "points": 6,
-      "rank": 5
+      "rank": 9
     },
     {
       "year": 2019,
@@ -6386,7 +6386,7 @@
       "pars": 0,
       "birdies": 0,
       "points": 0,
-      "rank": 6
+      "rank": 11
     },
     {
       "year": 2019,
@@ -6414,7 +6414,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 23,
-      "rank": 3
+      "rank": 4
     },
     {
       "year": 2019,
@@ -6442,7 +6442,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 18,
-      "rank": 3
+      "rank": 5
     },
     {
       "year": 2019,
@@ -6456,7 +6456,7 @@
       "pars": 1,
       "birdies": 0,
       "points": 3,
-      "rank": 7
+      "rank": 12
     },
     {
       "year": 2020,

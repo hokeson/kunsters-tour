@@ -3,9 +3,13 @@
 // Fotky z turnajů: [rok, číslo turnaje (null = mimo turnaj), popisek (jen mimo turnaj), [[soubor, šířka, výška], …]].
 // Velké fotky v img/galerie/ (max 1600 px), náhledy v img/galerie/m/ (max 480 px). Bez EXIF (GPS).
 const GAL=[
+  [2017,1,null,[["2017-1-a.jpg",1600,1200]]],
+  [2017,3,null,[["2017-3-a.jpg",1200,1600],["2017-3-b.jpg",1600,1200]]],
+  [2017,4,null,[["2017-4-a.jpg",1600,1200]]],
   [2019,1,null,[["2019-1-a.jpg",1600,1200],["2019-1-b.jpg",1200,1600]]],
   [2019,2,null,[["2019-2-a.jpg",1600,1200]]],
-  [2019,4,null,[["2019-4-a.jpg",1600,1200]]],
+  [2019,4,null,[["2019-4-a.jpg",1600,1200],["2019-4-b.jpg",1600,1150]]],
+  [2019,null,"Vyhlášení sezóny 2019, 3. 11. 2019",[["2019-vyhlaseni-a.jpg",1200,1600],["2019-vyhlaseni-b.jpg",1200,1600]]],
   [2020,1,null,[["2020-1-a.jpg",1600,1200]]],
   [2020,2,null,[["2020-2-a.jpg",1600,1200]]],
   [2020,4,null,[["2020-4-a.jpg",1600,1200]]],
@@ -14,14 +18,17 @@ const GAL=[
   [2020,7,null,[["2020-7-a.jpg",1600,900],["2020-7-b.jpg",1600,1200],["2020-7-c.jpg",1200,1600]]],
   [2020,null,"Vyhlášení sezóny 2020, 23. 4. 2021",[["2020-vyhlaseni-a.jpg",900,1600],["2020-vyhlaseni-b.jpg",1600,900],["2020-vyhlaseni-c.jpg",1600,1200]]],
   [2021,2,null,[["2021-2-a.jpg",1600,1200]]],
-  [2021,4,null,[["2021-4-a.jpg",1600,1200]]],
+  [2021,4,null,[["2021-4-a.jpg",1600,1200],["2021-4-b.jpg",1200,1600],["2021-4-c.jpg",1600,1200]]],
   [2021,5,null,[["2021-5-a.jpg",1296,972]]],
   [2021,7,null,[["2021-7-a.jpg",1600,900]]],
   [2021,null,"Vyhlášení sezóny 2021, 7. 11. 2021",[["2021-vyhlaseni-a.jpg",768,1024],["2021-vyhlaseni-b.jpg",1024,768]]],
   [2023,2,null,[["2023-2-a.jpg",1600,1200]]],
   [2023,3,null,[["2023-3-a.jpg",1600,900],["2023-3-b.jpg",1600,900]]],
   [2023,4,null,[["2023-4-a.jpg",1080,813]]],
-  [2023,6,null,[["2023-6-a.jpg",900,1600]]]
+  [2023,6,null,[["2023-6-a.jpg",900,1600]]],
+  [2025,null,"Finále Haugschlag, 27.–28. 9. 2025",[["2025-finale-a.jpg",1600,1205],["2025-finale-b.jpg",900,1600]]],
+  [2025,null,"Vyhlášení sezóny 2025, 23. 11. 2025",[["2025-vyhlaseni-a.jpg",1205,1600],["2025-vyhlaseni-b.jpg",1205,1600]]],
+  [2026,null,"Vyhlášení sezóny 2026, 17. 11. 2026",[["2026-vyhlaseni-a.jpg",1205,1600],["2026-vyhlaseni-b.jpg",1205,1600]]]
 ];
 function install(deps){
 const {app,ALM,esc,TND}=deps;

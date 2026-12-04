@@ -1,6 +1,7 @@
 // Pokrytí dat z ČGF pro stránku Metodika: kolik turnajů, skórkaret a jamek KUNSTERS
 // je doloženo importem z ČGF, kolik chybí a kolik je celkem (podle data/seasons),
-// a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení). „Cgf“ = doloženo skórkartou;
+// a kolik doložených jamek je škrtnutých (včetně jamek po odstoupení). „Cgf“ = doloženo skórkartou
+// (turnaj jen tehdy, když má skórkartu každý hráč sezóny, který ho odehrál; „Partial“ = jen někteří);
 // „Club“ = z toho skórkarty, které na ČGF nejsou veřejné a poslal je klub (import má sourcePdfs).
 // requests: turnaje vyžádané od klubů (data/club-requests.json) se stavem.
 // totals: souhrn pro úvodní stránku – výsledky, pary, birdie, eagle… ze sezón KUNSTERS
@@ -19,7 +20,7 @@ const rows = [];
 const totals = { results: 0, pars: 0, birdies: 0, eagles: 0, albatrosses: 0, holesInOne: 0, holesCgf: 0, bogeys: 0, doubles: 0, worse: 0, pickedUp: 0, eagleNames: [] };
 for (const year of years) {
   const season = await readJson(`data/seasons/${year}.json`);
-  const row = { year, tournaments: 0, tournamentsCgf: 0, tournamentsClub: 0, scorecards: 0, scorecardsCgf: 0, scorecardsClub: 0, holesPickedUpCgf: 0 };
+  const row = { year, tournaments: 0, tournamentsCgf: 0, tournamentsClub: 0, tournamentsPartial: 0, scorecards: 0, scorecardsCgf: 0, scorecardsClub: 0, holesPickedUpCgf: 0 };
   for (const t of season.tournaments) {
     const results = season.players.flatMap(p => p.results.filter(r => r.no === t.no && r.played));
     const played = results.length;
@@ -36,9 +37,11 @@ for (const year of years) {
     const cgfId = t.cgfId ?? t.cgfTournamentId;
     const imp = cgfId ? await readJson(`data/imports/${cgfId}.json`).catch(() => null) : null;
     const cards = imp ? tournamentEntries(season, imp, membership).entries : [];
-    if (cards.length) row.tournamentsCgf++;
+    const complete = cards.length >= played;
+    if (complete) row.tournamentsCgf++;
+    else if (cards.length) row.tournamentsPartial++;
     row.scorecardsCgf += cards.length;
-    if (cards.length && imp.sourcePdfs) { row.tournamentsClub++; row.scorecardsClub += cards.length; }
+    if (cards.length && imp.sourcePdfs) { if (complete) row.tournamentsClub++; row.scorecardsClub += cards.length; }
     row.holesPickedUpCgf += cards.reduce((a, c) => a + c.pickedUpHoles, 0);
     for (const h of cards.flatMap(c => c.holes)) {
       totals.holesCgf++;

@@ -31,6 +31,8 @@ jobs:
         run: npm run test:audit-2025-2026
       - name: Run KUNSTERS points calculation test 2017-2026
         run: npm run test:points
+      - name: Run scorecard stats one-row-per-player test
+        run: npm run test:cgf-stats
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run 2017-2026 season navigation smoke test

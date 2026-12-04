@@ -8,6 +8,7 @@
     "test:data-2025": "node tests/season-2025-data-integrity.mjs",
     "test:audit-2025-2026": "node tests/season-audit-2025-2026.mjs",
     "test:points": "node tests/kunsters-points.mjs",
+    "test:cgf-stats": "node tests/cgf-stats-per-player.mjs",
     "import": "node scripts/import-cgf.js"
   },
   "dependencies": {"playwright": "^1.49.0"}

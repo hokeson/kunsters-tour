@@ -63,6 +63,7 @@ try{
       if(h[0]==='rekordy'&&h[1]){const e=document.getElementById(h[1]);if(e&&e.scrollIntoView)e.scrollIntoView();}
     }catch(e){app.innerHTML='<p>Data se nepodařilo načíst. ('+esc(e.message)+')</p>';console.error(e);}
   }
+  {const m=document.getElementById('mail'),a=['info','kunsters.cz'].join('@');if(m){m.href='mailto:'+a;m.textContent=a;}}
   IDX().then(i=>{const g=document.getElementById('gen');if(g&&i.generatedAt)g.textContent='aktualizováno '+new Date(i.generatedAt).toLocaleString('cs-CZ');}).catch(console.error);
   window.addEventListener('hashchange',route);route();
   (async()=>{try{const me=(document.currentScript||[...document.scripts].find(s=>/app\.js/.test(s.src))||{}).src||'';const cur=(/v=(\d+)/.exec(me)||[])[1];const html=await (await fetch(location.href.split('#')[0],{cache:'reload'})).text();const nw=(/app\.js\?v=(\d+)/.exec(html)||[])[1];if(cur&&nw&&cur!==nw&&sessionStorage.getItem('kv')!==nw){sessionStorage.setItem('kv',nw);location.reload();}}catch(e){console.error(e);}})();

@@ -31,7 +31,11 @@
     {
       "no": 4,
       "name": "Darovanský Dvůr 19. června 2020",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 920200619,
+      "resultsPdfs": [
+        "files/vysledky/2020-06-19-darovansky-dvur-skorkarty.pdf"
+      ]
     },
     {
       "no": 5,
@@ -902,7 +906,7 @@
         {
           "no": 4,
           "played": true,
-          "strokes": 120,
+          "strokes": 121,
           "strokesNote": null,
           "stb": 20,
           "pars": 1,

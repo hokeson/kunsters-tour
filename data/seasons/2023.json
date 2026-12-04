@@ -20,7 +20,10 @@
       "no": 2,
       "name": "KÁCOV 12.5.2023",
       "coef": 1,
-      "date": "2023-05-12"
+      "date": "2023-05-12",
+      "resultsPdfs": [
+        "files/vysledky/2023-05-12-kacov-skorkarty.pdf"
+      ]
     },
     {
       "no": 3,

@@ -1,11 +1,11 @@
 {
   "year": 2019,
-  "source": "KUNSTERS CUP 2019_FINAL FINAL výsledky.xlsx; data/almanac.json; ČGF výsledky a členské scorecardy pro Slapy (1300101732/119163), MAJKL CUP Loreta (1300102507/116991), Českou Lípu (1300104543/111396), Mladou Boleslav (1300106249/106843), Karlovy Vary (1300106951/104969) a Cihelny (1300106959/104948). Béřovice 24. 5. 2019 zůstávají bez dohledaného ČGF záznamu a vycházejí z historických KUNSTERS podkladů. Stableford statistiky z ČGF používají netto STB z členských scorecard; dobové KUNSTERS body a konečné pořadí jsou zachovány.",
+  "source": "KUNSTERS CUP 2019_FINAL FINAL výsledky.xlsx; data/almanac.json; ČGF výsledky a členské scorecardy pro Slapy (1300101732/119163), MAJKL CUP Loreta (1300102507/116991), Českou Lípu (1300104543/111396), Mladou Boleslav (1300106249/106843), Karlovy Vary (1300106951/104969) a Cihelny (1300106959/104948). Béřovice 24. 5. 2019 byly nesoutěžní kola bez turnaje v ČGF; skórkarty z IS ČGF poslala recepce Golf Beřovice (vlastní číslo 920190524). Stableford statistiky z ČGF používají netto STB z členských scorecard; dobové KUNSTERS body a konečné pořadí jsou zachovány.",
   "asOf": "2026-11-29",
   "counted": 4,
   "tournaments": [
     {"no":1,"name":"Slapy 26. dubna 2019","coef":1,"cgfTournamentId":"1300101732","categoryId":"119163"},
-    {"no":2,"name":"Béřovice 24. května 2019","coef":1},
+    {"no":2,"name":"Béřovice 24. května 2019","coef":1,"cgfId":920190524,"resultsPdfs":["files/vysledky/2019-05-24-berovice-skorkarty.pdf"]},
     {"no":3,"name":"MAJKL CUP Loreta 8. června 2019 BONUS","coef":1.5,"cgfTournamentId":"1300102507","categoryId":"116991"},
     {"no":4,"name":"Česká Lípa 21. června 2019","coef":1,"cgfTournamentId":"1300104543","categoryId":"111396"},
     {"no":5,"name":"Mladá Boleslav 20. září 2019","coef":1,"cgfTournamentId":"1300106249","categoryId":"106843"},

@@ -29,6 +29,7 @@ const excelExceptions = new Map(Object.entries({
   '2017:2:Hruška Petr': 'Excel nedal Polákovi body za 5. místo',
   '2018:1:Kracík Marek': 'Excel má 3 pary a 0 birdie, skórkarta ČGF 2 pary a 1 birdie',
   '2018:1:Opatrný Tomáš': 'Excel má 5 parů a 0 birdie, skórkarta ČGF 1 par a 1 birdie',
+  '2018:5:Polák Tomáš': 'hrál podle Excelu (STB 0), ale klub jeho skórkartu nedohledal',
   '2019:4:Bauer Michal': 'hrál podle Excelu (25 STB), ale ve výsledcích ČGF není',
   '2019:4:Plaček Michal': 'ze skórkaret 8. místo za 3 body, protože Bauer chybí v ČGF',
   '2019:5:Kerzel Jan': 'Excel seřadil shodu STB 23 Kliment, Majer, Kerzel – Kerzel má podle ČGF nejvyšší HCP',

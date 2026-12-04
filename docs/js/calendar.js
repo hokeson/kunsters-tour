@@ -40,7 +40,7 @@ async function page(){
   const s=await load(),ts=s.tournaments||[],n=nextOf(s),ps=s.players||[];
   app.innerHTML='<h1>Kalendář '+s.year+'</h1>'+(n?nextBox(s,n):'')+
     '<p class="muted">'+esc(s.source||'')+' Časy startu jsou předběžné a upřesní se před turnajem.</p>'+
-    table([{k:'no',label:'#',n:1},{k:'date',label:'Datum',f:dateText},{k:'start',label:'Start'},{k:'name',label:'Hřiště',f:place},{k:'coef',label:'Koeficient',n:1,f:r=>r.coef!==1?'×'+fmt(r.coef):''},{k:'cgfId',label:'Výsledky',f:r=>(results(s,r)?'<a href="'+results(s,r)+'">KUNSTERS</a> · ':'')+(r.cgfId?'<a href="https://www.cgf.cz/cz/turnaje/turnaje-vyhledavani/turnaj?id='+esc(r.cgfId)+'" target="_blank" rel="noopener">ČGF ↗</a>':'<span class="muted">zatím ne</span>')}],ts,{rowCls:r=>r===n?'next-row':''})+
+    table([{k:'no',label:'#',n:1},{k:'date',label:'Datum',f:dateText},{k:'start',label:'Start'},{k:'name',label:'Hřiště',f:place},{k:'coef',label:'Koeficient',n:1,f:r=>r.coef!==1?'×'+fmt(r.coef):''},{k:'cgfId',label:'Výsledky',f:r=>(results(s,r)?'<a href="'+results(s,r)+'">KUNSTERS</a> · ':'')+(r.cgfId&&!/^9\d{8}$/.test(r.cgfId)?'<a href="https://www.cgf.cz/cz/turnaje/turnaje-vyhledavani/turnaj?id='+esc(r.cgfId)+'" target="_blank" rel="noopener">ČGF ↗</a>':'<span class="muted">zatím ne</span>')}],ts,{rowCls:r=>r===n?'next-row':''})+
     (s.reserveCourses?.length?'<p class="muted small">Hřiště do rezervy: '+s.reserveCourses.map(esc).join(', ')+'.</p>':'')+
     '<h2>Přihlášení do tour '+s.year+'</h2>'+(ps.length?'<p class="muted">'+ps.length+' přihlášených, zaplaceno '+ps.filter(p=>p.paid).length+'.</p>'+table([{k:'name',label:'Hráč',f:p=>esc(p.name)},{k:'paid',label:'Zaplaceno',f:p=>p.paid?'✓':'–'}],ps):'<p class="muted">Zatím nikdo přihlášený.</p>');
   if(n)tick(n);

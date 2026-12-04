@@ -21,7 +21,7 @@
     {"name": "Darovanský Dvůr", "lat": 49.788, "lon": 13.594, "tournaments": ["2020/4"]},
     {"name": "Karlštejn", "lat": 49.946, "lon": 14.169, "tournaments": ["2021/2"]},
     {"name": "Albatross", "lat": 49.986, "lon": 14.218, "tournaments": ["2022/2"]},
-    {"name": "Písek", "lat": 49.271, "lon": 14.074, "tournaments": ["2023/1"]},
+    {"name": "Písek Kestřany", "lat": 49.271, "lon": 14.074, "tournaments": ["2023/1"]},
     {"name": "Dýšina", "lat": 49.778, "lon": 13.494, "tournaments": ["2023/3"]},
     {"name": "Terasy Ústí nad Labem", "lat": 50.661, "lon": 14.006, "tournaments": ["2024/3"]},
     {"name": "Ypsilon Liberec", "lat": 50.772, "lon": 15.067, "tournaments": ["2024/4"]},

@@ -9,7 +9,10 @@
       "date": "2025-04-25",
       "name": "Mstětice",
       "coef": 1,
-      "sourceNote": "Historická data z data/almanac.json; veřejný ČGF import není k dispozici. Podklad čeká na budoucí ověření Michalem."
+      "sourceNote": "Historická data z data/almanac.json; veřejný ČGF import není k dispozici. Výsledková listina od pořadatele (AGEL Golf Mstětice) potvrzuje STB všech hráčů.",
+      "resultsPdfs": [
+        "files/vysledky/2025-04-25-mstetice-netto.pdf"
+      ]
     },
     {
       "no": 2,
@@ -202,7 +205,7 @@
         {
           "no": 1,
           "played": true,
-          "strokes": 28,
+          "strokes": 99,
           "strokesNote": null,
           "stb": 36,
           "pars": 2,

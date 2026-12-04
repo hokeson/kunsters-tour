@@ -65,9 +65,10 @@ async function cgfStats(){
       d.players.forEach(p=>{
         const holes=Array.isArray(p?.holes)?p.holes:[];
         if(!inSeason(t.tournamentId,p)||!holes.some(h=>h&&h.strokes!=null))return;
-        const k=regKey(p.memberNumber);
-        const s=m[k]||(m[k]={rounds:0,eagles:0,birdies:0,pars:0,bogeys:0,doubles:0,worse:0,picked:0,holes:0,hio:0,albatros:0,eagleList:[],albatrosList:[],hioList:[]});
-        m['n:'+slug(p.name)]=s;s.rounds++;s.name=s.name||M.name(p);
+        // Jeden záznam na hráče: registrační číslo ČGF se mění při přestupu do jiného klubu.
+        const g='g:'+M.canonicalGolferId(p);
+        const s=m[g]||(m[g]={rounds:0,eagles:0,birdies:0,pars:0,bogeys:0,doubles:0,worse:0,picked:0,holes:0,hio:0,albatros:0,eagleList:[],albatrosList:[],hioList:[]});
+        m[regKey(p.memberNumber)]=s;m['n:'+slug(p.name)]=s;s.rounds++;s.name=s.name||M.name(p);
         holes.forEach(h=>{if(!h)return;s.holes++;if(h.pickedUp||h.type==='PICKED UP'){s.picked++;return;}const r=h.relativeToPar;if(r==null)return;if(h.type==='HOLE IN ONE'){s.hio++;s.hioList.push({d,p,h});}else if(h.type==='ALBATROS'){s.albatros++;s.albatrosList.push({d,p,h});}else if(h.type==='EAGLE'){s.eagles++;s.eagleList.push({d,p,h});}else if(r===-1)s.birdies++;else if(r===0)s.pars++;else if(r===1)s.bogeys++;else if(r===2)s.doubles++;else s.worse++;});
       });
     }catch(e){console.error('KunstersMembers: statistiky turnaje se nepodařilo načíst',t?.tournamentId,e);}

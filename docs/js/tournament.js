@@ -6,7 +6,6 @@
 const A=v=>Array.isArray(v)?v:[];
 const num=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
 const nameKey=v=>String(v||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[.,]/g,' ').replace(/\s+/g,' ').trim().toUpperCase();
-const sum=a=>a.reduce((s,v)=>s+v,0);
 const round2=v=>Math.round(v*100)/100;
 
 function install(deps){
@@ -91,15 +90,16 @@ function install(deps){
     const maxP=hasPicked?Math.max(...rows.map(r=>r.picked??0)):null;
     const winner=rows.filter(r=>r.place===1);
     const hc=await headcovers(year,no),rc=(await getJSON('data/tournament-recaps.json').catch(()=>({})))?.[year]?.[no];
+    const winnerText=winner.length?winner.map(r=>pLink(r.player)).join(', '):(at?.winner?pLink(at.winner):'–');
+    const tigerIsWinner=hc&&holderText(hc.tiger)===winner.map(r=>pLink(r.player)).join(' / ');
     const cards=[
-      kpi(winner.length?winner.map(r=>pLink(r.player)).join(', '):(at?.winner?pLink(at.winner):'–'),'Vítěz'),
-      hc?kpi('🐯 '+holderText(hc.tiger),'Tygřík'):'',
-      hc?kpi('🐷 '+holderText(hc.pig),'Prasátko'):'',
+      kpi((tigerIsWinner?'🐯 ':'')+winnerText,'Vítěz'),
+      hc&&!tigerIsWinner?kpi('🐯 '+holderText(hc.tiger),'Tygřík'):'',
       kpi(stbs.length?fmt(Math.max(...stbs)):'–','Nejlepší STB'),
-      kpi(stbs.length?fmt(round2(sum(stbs)/stbs.length)):'–','Průměr STB'),
       kpi(minS!=null?fmt(minS):'–','Nejméně ran'+(minS!=null?': '+who(strokes,minS,'strokes'):'')),
       kpi(maxS!=null?fmt(maxS):'–','Nejvíc ran'+(maxS!=null?': '+who(strokes,maxS,'strokes'):'')),
-      hasPicked?kpi(fmt(maxP),'Nejvíc škrtlých jamek'+(maxP>0?': '+who(rows.filter(r=>r.picked!=null),maxP,'picked'):'')):''
+      hasPicked?kpi(fmt(maxP),'Nejvíc škrtlých jamek'+(maxP>0?': '+who(rows.filter(r=>r.picked!=null),maxP,'picked'):'')):'',
+      hc?kpi(holderText(hc.pig),'🐷').replace('class="kpi"','class="kpi kpi-pig"'):''
     ].join('');
     const hcpCell=(v,season)=>v==null?'–':fmt(v)+(season?' <span class="muted small" title="sezónní HCP z výsledkové tabulky">*</span>':'');
     const ptsCell=k=>r=>r[k]==null?'–':fmt(r[k]);

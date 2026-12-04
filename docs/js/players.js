@@ -23,7 +23,8 @@ async function players(){
   fitTable();if(!fitOn){fitOn=1;addEventListener('resize',fitTable);}
 }
 
-// Vývoj po sezónách: tři panely nad sebou se společnou osou let (HCP, konečné pořadí, turnaje a pódia).
+// Vývoj po sezónách: jeden graf se společnou osou let. Každá veličina má vlastní měřítko,
+// proto bez svislé osy a s hodnotou přímo u bodu/sloupce. Pořadí: 1. místo nahoře.
 // Sezóna, kdy hráč nebyl členem tour (host), nemá data, takže v grafu zůstane mezera.
 const EVO=[{k:'hcp',label:'HCP',c:'#257de0'},{k:'finalRank',label:'Konečné pořadí',c:'#f47230'},{k:'tournaments',label:'Turnaje',c:'#00b894'},{k:'podiums',label:'Pódia',c:'#f2a600'}];
 function evoChart(yrs,from,to,W){
@@ -31,34 +32,27 @@ function evoChart(yrs,from,to,W){
   const by=Object.fromEntries(yrs.map(y=>[y.year,y])),years=[];for(let y=+from;y<=+to;y++)years.push(y);
   const val=(y,k)=>num(by[y]?.[k]);
   W=Math.max(300,Math.round(W||600));
-  const L=34,R=10,bw=(W-L-R)/years.length,X=i=>L+bw*(i+.5),PH=[90,90,100],GAP=34,T=22;
-  let top=T,svg='';
+  const L=8,R=8,H=300,TOP=18,base=TOP+H,bw=(W-L-R)/years.length,X=i=>L+bw*(i+.5);
   const txt=(x,y,t,a,cls)=>'<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'"'+(a?' text-anchor="'+a+'"':'')+' class="'+(cls||'ax')+'">'+t+'</text>';
-  const grid=(ticks,Y)=>ticks.map(t=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(t).toFixed(1)+'" y2="'+Y(t).toFixed(1)+'" class="gl"/>'+txt(L-6,Y(t)+4,fmt(t),'end')).join('');
-  function linePanel(e,h,invert){
-    const vs=years.map(y=>val(y,e.k)),ok=vs.filter(v=>v!==null);
-    let lo=ok.length?Math.min(...ok):0,hi=ok.length?Math.max(...ok):1;
-    if(invert){lo=1;hi=Math.max(hi,2);}else{const pad=Math.max(1,(hi-lo)*.15);lo=Math.max(0,Math.floor(lo-pad));hi=Math.ceil(hi+pad);}
-    const Y=v=>invert?top+8+(v-lo)/(hi-lo)*(h-16):top+h-8-(v-lo)/(hi-lo)*(h-16);
-    const ticks=invert?[1,hi]:[lo,Math.round((lo+hi)/2),hi];
-    let out=txt(L-28,top-8,e.label+(invert?' (1. místo nahoře)':''),'start','pt')+grid(ticks,Y),d='';
+  // Pásma (podíl výšky odshora): pořadí nahoře, HCP uprostřed, sloupce dole.
+  const band=(e,y0,y1,invert)=>{const ok=years.map(y=>val(y,e.k)).filter(v=>v!==null);let lo=ok.length?Math.min(...ok):0,hi=ok.length?Math.max(...ok):1;if(invert)lo=1;if(hi===lo)hi=lo+1;
+    return v=>TOP+H*(invert?y0+(v-lo)/(hi-lo)*(y1-y0):y1-(v-lo)/(hi-lo)*(y1-y0));};
+  let svg='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+base+'" y2="'+base+'" class="gl"/>';
+  // Sloupce: turnaje a pódia, max. 34 % výšky.
+  const bars=EVO.slice(2),max=Math.max(1,...years.flatMap(y=>bars.map(e=>val(y,e.k)||0))),bh=v=>v/max*H*.34,w=Math.min(16,(bw-6)/2-2);
+  years.forEach((y,i)=>bars.forEach((e,j)=>{const v=val(y,e.k);if(v===null)return;const x=X(i)+(j-1)*(w+2)+1,yt=base-bh(v),r=Math.min(4,base-yt,w/2);
+    if(v>0)svg+='<path d="M'+x.toFixed(1)+' '+base+'V'+(yt+r).toFixed(1)+'Q'+x.toFixed(1)+' '+yt.toFixed(1)+' '+(x+r).toFixed(1)+' '+yt.toFixed(1)+'H'+(x+w-r).toFixed(1)+'Q'+(x+w).toFixed(1)+' '+yt.toFixed(1)+' '+(x+w).toFixed(1)+' '+(yt+r).toFixed(1)+'V'+base+'Z" fill="'+e.c+'"><title>'+y+' · '+e.label+': '+fmt(v)+'</title></path>';
+    svg+=txt(x+w/2,yt-4,fmt(v),'middle','vl');}));
+  // Čáry: HCP a konečné pořadí, hodnota nad každým bodem.
+  [[EVO[0],band(EVO[0],.36,.56),''],[EVO[1],band(EVO[1],.04,.26,true),'.']].forEach(([e,Y,suf])=>{
+    const vs=years.map(y=>val(y,e.k));let d='';
     vs.forEach((v,i)=>{if(v===null)return;d+=(i&&vs[i-1]!==null?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);});
-    out+='<path d="'+d+'" fill="none" stroke="'+e.c+'" stroke-width="2" stroke-linejoin="round"/>';
-    vs.forEach((v,i)=>{if(v===null)return;out+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="4" fill="'+e.c+'" stroke="#fff" stroke-width="2"><title>'+years[i]+' · '+e.label+': '+fmt(v)+(invert?'.':'')+'</title></circle>';});
-    top+=h+GAP;return out;
-  }
-  function barPanel(es,h){
-    const max=Math.max(1,...years.flatMap(y=>es.map(e=>val(y,e.k)||0))),hi=Math.ceil(max/2)*2;
-    const Y=v=>top+h-v/hi*h,base=top+h,w=Math.min(14,(bw-6)/es.length-2);
-    let out=txt(L-28,top-8,'Turnaje a pódia','start','pt')+grid([0,hi/2,hi],Y);
-    years.forEach((y,i)=>es.forEach((e,j)=>{const v=val(y,e.k);if(!v)return;const x=X(i)+(j-es.length/2)*(w+2)+1,yt=Y(v),r=Math.min(4,base-yt,w/2);
-      out+='<path d="M'+x.toFixed(1)+' '+base+'V'+(yt+r).toFixed(1)+'Q'+x.toFixed(1)+' '+yt.toFixed(1)+' '+(x+r).toFixed(1)+' '+yt.toFixed(1)+'H'+(x+w-r).toFixed(1)+'Q'+(x+w).toFixed(1)+' '+yt.toFixed(1)+' '+(x+w).toFixed(1)+' '+(yt+r).toFixed(1)+'V'+base+'Z" fill="'+e.c+'"><title>'+y+' · '+e.label+': '+fmt(v)+'</title></path>';}));
-    top+=h;return out;
-  }
-  svg+=linePanel(EVO[0],PH[0])+linePanel(EVO[1],PH[1],true)+barPanel(EVO.slice(2),PH[2]);
+    svg+='<path d="'+d+'" fill="none" stroke="'+e.c+'" stroke-width="2" stroke-linejoin="round"/>';
+    vs.forEach((v,i)=>{if(v===null)return;svg+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="4" fill="'+e.c+'" stroke="#fff" stroke-width="2"><title>'+years[i]+' · '+e.label+': '+fmt(v)+suf+'</title></circle>'+txt(X(i),Y(v)-9,fmt(v)+suf,'middle','vl');});
+  });
   const step=bw<34?2:1;
-  svg+=years.map((y,i)=>(i%step&&i!==years.length-1)?'':txt(X(i),top+16,step>1?"'"+String(y).slice(2):y,'middle')).join('');
-  return '<div class="evo"><svg viewBox="0 0 '+W+' '+(top+22)+'" width="'+W+'" height="'+(top+22)+'" role="img" aria-label="Vývoj hráče po sezónách: HCP, konečné pořadí, počet turnajů a pódií">'+svg+'</svg><ul class="evo-legend">'+EVO.map(e=>'<li><span style="background:'+e.c+'"></span>'+e.label+'</li>').join('')+'</ul></div>';
+  svg+=years.map((y,i)=>(i%step&&i!==years.length-1)?'':txt(X(i),base+16,step>1?"'"+String(y).slice(2):y,'middle')).join('');
+  return '<div class="evo"><svg viewBox="0 0 '+W+' '+(base+22)+'" width="'+W+'" height="'+(base+22)+'" role="img" aria-label="Vývoj hráče po sezónách: HCP, konečné pořadí, počet turnajů a pódií">'+svg+'</svg><ul class="evo-legend">'+EVO.map(e=>'<li><span style="background:'+e.c+'"></span>'+e.label+'</li>').join('')+'</ul></div>';
 }
 async function playerProfile(s){
   s=String(s||'');

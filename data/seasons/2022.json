@@ -41,7 +41,11 @@
       "name": "CASA SERENA 24.6.2022",
       "coef": 1,
       "date": "2022-06-24",
-      "cgfPageId": "1300123593"
+      "cgfPageId": "1300123593",
+      "cgfId": 1300123593,
+      "resultsPdfs": [
+        "files/vysledky/2022-06-24-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 6,
@@ -761,8 +765,8 @@
         {
           "no": 5,
           "played": true,
-          "strokes": 107,
-          "strokesNote": null,
+          "strokes": null,
+          "strokesNote": "x",
           "stb": 27,
           "pars": 2,
           "birdies": 0,

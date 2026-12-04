@@ -1,0 +1,232 @@
+{
+ "generatedAt": "2026-12-04T00:00:00.000Z",
+ "tournamentId": 1300131797,
+ "categoryId": null,
+ "tournament": {
+  "name": "ČESKÁ LÍPA 15.9.2023",
+  "venue": "Česká Lípa",
+  "date": "15. 09. 2023",
+  "category": null,
+  "format": "Stableford",
+  "withHcp": "Ano",
+  "hcpAdjusted": "Ano"
+ },
+ "source": null,
+ "sourcePdfs": [
+  "files/vysledky/2023-09-15-teetime-skorkarty.pdf"
+ ],
+ "note": "Turnaj ČGF bez veřejných výsledků. Skórkarty ze screenshotů aplikace TeeTime, které poslali sami hráči; jamky přepsány, STB, rány a pary ověřeny proti datům sezóny. Pořadí (rank) = pořadí KUNSTERS.",
+ "warnings": [],
+ "players": [
+  {
+   "tournamentId": 1300131797,
+   "categoryId": null,
+   "golferId": 174213,
+   "name": "KERZEL Jan",
+   "rank": 1,
+   "rankLabel": "1",
+   "memberNumber": "18002978",
+   "clubCode": "LGCPY",
+   "hcpBefore": null,
+   "hcpAfter": null,
+   "officialScore": 9,
+   "grossStrokes": 107,
+   "stbTotal": 36,
+   "playingHcp": 33,
+   "tournamentHcp": 33,
+   "round": {
+    "round": 1,
+    "date": "15. 09. 2023",
+    "course": "Česká Lípa",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 72,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 8,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    }
+   ]
+  }
+ ]
+}

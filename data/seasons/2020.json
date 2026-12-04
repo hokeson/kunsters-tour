@@ -7,7 +7,11 @@
     {
       "no": 1,
       "name": "Slapy 24. dubna 2020",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 920200424,
+      "resultsPdfs": [
+        "files/vysledky/2020-04-24-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 2,
@@ -40,7 +44,11 @@
     {
       "no": 5,
       "name": "Loreta 18. září 2020",
-      "coef": 1
+      "coef": 1,
+      "cgfId": 920200918,
+      "resultsPdfs": [
+        "files/vysledky/2020-09-18-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 6,

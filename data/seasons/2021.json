@@ -8,20 +8,33 @@
       "no": 1,
       "name": "Slapy 23.4.2021",
       "coef": 1,
-      "date": "2021-04-23"
+      "date": "2021-04-23",
+      "cgfId": 920210423,
+      "resultsPdfs": [
+        "files/vysledky/2021-04-23-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 2,
       "name": "Karlštejn 21.5.2021 /přesun ze 14.5.",
       "coef": 1,
-      "date": "2021-05-21"
+      "date": "2021-05-21",
+      "cgfId": 920210521,
+      "resultsPdfs": [
+        "files/vysledky/2021-05-21-karlstejn-vysledky.pdf",
+        "files/vysledky/2021-05-21-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 3,
       "name": "MAJKL CUP 11. 6. 2021, BONUS 1,5",
       "coef": 1.5,
       "date": "2021-06-11",
-      "cgfPageId": "1300116446"
+      "cgfPageId": "1300116446",
+      "cgfId": 920210611,
+      "resultsPdfs": [
+        "files/vysledky/2021-06-11-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 4,
@@ -40,7 +53,11 @@
       "no": 5,
       "name": "Beroun 17.9.2021",
       "coef": 1,
-      "date": "2021-09-17"
+      "date": "2021-09-17",
+      "cgfId": 920210917,
+      "resultsPdfs": [
+        "files/vysledky/2021-09-17-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 6,

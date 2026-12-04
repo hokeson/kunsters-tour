@@ -33,7 +33,11 @@
       "name": "Ypsilonka 7.6.2024",
       "coef": 1,
       "date": "2024-06-07",
-      "cgfPageId": "1300136269"
+      "cgfPageId": "1300136269",
+      "cgfId": 1300136269,
+      "resultsPdfs": [
+        "files/vysledky/2024-06-07-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 5,

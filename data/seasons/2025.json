@@ -10,8 +10,10 @@
       "name": "Mstětice",
       "coef": 1,
       "sourceNote": "Historická data z data/almanac.json; veřejný ČGF import není k dispozici. Výsledková listina od pořadatele (AGEL Golf Mstětice) potvrzuje STB všech hráčů.",
+      "cgfId": 920250425,
       "resultsPdfs": [
-        "files/vysledky/2025-04-25-mstetice-netto.pdf"
+        "files/vysledky/2025-04-25-mstetice-netto.pdf",
+        "files/vysledky/2025-04-25-mstetice-skorkarty.pdf"
       ]
     },
     {

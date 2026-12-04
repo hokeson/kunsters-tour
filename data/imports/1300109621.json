@@ -13,9 +13,10 @@
  },
  "source": "https://www.cgf.cz/cz/turnaje/turnaje-vyhledavani/turnaj/vysledkova-listina-kategorie?id=1300109621&categoryId=98070",
  "sourcePdfs": [
-  "files/vysledky/2020-05-22-bohdanec-brutto.pdf"
+  "files/vysledky/2020-05-22-bohdanec-brutto.pdf",
+  "files/vysledky/2020-05-22-bohdanec-skorkarty.pdf"
  ],
- "note": "Výsledková listina z PDF od pořadatele (GC Pardubice), na webu ČGF skrytá. officialScore = brutto STB, stbTotal = netto STB, grossStrokes = rány (null = škrtnutá jamka). Skórkarty po jamkách nejsou k dispozici.",
+ "note": "Výsledková listina a skórkarty z PDF od pořadatele (GC Pardubice), na webu ČGF skryté. officialScore = brutto STB, stbTotal = netto STB, grossStrokes = rány (null = škrtnutá jamka). Jamky přepsány ze snímků skórkaret ČGF, součty STB a ran ověřeny.",
  "players": [
   {
    "tournamentId": 1300109621,
@@ -31,7 +32,201 @@
    "officialScore": 15,
    "grossStrokes": 94,
    "stbTotal": 35,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 2,
+     "hcpStrokes": 1,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": -1,
+     "type": "BIRDIE"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    }
+   ],
+   "playingHcp": 21,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -47,7 +242,201 @@
    "officialScore": 13,
    "grossStrokes": 99,
    "stbTotal": 32,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": -1,
+     "type": "BIRDIE"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": -1,
+     "type": "BIRDIE"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ],
+   "playingHcp": 23,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -63,7 +452,201 @@
    "officialScore": 12,
    "grossStrokes": 100,
    "stbTotal": 29,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    }
+   ],
+   "playingHcp": 19,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -79,7 +662,201 @@
    "officialScore": 7,
    "grossStrokes": null,
    "stbTotal": 30,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": null,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ],
+   "playingHcp": 31,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -95,7 +872,201 @@
    "officialScore": 7,
    "grossStrokes": null,
    "stbTotal": 35,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 12,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 7,
+     "type": "OTHER"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 5,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    }
+   ],
+   "playingHcp": 42,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -111,7 +1082,201 @@
    "officialScore": 5,
    "grossStrokes": 115,
    "stbTotal": 25,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    }
+   ],
+   "playingHcp": 28,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -127,7 +1292,201 @@
    "officialScore": 5,
    "grossStrokes": null,
    "stbTotal": 33,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ],
+   "playingHcp": 40,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -143,7 +1502,201 @@
    "officialScore": 3,
    "grossStrokes": null,
    "stbTotal": 27,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 11,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    }
+   ],
+   "playingHcp": 50,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -159,7 +1712,201 @@
    "officialScore": 3,
    "grossStrokes": 138,
    "stbTotal": 21,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 3,
+     "stb": 5,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 11,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 11,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ],
+   "playingHcp": 44,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -175,7 +1922,201 @@
    "officialScore": 2,
    "grossStrokes": 127,
    "stbTotal": 30,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 11,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ],
+   "playingHcp": 45,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   },
   {
    "tournamentId": 1300109621,
@@ -191,12 +2132,202 @@
    "officialScore": 0,
    "grossStrokes": null,
    "stbTotal": 18,
-   "holes": []
+   "holes": [
+    {
+     "hole": 1,
+     "par": 5,
+     "strokes": null,
+     "hcpStrokes": 4,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 4,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 8,
+     "hcpStrokes": 4,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 7,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 9,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 14,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 4,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 17,
+     "par": 4,
+     "strokes": 11,
+     "hcpStrokes": 4,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 7,
+     "type": "OTHER"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 4,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    }
+   ],
+   "playingHcp": 60,
+   "tournamentHcp": 0,
+   "round": {
+    "round": 1,
+    "date": "22. 05. 2020",
+    "course": "Lázně Bohdaneč 2012",
+    "gameType": "Stableford - Brutto",
+    "tee": "YELLOW",
+    "par": 72,
+    "cr": 70.8,
+    "sr": 129,
+    "pcc": 0
+   }
   }
  ],
- "warnings": [
-  {
-   "problem": "skórkarty po jamkách nejsou k dispozici (jen výsledková listina PDF)"
-  }
- ]
+ "warnings": []
 }

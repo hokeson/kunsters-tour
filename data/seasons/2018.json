@@ -38,7 +38,10 @@
       "no": 5,
       "name": "Kácov 21.9.2018 BONUS",
       "coef": 1.75,
-      "date": "2018-09-21"
+      "date": "2018-09-21",
+      "resultsPdfs": [
+        "files/vysledky/2018-09-21-kacov-skorkarty.pdf"
+      ]
     },
     {
       "no": 6,

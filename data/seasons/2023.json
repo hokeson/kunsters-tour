@@ -9,7 +9,12 @@
       "name": "PÍSEK 21.4.2023",
       "coef": 1,
       "date": "2023-04-21",
-      "cgfPageId": "1300128152"
+      "cgfPageId": "1300128152",
+      "cgfId": 1300128152,
+      "resultsPdfs": [
+        "files/vysledky/2023-04-21-kestrany-netto.pdf",
+        "files/vysledky/2023-04-21-kestrany-skorkarty.pdf"
+      ]
     },
     {
       "no": 2,

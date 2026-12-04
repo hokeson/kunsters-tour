@@ -51,20 +51,23 @@ async function methodology(){
    await coverage();
 }
 
-// Pokrytí daty z ČGF: data/cgf-coverage.json vzniká při publikaci webu (scripts/build-coverage.js).
+// Pokrytí daty z ČGF a od klubů: data/cgf-coverage.json vzniká při publikaci webu (scripts/build-coverage.js).
 async function coverage(){
   const c=await getJSON('data/cgf-coverage.json').catch(()=>null);
   if(!c?.years?.length)return '';
-  const sum=(xs,k)=>xs.reduce((a,x)=>a+x[k],0);
+  const sum=(xs,k)=>xs.reduce((a,x)=>a+(x[k]||0),0);
   const kinds=[['Turnaje','tournaments',1],['Skórkarty','scorecards',1],['Jamky','scorecards',18]];
-  const total=kinds.map(([label,k,m])=>{const all=sum(c.years,k)*m,cgf=sum(c.years,k+'Cgf')*m;return {label,cgf,miss:all-cgf,all,pct:Math.round(100*cgf/all)+' %'};});
-  const picked=sum(c.years,'holesPickedUpCgf'),cgfHoles=sum(c.years,'scorecardsCgf')*18;
-  total.push({label:'– zahrané',cgf:cgfHoles-picked,miss:null,all:null,pct:null},{label:'– škrtnuté',cgf:picked,miss:null,all:null,pct:null});
-  const of=(x,k,m)=>(x[k+'Cgf']*m)+' z '+(x[k]*m);
-  return '<h2>Pokrytí daty z ČGF</h2><p class="muted">Kolik KUNSTERS turnajů, skórkaret členů a jejich jamek je doloženo importem z ČGF. Celkem = odehrané výsledky v datech sezón; chybějící vycházejí jen z historických Excel tabulek. Turnaj je z ČGF, když má aspoň jednu skórkartu člena. Jamky z ČGF se dělí na zahrané a škrtnuté (škrtnutá je i jamka po odstoupení); u výsledků jen z Excelu rozdělení neznáme.</p>'+
-   table([{k:'label',label:''},{k:'cgf',label:'Z ČGF',n:1},{k:'miss',label:'Chybí',n:1},{k:'all',label:'Celkem',n:1},{k:'pct',label:'Pokryto'}],total)+
-   '<h3>Podle sezón (z ČGF z celkem)</h3>'+
-   table([{k:'year',label:'Rok',n:1},{k:'t',label:'Turnaje'},{k:'s',label:'Skórkarty'},{k:'h',label:'Jamky'},{k:'p',label:'Škrtnuté',n:1}],c.years.map(x=>({year:x.year,t:of(x,'tournaments',1),s:of(x,'scorecards',1),h:of(x,'scorecards',18),p:x.holesPickedUpCgf})));
+  const total=kinds.map(([label,k,m])=>{const all=sum(c.years,k)*m,doc=sum(c.years,k+'Cgf')*m,club=sum(c.years,k+'Club')*m;return {label,cgf:doc-club,club,doc,miss:all-doc,all,pct:Math.round(100*doc/all)+' %'};});
+  const picked=sum(c.years,'holesPickedUpCgf'),docHoles=sum(c.years,'scorecardsCgf')*18;
+  total.push({label:'– zahrané',cgf:null,club:null,doc:docHoles-picked,miss:null,all:null,pct:null},{label:'– škrtnuté',cgf:null,club:null,doc:picked,miss:null,all:null,pct:null});
+  const of=(x,k,m)=>(x[k+'Cgf']*m)+' z '+(x[k]*m)+(x[k+'Club']?' <span class="muted small">('+(x[k+'Club']*m)+' od klubu)</span>':'');
+  const R=c.requests||[],ST={doplneno:'doplněno',ceka:'čeká na odpověď',nema:'klub data nemá'},cnt=k=>R.filter(r=>r.status===k).length;
+  return '<h2>Pokrytí daty z ČGF a od klubů</h2><p class="muted">Kolik KUNSTERS turnajů, skórkaret členů a jejich jamek je doloženo skórkartou. „Z ČGF“ = veřejně na webu ČGF, „Od klubů“ = výsledky a skórkarty, které na ČGF veřejné nejsou a na naši žádost je poslal pořadatelský klub (PDF jsou u turnaje). Celkem = odehrané výsledky v datech sezón; chybějící vycházejí jen z historických Excel tabulek. Turnaj je doložený, když má aspoň jednu skórkartu člena. Jamky se dělí na zahrané a škrtnuté (škrtnutá je i jamka po odstoupení); u výsledků jen z Excelu rozdělení neznáme.</p>'+
+   table([{k:'label',label:''},{k:'cgf',label:'Z ČGF',n:1},{k:'club',label:'Od klubů',n:1},{k:'doc',label:'Doloženo',n:1},{k:'miss',label:'Chybí',n:1},{k:'all',label:'Celkem',n:1},{k:'pct',label:'Pokryto'}],total)+
+   '<h3>Podle sezón (doloženo z celkem)</h3>'+
+   table([{k:'year',label:'Rok',n:1},{k:'t',label:'Turnaje',f:r=>r.t},{k:'s',label:'Skórkarty',f:r=>r.s},{k:'h',label:'Jamky',f:r=>r.h},{k:'p',label:'Škrtnuté',n:1}],c.years.map(x=>({year:x.year,t:of(x,'tournaments',1),s:of(x,'scorecards',1),h:of(x,'scorecards',18),p:x.holesPickedUpCgf})))+
+   (R.length?'<h3>Vyžádáno od klubů</h3><p class="muted">Turnaje bez veřejných výsledků na ČGF, o které jsme v prosinci 2026 požádali pořadatelský klub nebo hřiště: '+R.length+' turnajů, doplněno '+cnt('doplneno')+', čeká '+cnt('ceka')+', bez dat '+cnt('nema')+'.</p>'+
+   table([{k:'year',label:'Rok',n:1},{k:'no',label:'#',n:1},{k:'name',label:'Turnaj',f:r=>'<a href="#/sezona/'+r.year+'/turnaj/'+r.no+'">'+esc(window.KunstersCore.TND(r.year,r.no,r.name))+'</a>'},{k:'club',label:'Klub'},{k:'status',label:'Stav',f:r=>'<span class="wrap">'+esc(ST[r.status]||r.status)+(r.note?' <span class="muted small">('+esc(r.note)+')</span>':'')+'</span>'}],R):'');
 }
 
 

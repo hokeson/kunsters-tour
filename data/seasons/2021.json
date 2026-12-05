@@ -31,8 +31,10 @@
       "coef": 1.5,
       "date": "2021-06-11",
       "cgfPageId": "1300116446",
-      "cgfId": 920210611,
+      "cgfId": 1300116446,
       "resultsPdfs": [
+        "files/vysledky/2021-06-11-loreta-netto.pdf",
+        "files/vysledky/2021-06-11-loreta-brutto.pdf",
         "files/vysledky/2021-06-11-teetime-skorkarty.pdf"
       ]
     },

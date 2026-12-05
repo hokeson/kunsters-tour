@@ -17,7 +17,12 @@
       "name": "MAJKL CUP 10.6.2017",
       "coef": 1.5,
       "date": "2017-06-10",
-      "cgfPageId": "1300088565"
+      "cgfPageId": "1300088565",
+      "cgfId": 1300088565,
+      "resultsPdfs": [
+        "files/vysledky/2017-06-10-loreta-netto.pdf",
+        "files/vysledky/2017-06-10-teetime-skorkarty.pdf"
+      ]
     },
     {
       "no": 3,

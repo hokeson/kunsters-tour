@@ -27,6 +27,7 @@ const SCORECARD = 'počet parů opraven podle skórkarty ČGF, body zůstaly pod
 const excelExceptions = new Map(Object.entries({
   '2017:2:Bauer Michal': 'Excel rozdělil body za 2. a 3. místo napůl (Bauer, Kracík po 22,5)',
   '2017:2:Polák Tomáš': 'Excel nedal Polákovi body za 5. místo',
+  '2017:2:Kerzel Jan': 'Excel 52 STB, listina ČGF i skórkarta z TeeTime 43 STB; ponecháno podle Excelu (rozhodnutí 5. 12. 2026)',
   '2018:1:Kracík Marek': 'Excel má 3 pary a 0 birdie, skórkarta ČGF 2 pary a 1 birdie',
   '2018:1:Opatrný Tomáš': 'Excel má 5 parů a 0 birdie, skórkarta ČGF 1 par a 1 birdie',
   '2018:5:Polák Tomáš': 'hrál podle Excelu (STB 0), ale klub jeho skórkartu nedohledal',

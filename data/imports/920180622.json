@@ -13,6 +13,7 @@
  },
  "source": null,
  "sourcePdfs": [
+  "files/vysledky/2018-06-22-cebr-skorkarty.pdf",
   "files/vysledky/2018-06-22-teetime-skorkarty.pdf"
  ],
  "note": "Vlastní číslo KUNSTERS (9 + datum). Skórkarty ze screenshotů aplikace TeeTime, které poslali sami hráči; jamky přepsány, STB, rány a pary ověřeny proti datům sezóny. Pořadí (rank) = pořadí KUNSTERS.",
@@ -222,6 +223,216 @@
      "strokes": 5,
      "hcpStrokes": 2,
      "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 58652,
+   "name": "OPATRNÝ Tomáš",
+   "rank": 7,
+   "rankLabel": "7",
+   "memberNumber": "18001251",
+   "clubCode": "LGCPY",
+   "hcpBefore": 17.8,
+   "hcpAfter": 17.9,
+   "officialScore": 15,
+   "grossStrokes": 97,
+   "stbTotal": 29,
+   "playingHcp": 18,
+   "tournamentHcp": 18,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
      "pickedUp": false,
      "relativeToPar": 1,
      "type": "BOGEY"

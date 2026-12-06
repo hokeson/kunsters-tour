@@ -24,7 +24,7 @@
     },
     {
       "label": "Celkem parů",
-      "value": 1354
+      "value": 1357
     }
   ],
   "top10": [
@@ -207,11 +207,11 @@
       "podiums": 9,
       "titles": 1,
       "top3Seasons": 1,
-      "avgStb": 28.44,
+      "avgStb": 28.5,
       "bestStb": 40,
       "avgStrokes": 123.1,
       "bestStrokes": 107,
-      "pars": 29,
+      "pars": 30,
       "birdies": 2
     },
     {
@@ -227,7 +227,7 @@
       "top3Seasons": 3,
       "avgStb": 31.06,
       "bestStb": 52,
-      "avgStrokes": 116.0,
+      "avgStrokes": 116,
       "bestStrokes": 94,
       "pars": 95,
       "birdies": 8
@@ -247,7 +247,7 @@
       "bestStb": 46,
       "avgStrokes": 109.97,
       "bestStrokes": 89,
-      "pars": 87,
+      "pars": 90,
       "birdies": 5
     },
     {
@@ -297,7 +297,7 @@
       "podiums": 13,
       "titles": 0,
       "top3Seasons": 0,
-      "avgStb": 28.02,
+      "avgStb": 27.93,
       "bestStb": 43,
       "avgStrokes": 118.44,
       "bestStrokes": 105,
@@ -445,7 +445,7 @@
       "bestStb": 38,
       "avgStrokes": 95.85,
       "bestStrokes": 88,
-      "pars": 68,
+      "pars": 67,
       "birdies": 9
     },
     {
@@ -1735,7 +1735,7 @@
       "participants": 10,
       "winner": "Kerzel Jan",
       "bestStb": 35,
-      "avgStb": 28.5,
+      "avgStb": 28,
       "bestStrokes": 90
     },
     {
@@ -2155,7 +2155,7 @@
       "participants": 12,
       "winner": "Opatrný Tomáš",
       "bestStb": 39,
-      "avgStb": 30.25,
+      "avgStb": 30.42,
       "bestStrokes": 82
     },
     {
@@ -3176,7 +3176,7 @@
       "bestStrokes": 100,
       "wins": 1,
       "podiums": 2,
-      "pars": 8,
+      "pars": 11,
       "birdies": 2
     },
     {
@@ -3657,7 +3657,7 @@
       "bestStrokes": 88,
       "wins": 0,
       "podiums": 3,
-      "pars": 41,
+      "pars": 40,
       "birdies": 6
     },
     {
@@ -3755,13 +3755,13 @@
       "player": "Čermák Jan",
       "year": 2026,
       "tournaments": 3,
-      "avgStb": 28.67,
+      "avgStb": 29.33,
       "bestStb": 33,
       "avgStrokes": 121,
       "bestStrokes": 116,
       "wins": 0,
       "podiums": 0,
-      "pars": 2,
+      "pars": 3,
       "birdies": 0
     },
     {
@@ -3820,7 +3820,7 @@
       "player": "Šíp Jan",
       "year": 2021,
       "tournaments": 7,
-      "avgStb": 27.57,
+      "avgStb": 26.86,
       "bestStb": 38,
       "avgStrokes": 119.17,
       "bestStrokes": 109,
@@ -7950,7 +7950,7 @@
       "reg": "18002809",
       "hcp": 33.7,
       "strokes": 133,
-      "stb": 21,
+      "stb": 16,
       "pars": 0,
       "birdies": 0,
       "points": 0,
@@ -12151,7 +12151,7 @@
       "hcp": 23,
       "strokes": 108,
       "stb": 28,
-      "pars": 0,
+      "pars": 3,
       "birdies": 0,
       "points": 0,
       "rank": 9
@@ -14148,7 +14148,7 @@
       "hcp": 16.7,
       "strokes": 88,
       "stb": 38,
-      "pars": 6,
+      "pars": 5,
       "birdies": 1,
       "points": 42,
       "rank": 3,
@@ -14513,8 +14513,8 @@
       "reg": "18001546",
       "hcp": 37.3,
       "strokes": 129,
-      "stb": 26,
-      "pars": 0,
+      "stb": 28,
+      "pars": 1,
       "birdies": 0,
       "points": 0,
       "rank": 9,

@@ -14,15 +14,15 @@
   {"year": 2021, "no": 2, "club": "Golf Resort Karlštejn", "status": "doplneno", "note": "klub data nemá (starý rezervační systém); výsledky všech hráčů z listiny recepce v e-mailu pořadatele z 22. 5. 2021, skórkarta jen od J. Kerzela (TeeTime)"},
   {"year": 2021, "no": 3, "club": "Loreta Pyšely", "status": "doplneno", "note": "výsledkové listiny ČGF (netto i brutto) od klubu (5. 12. 2026), skórkarta jen od J. Kerzela (TeeTime)"},
   {"year": 2021, "no": 4, "club": "Golf Club Pardubice", "status": "doplneno"},
-  {"year": 2021, "no": 5, "club": "Beroun Golf Club", "status": "ceka"},
+  {"year": 2021, "no": 5, "club": "Beroun Golf Club", "status": "doplneno", "note": "klub poslal nesoutěžní skórkarty z ČGF (7. 12. 2026)"},
   {"year": 2022, "no": 5, "club": "Casa Serena", "status": "doplneno", "note": "výsledková listina ČGF od klubu (5. 12. 2026), skórkarty klub už nemá; skórkarta jen od J. Kerzela (TeeTime)"},
   {"year": 2022, "no": 6, "club": "Golf Resort Česká Lípa", "status": "ceka"},
   {"year": 2023, "no": 1, "club": "Kestřany Golf & Country Club", "status": "doplneno"},
   {"year": 2023, "no": 2, "club": "Panorama Golf Resort Kácov", "status": "doplneno"},
   {"year": 2023, "no": 6, "club": "Golf Resort Česká Lípa", "status": "ceka"},
   {"year": 2024, "no": 4, "club": "Ypsilon Golf Resort Liberec", "status": "ceka"},
-  {"year": 2024, "no": 7, "club": "Quellness Golf Resort Bad Griesbach", "status": "ceka"},
-  {"year": 2024, "no": 8, "club": "Quellness Golf Resort Bad Griesbach", "status": "ceka"},
+  {"year": 2024, "no": 7, "club": "Quellness Golf Resort Bad Griesbach", "status": "ceka", "note": "hřiště zavřené do konce března 2027, sekretariát se ozve znovu (7. 12. 2026)"},
+  {"year": 2024, "no": 8, "club": "Quellness Golf Resort Bad Griesbach", "status": "ceka", "note": "hřiště zavřené do konce března 2027, sekretariát se ozve znovu (7. 12. 2026)"},
   {"year": 2025, "no": 1, "club": "AGEL Golf Mstětice", "status": "doplneno"}
  ]
 }

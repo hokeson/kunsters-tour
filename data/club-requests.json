@@ -2,7 +2,7 @@
  "note": "Turnaje bez veřejných výsledků na ČGF, o které jsme v prosinci 2026 požádali pořadatelský klub nebo hřiště. Stav: doplneno = výsledky a skórkarty jsou na webu, ceka = čekáme na odpověď, nema = klub data nemá.",
  "requests": [
   {"year": 2017, "no": 2, "club": "Loreta Pyšely", "status": "doplneno", "note": "výsledková listina ČGF od klubu (5. 12. 2026), skórkarta jen od J. Kerzela (TeeTime)"},
-  {"year": 2018, "no": 4, "club": "Čertovo Břemeno", "status": "doplneno", "note": "klub dohledal v ČGF jen nesoutěžní výsledek T. Opatrného (6. 12. 2026), další karta jen od J. Kerzela (TeeTime)"},
+  {"year": 2018, "no": 4, "club": "Čertovo Břemeno", "status": "doplneno", "note": "nesoutěžní karty všech 9 hráčů z IS ČGF (6. a 8. 12. 2026)"},
   {"year": 2018, "no": 5, "club": "Panorama Golf Resort Kácov", "status": "doplneno", "note": "skórkartu Tomáše Poláka klub nedohledal"},
   {"year": 2018, "no": 6, "club": "Loreta Pyšely", "status": "doplneno", "note": "výsledková listina ČGF od klubu (5. 12. 2026), skórkarta jen od J. Kerzela (TeeTime)"},
   {"year": 2019, "no": 2, "club": "Golf Club Beřovice", "status": "doplneno"},

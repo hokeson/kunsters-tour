@@ -16,7 +16,7 @@
   "files/vysledky/2018-06-22-cebr-skorkarty.pdf",
   "files/vysledky/2018-06-22-teetime-skorkarty.pdf"
  ],
- "note": "Vlastní číslo KUNSTERS (9 + datum). Skórkarty ze screenshotů aplikace TeeTime, které poslali sami hráči; jamky přepsány, STB, rány a pary ověřeny proti datům sezóny. Pořadí (rank) = pořadí KUNSTERS.",
+ "note": "Vlastní číslo KUNSTERS (9 + datum). Skórkarty z IS ČGF (nesoutěžní výsledky, od hřiště Čertovo Břemeno) a z aplikace TeeTime; jamky přepsány, STB, rány a pary ověřeny proti datům sezóny. Pořadí (rank) = pořadí KUNSTERS.",
  "warnings": [],
  "players": [
   {
@@ -28,8 +28,8 @@
    "rankLabel": "1",
    "memberNumber": "18002978",
    "clubCode": "LGCPY",
-   "hcpBefore": null,
-   "hcpAfter": null,
+   "hcpBefore": 41,
+   "hcpAfter": 39,
    "officialScore": 5,
    "grossStrokes": 115,
    "stbTotal": 38,
@@ -226,6 +226,1056 @@
      "pickedUp": false,
      "relativeToPar": 1,
      "type": "BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 175098,
+   "name": "KLIMENT Tomáš",
+   "rank": 2,
+   "rankLabel": "2",
+   "memberNumber": "18002455",
+   "clubCode": "LGCPY",
+   "hcpBefore": 54,
+   "hcpAfter": 54,
+   "officialScore": 5,
+   "grossStrokes": null,
+   "stbTotal": 35,
+   "playingHcp": 57,
+   "tournamentHcp": 57,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 4,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 3,
+     "stb": 5,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 4,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 3,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 4,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 9,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 611,
+   "name": "BAUER Michal",
+   "rank": 3,
+   "rankLabel": "3",
+   "memberNumber": "18001030",
+   "clubCode": "LGCPY",
+   "hcpBefore": 24.3,
+   "hcpAfter": 24.3,
+   "officialScore": 14,
+   "grossStrokes": 99,
+   "stbTotal": 33,
+   "playingHcp": 25,
+   "tournamentHcp": 25,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 3,
+     "hcpStrokes": 1,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": -1,
+     "type": "BIRDIE"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 165216,
+   "name": "ŠÍP Jan",
+   "rank": 4,
+   "rankLabel": "4",
+   "memberNumber": "18002809",
+   "clubCode": "LGCPY",
+   "hcpBefore": 34.4,
+   "hcpAfter": 34.4,
+   "officialScore": 7,
+   "grossStrokes": 115,
+   "stbTotal": 32,
+   "playingHcp": 37,
+   "tournamentHcp": 37,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 9,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 27065,
+   "name": "ČERMÁK Jan",
+   "rank": 5,
+   "rankLabel": "5",
+   "memberNumber": "18001546",
+   "clubCode": "LGCPY",
+   "hcpBefore": 33.5,
+   "hcpAfter": 33.5,
+   "officialScore": 8,
+   "grossStrokes": 114,
+   "stbTotal": 32,
+   "playingHcp": 36,
+   "tournamentHcp": 36,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 7,
+     "type": "OTHER"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 3,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 39830,
+   "name": "POLÁK Tomáš",
+   "rank": 6,
+   "rankLabel": "6",
+   "memberNumber": "18001262",
+   "clubCode": "LGCPY",
+   "hcpBefore": 20.7,
+   "hcpAfter": 20.8,
+   "officialScore": 12,
+   "grossStrokes": 98,
+   "stbTotal": 29,
+   "playingHcp": 21,
+   "tournamentHcp": 21,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
     }
    ]
   },
@@ -436,6 +1486,426 @@
      "pickedUp": false,
      "relativeToPar": 1,
      "type": "BOGEY"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 174857,
+   "name": "MAJER Josef",
+   "rank": 8,
+   "rankLabel": "8",
+   "memberNumber": "18002444",
+   "clubCode": "LGCPY",
+   "hcpBefore": 40,
+   "hcpAfter": 40,
+   "officialScore": 5,
+   "grossStrokes": null,
+   "stbTotal": 27,
+   "playingHcp": 43,
+   "tournamentHcp": 43,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 3,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 3,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 6,
+     "type": "OTHER"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 10,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 5,
+     "type": "OTHER"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": null,
+     "hcpStrokes": 3,
+     "stb": 0,
+     "pickedUp": true,
+     "relativeToPar": null,
+     "type": "PICKED UP"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 3,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 4,
+     "pickedUp": false,
+     "relativeToPar": 0,
+     "type": "PAR"
+    }
+   ]
+  },
+  {
+   "tournamentId": 920180622,
+   "categoryId": null,
+   "golferId": 48759,
+   "name": "HRUŠKA Petr",
+   "rank": 9,
+   "rankLabel": "9",
+   "memberNumber": "18001564",
+   "clubCode": "LGCPY",
+   "hcpBefore": 21.5,
+   "hcpAfter": 21.6,
+   "officialScore": 8,
+   "grossStrokes": 109,
+   "stbTotal": 24,
+   "playingHcp": 22,
+   "tournamentHcp": 22,
+   "round": {
+    "round": 1,
+    "date": "22. 06. 2018",
+    "course": "Čertovo Břemeno",
+    "gameType": "Stableford - Netto",
+    "tee": null,
+    "par": 70,
+    "cr": null,
+    "sr": null,
+    "pcc": null
+   },
+   "holes": [
+    {
+     "hole": 1,
+     "par": 4,
+     "strokes": 8,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 2,
+     "par": 5,
+     "strokes": 7,
+     "hcpStrokes": 2,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 3,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 4,
+     "par": 3,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "strokes": 11,
+     "hcpStrokes": 2,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 7,
+     "type": "OTHER"
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 8,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
+    },
+    {
+     "hole": 9,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "strokes": 7,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 3,
+     "type": "TRIPLE BOGEY"
+    },
+    {
+     "hole": 11,
+     "par": 5,
+     "strokes": 9,
+     "hcpStrokes": 1,
+     "stb": 0,
+     "pickedUp": false,
+     "relativeToPar": 4,
+     "type": "OTHER"
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 13,
+     "par": 5,
+     "strokes": 6,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 14,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 16,
+     "par": 4,
+     "strokes": 5,
+     "hcpStrokes": 1,
+     "stb": 2,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 17,
+     "par": 3,
+     "strokes": 4,
+     "hcpStrokes": 2,
+     "stb": 3,
+     "pickedUp": false,
+     "relativeToPar": 1,
+     "type": "BOGEY"
+    },
+    {
+     "hole": 18,
+     "par": 4,
+     "strokes": 6,
+     "hcpStrokes": 1,
+     "stb": 1,
+     "pickedUp": false,
+     "relativeToPar": 2,
+     "type": "DOUBLE BOGEY"
     }
    ]
   }

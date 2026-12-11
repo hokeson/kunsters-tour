@@ -68,6 +68,8 @@ const GAL=[
   [2026,8,null,[["2026-8-a.jpg",964,1280,"Karlos, Rozen a Opatrňák"],["2026-8-b.jpg",964,1280,"Rozen a Opatrňák"],["2026-8-c.jpg",960,1280,"Rozen a Majkl · předávka prasátka"],["2026-8-d.jpg",1280,960,"Pepino, Hruša, Pulák a Karlos"]]],
   [2026,null,"Vyhlášení sezóny 2026, 17. 11. 2026",[["2026-vyhlaseni-a.jpg",1205,1600],["2026-vyhlaseni-b.jpg",1205,1600],["2026-vyhlaseni-c.jpg",1280,960,"Hruša a Honza Sudík"],["2026-vyhlaseni-d.jpg",960,1280,"Hruša a Opatrňák"]]]
 ];
+// Společná fotka party za každou sezónu (vybral Honza), zobrazí se nahoře.
+const PARTA=['2017-1-a.jpg','2019-1-a.jpg','2020-1-a.jpg','2021-4-a.jpg','2022-5-b.jpg','2023-5-a.jpg','2024-7-c.jpg','2025-finale-a.jpg','2026-5-b.jpg'];
 const SHIRTS='<details class="recap"><summary><b>Trika KUNSTERS</b> <span class="muted small">· podle čeho poznáš rok na fotce</span></summary><ul>'+
   '<li><b>2017:</b> na fotkách ještě bez klubových triček.</li>'+
   '<li><b>Zelená trika s emblémem:</b> od 1. turnaje 2019 (Slapy 26. 4. 2019) do Lorety 18. 9. 2020.</li>'+
@@ -77,13 +79,15 @@ function install(deps){
 const {app,ALM,esc,TND}=deps;
 async function page(){
   const a=await ALM(),all=[];
+  const ph=f=>{for(const g of GAL)for(const x of g[3])if(x[0]===f)return [x,g[0]];};
+  const parta='<h2>Parta po sezónách</h2><div class="gal">'+PARTA.map(f=>{const [[,w,h],y]=ph(f),c='Sezóna '+y;all.push([f,c]);return '<a href="img/galerie/'+f+'" data-i="'+(all.length-1)+'"><img src="img/galerie/m/'+f+'" width="'+w+'" height="'+h+'" loading="lazy" alt="'+c+'"><span class="cap">'+c+'</span></a>';}).join('')+'</div>';
   const years=[...new Set(GAL.map(g=>g[0]))].sort((x,y)=>x-y);
   const html=years.map(y=>'<h2><a href="#/sezona/'+y+'">Sezóna '+y+'</a></h2>'+GAL.filter(g=>g[0]===y).map(([,no,lab,fs])=>{
     const t=no&&a.tournaments.find(x=>x.year===y&&x.no===no);
     const head=no?'<a href="#/sezona/'+y+'/turnaj/'+no+'">'+no+'. '+esc(TND(y,no,t?t.name:''))+'</a>':esc(lab);
     return '<h3>'+head+'</h3><div class="gal">'+fs.map(([f,w,h,c])=>{all.push([f,c||'']);return '<a href="img/galerie/'+f+'" data-i="'+(all.length-1)+'"><img src="img/galerie/m/'+f+'" width="'+w+'" height="'+h+'" loading="lazy" alt="'+esc(c||((no?'Turnaj ':'')+head.replace(/<[^>]+>/g,'')))+'">'+(c?'<span class="cap">'+esc(c)+'</span>':'')+'</a>';}).join('')+'</div>';
   }).join('')).join('');
-  app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení od nejstarších. Klikni na fotku pro zvětšení.</p>'+SHIRTS+html+'<dialog class="lb"><img alt=""><p class="cap"></p><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';
+  app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení od nejstarších. Klikni na fotku pro zvětšení.</p>'+parta+SHIRTS+html+'<dialog class="lb"><img alt=""><p class="cap"></p><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';
   const d=app.querySelector('dialog.lb'),im=d.querySelector('img'),cp=d.querySelector('.cap');let cur=0;
   const show=i=>{cur=(i+all.length)%all.length;im.src='img/galerie/'+all[cur][0];cp.textContent=all[cur][1];};
   app.querySelectorAll('.gal a').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();show(+el.dataset.i);d.showModal();}));

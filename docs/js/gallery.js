@@ -97,5 +97,5 @@ async function page(){
 }
 return Object.freeze({page});
 }
-window.KunstersGallery=Object.freeze({install});
+window.KunstersGallery=Object.freeze({install,PARTA});
 })();

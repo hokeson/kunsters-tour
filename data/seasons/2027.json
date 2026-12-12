@@ -2,6 +2,7 @@
  "year": 2027,
  "source": "Předběžný kalendář od Majkla (1. 12. 2026): data platí, hřiště se ještě mohou změnit.",
  "note": "Čas startu (start) uprav u turnaje podle aktuální situace. Hřiště s tentative: true se na webu ukáže s otazníkem. Přihlášení do tour = players: { \"name\": \"Příjmení Jméno\", \"reg\": \"členské číslo ČGF\", \"paid\": true/false, \"results\": [] }.",
+ "counted": 5,
  "reserveCourses": ["Loreta", "Slapy", "Oaks"],
  "tournaments": [
   {"no": 1, "date": "2027-04-23", "start": "13:00", "name": "Konopiště", "coef": 1},

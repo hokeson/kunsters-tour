@@ -84,7 +84,7 @@ async function page(){
   const years=[...new Set(GAL.map(g=>g[0]))].sort((x,y)=>x-y);
   const html=years.map(y=>'<h2><a href="#/sezona/'+y+'">Sezóna '+y+'</a></h2>'+GAL.filter(g=>g[0]===y).map(([,no,lab,fs])=>{
     const t=no&&a.tournaments.find(x=>x.year===y&&x.no===no);
-    const head=no?'<a href="#/sezona/'+y+'/turnaj/'+no+'">'+no+'. '+esc(TND(y,no,t?t.name:''))+'</a>':esc(lab);
+    const head=no?'<a href="#/sezona/'+y+'/turnaj/'+no+'">'+no+'. '+esc(TND(y,no,t?t.name:'').replace(/ (\d+\.\d+\.)$/,' $1'+y))+'</a>':esc(lab);
     return '<h3>'+head+'</h3><div class="gal">'+fs.map(([f,w,h,c])=>{all.push([f,c||'']);return '<a href="img/galerie/'+f+'" data-i="'+(all.length-1)+'"><img src="img/galerie/m/'+f+'" width="'+w+'" height="'+h+'" loading="lazy" alt="'+esc(c||((no?'Turnaj ':'')+head.replace(/<[^>]+>/g,'')))+'">'+(c?'<span class="cap">'+esc(c)+'</span>':'')+'</a>';}).join('')+'</div>';
   }).join('')).join('');
   app.innerHTML='<h1>Galerie</h1><p class="muted">Fotky z turnajů a vyhlášení od nejstarších. Klikni na fotku pro zvětšení.</p>'+parta+SHIRTS+html+'<dialog class="lb"><img alt=""><p class="cap"></p><button class="x" aria-label="Zavřít">×</button><button class="p" aria-label="Předchozí">‹</button><button class="n" aria-label="Další">›</button></dialog>';

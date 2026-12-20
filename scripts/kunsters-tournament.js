@@ -68,6 +68,8 @@ export function applyToSeason(season, rules, no, results) {
     const i = p.results.findIndex(r => r.no === no);
     const result = byName.has(p.name) ? seasonResult(no, byName.get(p.name)) : { no, played: false };
     if (i >= 0) p.results[i] = result; else p.results.push(result);
+    // HCP na začátku sezóny (sloupec „HCP duben“): když ho hráč v seznamu nemá, vezme se HCP před jeho prvním turnajem.
+    if (p.hcp == null && byName.has(p.name)) p.hcp = byName.get(p.name).hcp;
     p.results.sort((a, b) => a.no - b.no);
     Object.assign(p, seasonTotals(rules, p.results, p.adjustments));
   }
